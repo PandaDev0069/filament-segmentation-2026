@@ -3,3 +3,6 @@ solar_filament_tiles/
 *.pt
 /論文
 notebook_runs/
+.chart*/
+.codex*/
+.node_modules/

@@ -1,5 +1,6 @@
 """Behavioral checks for the standalone preprocessing notebook's definition cells."""
 from pathlib import Path
+import ast
 import copy
 import json
 
@@ -20,8 +21,15 @@ def pipeline():
             compile(''.join(cell['source']), f'{NOTEBOOK.name}:cell-{index}', 'exec')
         if 'pipeline-definitions' in cell.get('metadata', {}).get('tags', []):
             exec(''.join(cell['source']), namespace)
+        elif cell['cell_type'] == 'code':
+            # The existing annotation-evaluation cell has no definition tag.
+            # Load only its pure functions, without running notebook experiments.
+            definitions = [node for node in ast.parse(''.join(cell['source'])).body
+                           if isinstance(node, ast.FunctionDef) and node.name in
+                           {'decode_annotation', 'pixel_metrics', 'evaluate_candidates'}]
+            for node in definitions:
+                exec(compile(ast.Module(body=[node], type_ignores=[]), str(NOTEBOOK), 'exec'), namespace)
     # Read the actual notebook defaults without running path discovery or previews.
-    import ast
     for cell in notebook['cells']:
         if cell['cell_type'] != 'code':
             continue
