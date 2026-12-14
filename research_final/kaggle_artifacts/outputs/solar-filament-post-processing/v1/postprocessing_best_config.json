@@ -1,0 +1,20 @@
+{
+  "config": {
+    "component_min_area": 5,
+    "confidence": 0.25,
+    "gap_bridge": {
+      "enabled": false
+    },
+    "merge": {
+      "enabled": true,
+      "max_endpoint_distance": 25,
+      "max_width_ratio": 2.5,
+      "min_confidence": 0.25,
+      "min_direction_cosine": 0.9,
+      "tangent_radius": 10
+    },
+    "min_instance_area": 0,
+    "morphology": {}
+  },
+  "name": "merge_25px_cos_0.90"
+}

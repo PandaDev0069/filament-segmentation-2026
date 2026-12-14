@@ -1,0 +1,38 @@
+﻿ref,totalBytes,date,fileName,publicScore,privateScore,status,errorDescription,notebook,scriptVersionId
+58231453,326092,2026-11-11T08:37:00.090Z,a_submission.csv,0.33,0.32,COMPLETE,,pandadev0069/solar-filament-0-33,368333859
+58229679,335018,2026-11-11T07:35:14.697Z,a_submission.csv,0.32,0.30,COMPLETE,,,
+58159788,318614,2026-11-09T09:52:53.357Z,submission.csv,0.36,0.34,COMPLETE,,,
+58150712,318614,2026-11-09T04:10:20.630Z,submission.csv,0.36,0.34,COMPLETE,,pandadev0069/filament-sam-v4-crop-refinement,367139894
+58147464,318614,2026-11-09T01:45:54.140Z,submission.csv,0.36,0.34,COMPLETE,,,
+58098330,314928,2026-11-07T16:21:39.170Z,submission.csv,0.36,0.35,COMPLETE,,,
+57973582,273553,2026-11-04T06:06:14.007Z,submission (3).csv,0.29,0.29,COMPLETE,,,
+57940610,274977,2026-11-03T08:34:34.437Z,a_submission.csv,0.33,0.30,COMPLETE,,pandadev0069/solar-filament-0-33,365172652
+57937580,321178,2026-11-03T07:14:22.393Z,a_submission.csv,0.33,0.30,COMPLETE,,,
+57935851,384383,2026-11-03T06:18:29.327Z,submission.csv,0.32,0.29,COMPLETE,,,
+57932447,384383,2026-11-03T04:22:17.933Z,submission.csv,0.32,0.29,COMPLETE,,,
+57930675,325415,2026-11-03T03:18:03.113Z,submission.csv,0.32,0.30,COMPLETE,,,
+57916968,312203,2026-11-02T17:49:32.240Z,submission (2).csv,0.32,0.30,COMPLETE,,,
+57916117,530139,2026-11-02T17:14:28.123Z,submission (1).csv,,,ERROR,"Invalid Submission! Submissions may not contain overlapping masks.
+            That is, predictions of the same filament may not overlap.",,
+57915038,528474,2026-11-02T16:34:32.647Z,preprocessing_raw_union_v2_2e5c76130e/solar_filament_yolo26s_submission.csv,,,ERROR,"Invalid Submission! Submissions may not contain overlapping masks.
+            That is, predictions of the same filament may not overlap.",pandadev0069/solar-filament-0-33,364938447
+57912583,336692,2026-11-02T15:02:08.180Z,preprocessing_clahe_union/solar_filament_yolo26s_submission.csv,0.33,0.31,COMPLETE,,pandadev0069/solar-filament-yolo26-full-res-0-36,364859242
+57902516,285706,2026-11-02T08:56:37.537Z,solar_filament_yolo26s_submission.csv,0.32,0.30,COMPLETE,,pandadev0069/solar-filament-yolo26-full-res-0-36,364765928
+57902464,542659,2026-11-02T08:54:53.787Z,submission.csv,,,ERROR,"Invalid Submission! Submissions may not contain overlapping masks.
+            That is, predictions of the same filament may not overlap.",,
+57893903,307680,2026-11-02T03:38:59.543Z,yolo_sam_full_1793588802/submission.csv,,,ERROR,"Invalid Submission! Submissions may not contain overlapping masks.
+            That is, predictions of the same filament may not overlap.",pandadev0069/solar-filament-learn,364733837
+57893870,307680,2026-11-02T03:37:38.640Z,yolo_sam_full_1793588802/submission.csv,,,ERROR,"Invalid Submission! Submissions may not contain overlapping masks.
+            That is, predictions of the same filament may not overlap.",pandadev0069/solar-filament-learn,364733837
+57788231,337728,2026-10-30T01:20:32.947Z,filament_full/submission.csv,0.28,0.27,COMPLETE,,pandadev0069/solar-filament-unet-pq,363397731
+57290784,387157,2026-10-17T01:45:09.920Z,submission.csv,0.24,0.25,COMPLETE,,,
+57234894,528138,2026-10-15T15:02:01.593Z,solar_filament_unet_submission.csv,0.18,0.18,COMPLETE,,,
+56954943,320683,2026-10-08T13:02:03.590Z,submission.csv,0.36,0.33,COMPLETE,,pandadev0069/solar-filament-post-processing,356362383
+56946105,324743,2026-10-08T09:06:36.873Z,solar_filament_yolo26_polygon_union_submission.csv,0.35,0.34,COMPLETE,,pandadev0069/solar-filament-polygon-re-run,356327484
+56908175,358136,2026-10-07T10:27:55.800Z,solar_filament_yolo26s_polygon_exclusive_submission.csv,0.35,0.34,COMPLETE,,pandadev0069/sola-filament-yolo26-plygon,355957566
+56817017,335434,2026-10-04T07:06:38.870Z,solar_filament_yolo26s_submission.csv,0.36,0.34,COMPLETE,,pandadev0069/solar-filament-yolo-refine,355081797
+56801797,322060,2026-10-03T16:01:07.130Z,solar_filament_yolo26s_submission.csv,0.36,0.33,COMPLETE,,pandadev0069/solar-filament-yolo26-full-res-0-36,354882192
+56795804,339000,2026-10-03T10:31:48.140Z,solar_filament_yolo26s_submission.csv,0.33,0.31,COMPLETE,,pandadev0069/solar-filament-yolo26-full-res-0-36,354843688
+56792478,339000,2026-10-03T07:25:06.437Z,solar_filament_yolo26s_submission.csv,0.33,0.31,COMPLETE,,pandadev0069/solar-filament-yolo26-full-res,354819972
+56749007,266006,2026-10-01T10:09:02.147Z,solar_filament_yolo26s_submission.csv,0.14,0.12,COMPLETE,,pandadev0069/solar-filament-yolo26-baseline,354368137
+56714865,342006,2026-09-30T17:44:20.390Z,solar_filament_submission.csv,0.23,0.22,COMPLETE,,pandadev0069/solar-filament-2026-baseline-model-u-net,354197171

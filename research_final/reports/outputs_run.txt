@@ -1,0 +1,7 @@
+solar-filament-yolo-refine 1 ERROR 400 
+solar-filament-yolo-sam 1 COMPLETE 400 
+solar-filament-yolo26-full-res 1 CANCEL_ACKNOWLEDGED 0 
+solar-filament-yolo26-baseline 1 ERROR 400 
+solar-filament-yolo26-train 1 CANCEL_ACKNOWLEDGED 0 
+magfilo-annotation-viewer 1 COMPLETE 0 
+solar-filament-yolo26-full-res-0-36 1 COMPLETE 400 

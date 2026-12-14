@@ -1,0 +1,224 @@
+[rank 0] Worker started; importing PyTorch and training runtime...
+[rank 1] Worker started; importing PyTorch and training runtime...
+[rank 1] Runtime imports ready (2.2s)
+[rank 1 +0.0s] Initializing CUDA device 1; world_size=2
+[rank 0] Runtime imports ready (2.3s)
+[rank 0 +0.0s] Initializing CUDA device 0; world_size=2
+[rank 0 +1.5s] CUDA ready
+[rank 0 +1.5s] Initializing NCCL process group
+[rank 1 +1.6s] CUDA ready
+[rank 1 +1.6s] Initializing NCCL process group
+[rank 0 +2.2s] NCCL ready
+[rank 1 +2.3s] NCCL ready
+[rank 0 +2.2s] Building model width=16; loading probe sample[rank 1 +2.3s] Building model width=16; loading probe sample
+
+[rank 1] Probing native microbatch=1...[rank 0] Probing native microbatch=1...
+
+[rank 0] GPU probe (18.8s total): {'batch_size': 1, 'fits': True, 'allocated_bytes': 99149312, 'reserved_bytes': 3862953984, 'peak_allocated_bytes': 4873871360, 'peak_reserved_bytes': 6004146176, 'free_bytes': 11535122432, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 18.37960394499987, 'optimizer_state_allocated': True}
+[rank 0] Probing native microbatch=2...
+[rank 1] GPU probe (18.8s total): {'batch_size': 1, 'fits': True, 'allocated_bytes': 99149312, 'reserved_bytes': 3862953984, 'peak_allocated_bytes': 4873871360, 'peak_reserved_bytes': 6004146176, 'free_bytes': 11535122432, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 18.395488946999876, 'optimizer_state_allocated': True}
+[rank 1] Probing native microbatch=2...
+[rank 0] GPU probe (22.0s total): {'batch_size': 2, 'fits': True, 'allocated_bytes': 166258176, 'reserved_bytes': 8023703552, 'peak_allocated_bytes': 9732445696, 'peak_reserved_bytes': 11909726208, 'free_bytes': 7374372864, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 21.593153677999908, 'optimizer_state_allocated': True}
+[rank 1] GPU probe (22.3s total): {'batch_size': 2, 'fits': True, 'allocated_bytes': 166258176, 'reserved_bytes': 8023703552, 'peak_allocated_bytes': 9732445696, 'peak_reserved_bytes': 11909726208, 'free_bytes': 7374372864, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 21.84607539600006, 'optimizer_state_allocated': True}
+[rank 1 +43.7s] Selected microbatch=2 per GPU; effective batch=16
+[rank 1 +43.7s] Wrapping model with DDP
+[rank 0 +43.7s] Selected microbatch=2 per GPU; effective batch=16
+[rank 0 +43.7s] Wrapping model with DDP
+[rank 1 +43.7s] Loader ready: 2 CPU workers on this rank; prefetch=2
+[rank 0 +43.7s] Loader ready: 2 CPU workers on this rank; prefetch=2
+[rank 1 +43.7s] Starting epoch 1/50
+[rank 0 +43.7s] Starting epoch 1/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 1: loss=0.6551, val=0.6181, PQ=0.0
+[rank 1 +660.4s] Starting epoch 2/50
+[rank 0 +660.3s] Starting epoch 2/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 2: loss=0.6008, val=0.5839, PQ=0.0
+[rank 0 +1259.1s] Starting epoch 3/50
+[rank 1 +1259.1s] Starting epoch 3/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 3: loss=0.5695, val=0.5552, PQ=0.0
+[rank 0 +1857.2s] Starting epoch 4/50
+[rank 1 +1857.2s] Starting epoch 4/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 4: loss=0.5419, val=0.5282, PQ=0.0
+[rank 1 +2468.8s] Starting epoch 5/50
+[rank 0 +2468.8s] Starting epoch 5/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 5: loss=0.5160, val=0.5031, PQ=0.06662870367974234
+[rank 0 +3118.0s] Starting epoch 6/50
+[rank 1 +3118.0s] Starting epoch 6/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 6: loss=0.4918, val=0.4809, PQ=0.05978605793649889
+[rank 1 +3780.1s] Starting epoch 7/50
+[rank 0 +3780.1s] Starting epoch 7/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 7: loss=0.4708, val=0.4612, PQ=0.044784365642462215
+[rank 0 +4443.8s] Starting epoch 8/50
+[rank 1 +4443.8s] Starting epoch 8/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 8: loss=0.4523, val=0.4438, PQ=0.08830192072723264
+[rank 0 +5090.7s] Starting epoch 9/50
+[rank 1 +5090.8s] Starting epoch 9/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 9: loss=0.4345, val=0.4260, PQ=0.08886961675017767
+[rank 1 +5747.0s] Starting epoch 10/50
+[rank 0 +5747.0s] Starting epoch 10/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 10: loss=0.4176, val=0.4112, PQ=0.04249242706399413
+[rank 1 +6407.2s] Starting epoch 11/50
+[rank 0 +6407.1s] Starting epoch 11/50
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 11: loss=0.4028, val=0.3954, PQ=0.11087961200899178
+[rank 1 +7047.7s] Starting epoch 12/50[rank 0 +7047.7s] Starting epoch 12/50
+
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254
+Training native batch 100/254
+Training native batch 120/254
+Training native batch 140/254
+Training native batch 160/254
+Training native batch 180/254
+Training native batch 200/254
+Training native batch 220/254
+Training native batch 240/254
+Validation native batch 20/36
+Epoch 12: loss=0.3874, val=0.3806, PQ=0.23437729438086324
+[rank 1 +7685.8s] Starting epoch 13/50
+[rank 0 +7685.8s] Starting epoch 13/50
+Training native batch 20/254
+Training native batch 40/254

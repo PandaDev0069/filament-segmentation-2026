@@ -1,0 +1,17 @@
+Scores []
+Y9 Submission ref: 59817890
+Successfully submitted to Solar Filament Segmentation Challenge 2026
+Traceback (most recent call last):
+  File "D:\filament-segmentation-2026\research_final\scripts\local_scores.py", line 43, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\filament-segmentation-2026\research_final\scripts\local_scores.py", line 32, in main
+    info=json.loads((f/(c+'.json')).read_text())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'research_final\\local_evaluation\\submissions\\C.json'

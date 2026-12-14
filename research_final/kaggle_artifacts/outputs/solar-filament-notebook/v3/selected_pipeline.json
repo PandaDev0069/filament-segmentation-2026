@@ -1,0 +1,25 @@
+{
+  "recipe": {
+    "set": "dense_0.35",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 180
+  },
+  "calibration": {
+    "set": "dense_0.35",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 180,
+    "PQ": 0.42681148667896346,
+    "SQ": 0.6733816360779592,
+    "RQ": 0.6338329764453962,
+    "TP": 592,
+    "FP": 277,
+    "FN": 407,
+    "sum_IoU": 398.64192855815185,
+    "physical_predictions": 543
+  },
+  "score_type": "selection score with date-crossfitted quality scores, not independent validation",
+  "final_quality_fit": "all calibration dates; report untouched",
+  "prediction_folder": "/kaggle/working/kaggle_native_hybrid_v2_fp32_d7e1902f4a/predictions/302bcd7758316059/calibration"
+}

@@ -1,0 +1,7 @@
+{
+  "epochs": 47,
+  "updates": 9400,
+  "best_crop_validation_loss": 0.10363612917717546,
+  "seconds": 9775.435205221176,
+  "best_sha256": "8fcb9ea7fdace9f11cbf33b377c7159d79a7604ab0168898574d67bc3d45cdd4"
+}

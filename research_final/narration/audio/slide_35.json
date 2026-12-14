@@ -1,0 +1,137 @@
+{
+  "hash": "a2d7efc84afda61c0dc14178ed7dbce6c4480f1af2312944642cf89c78373366",
+  "timing": {
+    "slide": 35,
+    "title": "正しく検出した筋まで取り除いた例",
+    "characters": 186,
+    "audio_seconds": 42.868,
+    "advance_seconds": 43.0,
+    "cpm": 260.3,
+    "peak": 24325,
+    "rms_dbfs": -25.6,
+    "sha256": "ea0c47c338a8d87e37b2209c47aa8b329fd436ec34bf55efb46aa060aa6e74e5"
+  },
+  "gain": 1.231547182122176,
+  "records": [
+    {
+      "slide": 35,
+      "sentence": 1,
+      "text": "今度は、選別で失った例です。",
+      "reading": "今度は、選別で失った例です。",
+      "rate": 0.838,
+      "start": 0.17,
+      "end": 2.91,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.42
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 2,
+      "text": "左から二番目の水色の領域を見てください。",
+      "reading": "左から二番目の水色の領域を見てください。",
+      "rate": 0.826,
+      "start": 3.87,
+      "end": 7.16,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 35,
+      "sentence": 3,
+      "text": "中央では緑が広がり、予測は参照の形によく合っています。",
+      "reading": "中央では緑が広がり、予測は参照の形によく合っています。",
+      "rate": 0.832,
+      "start": 8.0,
+      "end": 12.997,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 4,
+      "text": "右端は、候補を選別した結果です。",
+      "reading": "ミギハシは、候補を選別した結果です。",
+      "rate": 0.838,
+      "start": 13.877,
+      "end": 16.907,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 5,
+      "text": "青だけになり、予測が消えました。",
+      "reading": "青だけになり、予測が消えました。",
+      "rate": 0.826,
+      "start": 17.827,
+      "end": 20.384,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 6,
+      "text": "この選別器は、形状や周囲との明るさの違いなど、十四個の特徴を使います。",
+      "reading": "この選別器は、形状や周囲との明るさの違いなど、十四個の特徴を使います。",
+      "rate": 0.832,
+      "start": 21.994,
+      "end": 28.658,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 7,
+      "text": "調整用の観測日を、学習としきい値の決定に分けました。",
+      "reading": "調整用のかんそくびを、学習とシキイチの決定に分けました。",
+      "rate": 0.838,
+      "start": 29.498,
+      "end": 34.198,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.5
+      ]
+    },
+    {
+      "slide": 35,
+      "sentence": 8,
+      "text": "それでも、実際に対応していた筋を失う場合があることが分かります。",
+      "reading": "それでも、実際に対応していた筋を失う場合があることが分かります。",
+      "rate": 0.826,
+      "start": 35.078,
+      "end": 40.418000000000006,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    }
+  ],
+  "final": true
+}

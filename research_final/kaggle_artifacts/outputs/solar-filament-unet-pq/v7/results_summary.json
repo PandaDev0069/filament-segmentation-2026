@@ -1,0 +1,30 @@
+{
+  "mode": "full",
+  "checkpoint": "/kaggle/working/filament_full/checkpoints/best.pt",
+  "checkpoint_sha256": "5ed3a22e712a8e545a7079bdba84edc160ed2eeec3f83fcea02011730de814cb",
+  "validation": {
+    "tp": 637,
+    "fp": 737,
+    "fn": 436,
+    "iou_sum": 431.9578023831194,
+    "pq": 0.35305092144104566,
+    "matched_instance_iou": 0.6781127195967337,
+    "records": 141,
+    "predicted_instances": 1374,
+    "fragmented_gt": 139,
+    "merged_predictions": 13
+  },
+  "postprocess": {
+    "method": "components",
+    "foreground_threshold": 0.4,
+    "boundary_threshold": 0.4,
+    "min_area": 20,
+    "seed_min_area": 3,
+    "seed_distance": 5,
+    "boundary_weight": 2.0,
+    "closing_radius": 0,
+    "reconnect_distance": 0
+  },
+  "test_submission_created": true,
+  "warning": "Validation reused for model/postprocess selection; confirm on an untouched grouped holdout."
+}

@@ -1,0 +1,32 @@
+{
+  "selected": {
+    "PQ": 0.4442978885561558,
+    "SQ": 0.6808010723106633,
+    "RQ": 0.6526104417670683,
+    "TP": 650,
+    "FP": 263,
+    "FN": 429,
+    "sum_IoU": 442.5206970019312
+  },
+  "baseline": {
+    "PQ": 0.4442978885561558,
+    "SQ": 0.6808010723106633,
+    "RQ": 0.6526104417670683,
+    "TP": 650,
+    "FP": 263,
+    "FN": 429,
+    "sum_IoU": 442.5206970019312
+  },
+  "recipe": {
+    "family": "prior"
+  },
+  "difference_PQ": 0.0,
+  "paired_date_bootstrap_delta_95ci": [
+    0.0,
+    0.0
+  ],
+  "report_used_for_fitting": false,
+  "report_dates_reused_across_experiments": true,
+  "neural_report_inference_skipped": true,
+  "public_PQ": "not measured"
+}

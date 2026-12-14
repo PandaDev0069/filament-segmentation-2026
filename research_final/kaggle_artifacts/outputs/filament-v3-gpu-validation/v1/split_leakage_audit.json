@@ -1,0 +1,79 @@
+{
+  "decoded_images": 12,
+  "cross_partition_pixel_duplicates": [],
+  "train_heldout_date_overlap": [],
+  "records": [
+    {
+      "part": "train",
+      "stem": "20110109104734Ch",
+      "date": "20110109",
+      "decoded_sha256": "5014b6ebb7cc1a8137f977901c83c895c6b7ad17bf87151f4da3d648011cad13"
+    },
+    {
+      "part": "train",
+      "stem": "20110114105034Ch",
+      "date": "20110114",
+      "decoded_sha256": "4117f83a7827883b710da60fe61e83bb426c1e12e8d16a5222d24de43eaf2599"
+    },
+    {
+      "part": "train",
+      "stem": "20110119082634Lh",
+      "date": "20110119",
+      "decoded_sha256": "dc8e573c1def176566fbc8054c8678ce3bef3ce87e9ff40d4988c09a731ba706"
+    },
+    {
+      "part": "calibration",
+      "stem": "20110123174914Mh",
+      "date": "20110123",
+      "decoded_sha256": "672a591c8df27e6d5f7c5b44829700805c4b024be8fd0259dfdad6b9c0c64553"
+    },
+    {
+      "part": "calibration",
+      "stem": "20110128174814Mh",
+      "date": "20110128",
+      "decoded_sha256": "adb7e0c0ba96f00dfc95b22ffca54940b6b37da839cf210a1c9a1c65fba0c08e"
+    },
+    {
+      "part": "calibration",
+      "stem": "20110215083814Th",
+      "date": "20110215",
+      "decoded_sha256": "7a4a8a1c05029508813d25eb73897e7bb4a2dc777acb770263761a1fdd6f75ee"
+    },
+    {
+      "part": "report",
+      "stem": "20110221173814Mh",
+      "date": "20110221",
+      "decoded_sha256": "3594ad5922db2002336f814a0ce5eabe092a3b4733370b6b5a6473912f9756cd"
+    },
+    {
+      "part": "report",
+      "stem": "20110326170914Mh",
+      "date": "20110326",
+      "decoded_sha256": "636e322b059710b7c11c63b7fa7a4e71ee22ef1f7d8cdf625aab630e7621aabd"
+    },
+    {
+      "part": "report",
+      "stem": "20110509121334Ch",
+      "date": "20110509",
+      "decoded_sha256": "adaf53cd18985540b264bb8d0697f34057ee1321b719f0c80081d3da8e4b881e"
+    },
+    {
+      "part": "test",
+      "stem": "20110120105534Ch",
+      "date": "20110120",
+      "decoded_sha256": "b83671e95e6920f6f44af945ddf8cffd0cfea898389987c4b133fc37fa55c5f4"
+    },
+    {
+      "part": "test",
+      "stem": "20110130110334Ch",
+      "date": "20110130",
+      "decoded_sha256": "65c86666b3ba90e3bfd0a6ac97c3d7050a9493efa1d38bce805813d1f03dc990"
+    },
+    {
+      "part": "test",
+      "stem": "20110214175414Mh",
+      "date": "20110214",
+      "decoded_sha256": "25159862907d8077f8a949a934ce4069345833cdb4b05f3d327eb5af7e5249f3"
+    }
+  ]
+}

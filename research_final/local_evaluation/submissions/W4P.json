@@ -1,0 +1,28 @@
+{
+  "id": "W4P",
+  "test_images": 180,
+  "instances": 1549,
+  "predicted_images": 179,
+  "sha256": "0a8a1a04fa4a79b70169640c35e83e351218c1f39155a89b15c548de81a57a19",
+  "overlap_pixels": 0,
+  "preprocessing": "normalized_unet_multiview_full",
+  "checkpoint": "Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\best_calibrated.pt",
+  "checkpoint_sha256": "7dbf386ef50d7ccb7ac950d60a7367e3dc9933ce2d93b8410f81fa07ccca5334",
+  "width": 4,
+  "signed_head": true,
+  "epoch": 96,
+  "parameters": 30777,
+  "settings": {
+    "threshold": 0.4,
+    "merge": 20,
+    "min_area": 350
+  },
+  "pq": 0.2996329008640521,
+  "dice": 0.5880947217081325,
+  "total_tp": 998,
+  "total_fp": 1396,
+  "total_fn": 854,
+  "validation": "archived probability grid",
+  "fresh_pq": 0.2996329008640521,
+  "fresh_dice": 0.5880947217081327
+}

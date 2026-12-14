@@ -1,0 +1,108 @@
+{
+  "hash": "eab310b34d628d4c8922a360b04b95cf9e24580346eb5e404714b330b8549b9f",
+  "timing": {
+    "slide": 10,
+    "title": "ローカルの改善は提出成績に移ったか",
+    "characters": 206,
+    "audio_seconds": 46.11942,
+    "advance_seconds": 46.2,
+    "cpm": 268.0,
+    "peak": 23784,
+    "rms_dbfs": -25.6,
+    "sha256": "d4d988a821aec682b8008f80366b6aaeb1e240be41fb64e399439e65d33f6b2c"
+  },
+  "records": [
+    {
+      "slide": 10,
+      "sentence": 1,
+      "text": "二つの分割器を組み合わせた系列では、初期の学習中に損失が計算できなくなりました。",
+      "reading": "二つの分割器を組み合わせた系列では、初期の学習中に損失が計算できなくなりました。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 6.93,
+      "rest": 1.924,
+      "kind": "figure",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.42
+      ]
+    },
+    {
+      "slide": 10,
+      "sentence": 2,
+      "text": "修正後の二条件を同じ九十三枚で比べると、後の条件で PQ が上がりました。",
+      "reading": "修正後の二条件を同じきゅうじゅうさんまいで比べると、後の条件でピーキューが上がりました。",
+      "rate": 0.832,
+      "start": 8.804416666666667,
+      "end": 15.311416666666666,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 10,
+      "sentence": 3,
+      "text": "ところが、公開スコアは同じで、非公開スコアはわずかに下がりました。",
+      "reading": "ところが、公開スコアは同じで、非公開スコアはわずかに下がりました。",
+      "rate": 0.786,
+      "start": 16.401416666666666,
+      "end": 22.045416666666668,
+      "rest": 2.89,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "slide": 10,
+      "sentence": 4,
+      "text": "さらに、候補を切り出してもう一度分割する方法も調べました。",
+      "reading": "さらに、候補をきりだしてもう一度分割する方法も調べました。",
+      "rate": 0.826,
+      "start": 24.885416666666668,
+      "end": 29.622416666666666,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 10,
+      "sentence": 5,
+      "text": "矩形を使う実験は最後まで実行されていましたが、改善幅は事前に決めた基準に届きませんでした。",
+      "reading": "矩形を使う実験は最後まで実行されていましたが、改善幅は事前に決めた基準に届きませんでした。",
+      "rate": 0.832,
+      "start": 30.712416666666666,
+      "end": 38.189416666666666,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 10,
+      "sentence": 6,
+      "text": "そのため、出力には元の予測がそのまま残りました。",
+      "reading": "そのため、出力には元の予測がそのまま残りました。",
+      "rate": 0.838,
+      "start": 39.27941666666667,
+      "end": 43.29941666666667,
+      "rest": 2.87,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

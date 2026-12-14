@@ -1,0 +1,9 @@
+{
+  "raw_hashes_verified": 887,
+  "train_heldout_dates_disjoint": true,
+  "ground_truth_shaped_input_masks": false,
+  "train_records": 5447,
+  "validation_records": 256,
+  "annotation_sha": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+  "pretrained_models": "Generic ImageNet only"
+}

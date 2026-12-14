@@ -1,0 +1,126 @@
+{
+  "hash": "0c1a511561eda3b8cb8270300b400ab1756c28a50a346accf5a9f401d3aa8fbb",
+  "timing": {
+    "slide": 9,
+    "title": "提出ファイルの照合で分かったこと",
+    "characters": 235,
+    "audio_seconds": 52.61196,
+    "advance_seconds": 52.7,
+    "cpm": 268.0,
+    "peak": 25225,
+    "rms_dbfs": -25.6,
+    "sha256": "9d26546fded43b716937aa3f23b05811bbeaf3a51284870df115f1a62fb7853a"
+  },
+  "gain": 1.1946903099307473,
+  "records": [
+    {
+      "slide": 9,
+      "sentence": 1,
+      "text": "横軸は、締め切り前に提出した順番です。",
+      "reading": "横軸は、締め切り前に提出した順番です。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 3.77,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.47
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 2,
+      "text": "青は公開スコア、緑は非公開スコアです。",
+      "reading": "青は公開スコア、緑は非公開スコアです。",
+      "rate": 0.832,
+      "start": 4.86,
+      "end": 8.397,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 3,
+      "text": "下にある五つの印は、評価を受けられなかった提出を表します。",
+      "reading": "下にある五つの印は、評価を受けられなかった提出を表します。",
+      "rate": 0.838,
+      "start": 9.487,
+      "end": 14.567,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.4
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 4,
+      "text": "ファイルを復号して画素を調べると、五件すべてで同じ位置に複数のマスクが重なっていました。",
+      "reading": "ファイルを復号して画素を調べると、五件すべてで同じ位置に複数のマスクが重なっていました。",
+      "rate": 0.774,
+      "start": 16.177,
+      "end": 23.284,
+      "rest": 2.487,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 5,
+      "text": "そこで、提出できる領域の条件と、分割精度そのものを分けて整理しました。",
+      "reading": "そこで、提出できる領域の条件と、分割精度そのものを分けて整理しました。",
+      "rate": 0.832,
+      "start": 25.720958333333332,
+      "end": 32.05495833333333,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 6,
+      "text": "右の表では、保存した出力と提出ファイルの中身が一致する場合だけ、モデルに得点を結び付けています。",
+      "reading": "右の表では、保存した出力と提出ファイルの中身が一致する場合だけ、モデルに得点を結び付けています。",
+      "rate": 0.838,
+      "start": 33.144958333333335,
+      "end": 41.104958333333336,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.49,
+        0.36
+      ]
+    },
+    {
+      "slide": 9,
+      "sentence": 7,
+      "text": "第九版については、保存していた予測を今回提出し、非公開の評価で零点三二を得ました。",
+      "reading": "第九版については、保存していた予測を今回提出し、非公開の評価で零点三二を得ました。",
+      "rate": 0.826,
+      "start": 42.19495833333333,
+      "end": 50.16195833333333,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.49,
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

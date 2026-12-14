@@ -1,0 +1,5 @@
+path: '/kaggle/working/yolo26_crop_training_artifacts/prepared_dataset'
+train: images/train
+val: images/val
+names:
+  0: filament

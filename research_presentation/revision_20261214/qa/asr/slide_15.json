@@ -1,0 +1,6 @@
+{
+  "hash": "e44d3ad5de5128aa13ef6d05b18d485b37a61b1e7b65629e7e4f848432e234eb",
+  "similarity": 0.9797,
+  "reference": "The left plot shows training and validation loss. The right plot follows validation Dice over the same thirteen epochs. The largest observed value is at epoch nine. We kept that checkpoint even though training loss continued to decrease. This choice used the validation data, which means the same data cannot give an independent estimate of model selection performance. We kept the original weights for the baseline comparisons and evaluated their predictions on the competition test images as a separate check.",
+  "recognized": " The left plot shows training and validation loss. The right plot follows validation dice over the same 13 epochs. The largest observed value is at epoch 9. We kept at checkpoint even though training loss continued to decrease. This choice used the validation data, which means the same data cannot give an independent estimate of model selection performance. We kept the original weights for the baseline comparisons and evaluated their predictions on the competition test images as a separate check."
+}

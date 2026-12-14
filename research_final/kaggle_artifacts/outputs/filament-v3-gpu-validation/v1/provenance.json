@@ -1,0 +1,9 @@
+{
+  "models": {
+    "dense": [
+      "/kaggle/working/filament_instance_balanced_v3_79b4f7e7ef/selection_models/dense_0/best.pt"
+    ]
+  },
+  "physical_images": 3,
+  "schema": 3
+}

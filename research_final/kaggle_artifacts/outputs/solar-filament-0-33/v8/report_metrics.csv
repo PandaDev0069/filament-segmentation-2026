@@ -1,0 +1,2 @@
+config_idx,confidence,min_area,mode,clip_to_disk,PQ,SQ,RQ,TP,FP,FN,mean_Dice,mean_IoU,annotator_records,one_to_many,many_to_one
+0,0.2,80,union_cc,False,0.38996363898376274,0.6521016233104213,0.5980105324751317,511,396,291,0.6215676174633111,0.46951387043017934,122,0,0

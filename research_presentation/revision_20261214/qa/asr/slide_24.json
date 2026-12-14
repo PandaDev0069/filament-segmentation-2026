@@ -1,0 +1,6 @@
+{
+  "hash": "0254ffacbe2ff3871e50e16cca3b096f842415a44bdf394e8bb8aa1b5e7f87d1",
+  "similarity": 0.9775,
+  "reference": "The yellow box leads to the lower right part of the disk. Look at the orange region in the center. The observer recorded no filament there, so all of these predicted pixels count as extra for that annotation. The region disappears on the right. False detections across this disk fell from twenty-one to nine. We chose the largest such drop to show where an improvement can arise. This example alone cannot establish how often the method succeeds.",
+  "recognized": " The yellow box leads to the lower right part of the disk. Look at the orange region in the center. The observer recorded no filament there, so all of these predicted pixels count as extra for that annotation. The region disappears on the right. False detections across this disk fell from 21 to 9. We chose the largest such drop to show where an improvement can arise. This example alone cannot establish how often the method succeeds."
+}

@@ -1,0 +1,138 @@
+{
+  "hash": "200d7eb9db16a4d92873d81781ae245585b3b3e732682ee690e29788407bfc57",
+  "timing": {
+    "slide": 3,
+    "title": "暗い筋を太陽全面から見つける",
+    "characters": 199,
+    "audio_seconds": 46.242,
+    "advance_seconds": 46.4,
+    "cpm": 258.2,
+    "peak": 26474,
+    "rms_dbfs": -25.6,
+    "sha256": "49ad3c9a3e725c59ebe6958c51ce72d6f83d511d9d540d3b22a653dab515d3f0"
+  },
+  "gain": 1.2125105392058457,
+  "records": [
+    {
+      "slide": 3,
+      "sentence": 1,
+      "text": "左は、観測された太陽の全面画像です。",
+      "reading": "左は、観測された太陽のゼンメンガゾウです。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 3.8169999999999997,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 2,
+      "text": "左上の黄色い枠にご注目ください。",
+      "reading": "左上の黄色い枠にご注目ください。",
+      "rate": 0.832,
+      "start": 4.777,
+      "end": 7.7170000000000005,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 3,
+      "sentence": 3,
+      "text": "そこだけを切り出して拡大したのが、中央の画像です。",
+      "reading": "そこだけをきりだして拡大したのが、中央の画像です。",
+      "rate": 0.786,
+      "start": 8.557,
+      "end": 12.784,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 4,
+      "text": "明るい背景の中に、縦に長く伸びる、濃い灰色の筋が見えます。",
+      "reading": "明るい背景の中に、縦に長く伸びる、濃い灰色の筋が見えます。",
+      "rate": 0.826,
+      "start": 15.034,
+      "end": 20.548000000000002,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 5,
+      "text": "右には、専門家が印を付けた範囲を水色で重ねました。",
+      "reading": "右には、専門家が印を付けた範囲を水色で重ねました。",
+      "rate": 0.832,
+      "start": 22.158,
+      "end": 26.818,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 6,
+      "text": "筋の幅は一定ではなく、ところどころ曲がっています。",
+      "reading": "筋の幅は一定ではなく、ところどころ曲がっています。",
+      "rate": 0.838,
+      "start": 27.778,
+      "end": 31.787999999999997,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 7,
+      "text": "こうした形を残しながら、筋の両端をどこに置くのかが、今回の課題です。",
+      "reading": "こうした形を残しながら、筋の両端をどこに置くのかが、今回の課題です。",
+      "rate": 0.826,
+      "start": 32.628,
+      "end": 38.595,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.42,
+        0.46
+      ]
+    },
+    {
+      "slide": 3,
+      "sentence": 8,
+      "text": "次は、小さな構造を二人がどう捉えたかを見てみましょう。",
+      "reading": "次は、小さな構造を二人がどう捉えたかを見てみましょう。",
+      "rate": 0.832,
+      "start": 39.475,
+      "end": 43.792,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

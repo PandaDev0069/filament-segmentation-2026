@@ -1,0 +1,93 @@
+{
+  "test_images_processed": 180,
+  "zero_prediction_images": 5,
+  "submitted_filaments": 1220,
+  "decoded_every_rle": true,
+  "exact_columns": true,
+  "unique_ids": true,
+  "non_overlapping_masks": true,
+  "overlap_pixels": 0,
+  "sha256": "25c5da9269501fcb7bb0e28e65aead6c4cca14cc736193ddb28cf6d93bc18fbd",
+  "inference_seconds": 266.20664304599995,
+  "csv": "a_submission.csv",
+  "pipeline": {
+    "model": "yolo11s-seg.pt",
+    "checkpoint": "/kaggle/working/solar_multi_channel_dual_t4_cached_9f45cd3ad7/yolo_runs/yolo11s_full_resolution/weights/last.pt",
+    "weights_sha256": "249b3875eaaccf79bb03eb86eea5815e80d4011d1bb85f52d9072ffa0a6a5e40",
+    "postprocessing": {
+      "confidence": 0.1,
+      "clip_to_disk": false,
+      "mode": "hysteresis",
+      "t_lo": 0.5,
+      "t_hi": 0.9,
+      "min_meanp": 0.75,
+      "min_area": 200
+    },
+    "inference": {
+      "tta_views": 8,
+      "confidences": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "decoder": "native_sigmoid_chunked_v1",
+      "image_size": 2048,
+      "preprocessing_method": "solar_pipeline",
+      "preprocessing": {
+        "expected_shape": [
+          2048,
+          2048
+        ],
+        "strict_shape": true,
+        "hough_coarse_size": 512,
+        "hough_fine_size": 1024,
+        "hough_param1": 80.0,
+        "hough_param2": 35.0,
+        "disk_radius_fraction": [
+          0.25,
+          0.49
+        ],
+        "median_kernel": 3,
+        "radial_bins": 128,
+        "radial_sample_stride": 4,
+        "radial_gain_limits": [
+          0.5,
+          2.5
+        ],
+        "polynomial_degree": 3,
+        "polynomial_sample_stride": 16,
+        "polynomial_clip_sigma": 3.0,
+        "polynomial_iterations": 3,
+        "clahe_clip_limit": 2.0,
+        "clahe_grid": [
+          8,
+          8
+        ],
+        "normalization_percentiles": [
+          1.0,
+          99.5
+        ],
+        "threshold_intervals": 20,
+        "threshold_sigma_span": 3.0,
+        "threshold_edge": "upper",
+        "candidate_limb_margin_px": 2,
+        "min_component_area_px": 16,
+        "min_component_disk_fraction": 1e-05,
+        "closing_kernel": 0,
+        "save_intermediates": false,
+        "save_float_stages": false
+      },
+      "input_mode": "multi_channel",
+      "preprocessing_runtime_sha256": "637a40a1f782a48e70eafa8d2b060fc480cc365acb970d65836979e7f5335378",
+      "predict_nms_iou": 0.7,
+      "max_det": 300
+    },
+    "mask_postprocessing_version": "solar_streaming_candidate_guidance_nonoverlap_v4",
+    "calibration_PQ": 0.4196400146972865,
+    "run_fingerprint": "9f45cd3ad7f8c6776383a8879de2f1b8bcf8f4939a95b582925b1d822c19975f"
+  },
+  "submission_format": "original_0_36"
+}

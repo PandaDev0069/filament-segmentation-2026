@@ -1,0 +1,124 @@
+{
+  "hash": "06aca0ae2a235bef420377eb3e4b570f8f74e0eb638630093542228d4cfb7908",
+  "timing": {
+    "slide": 2,
+    "title": "同じ画像にも複数の正解がある",
+    "characters": 202,
+    "audio_seconds": 47.335,
+    "advance_seconds": 47.5,
+    "cpm": 256.0,
+    "peak": 27115,
+    "rms_dbfs": -25.6,
+    "sha256": "54ad5323b52263a0800de2ebf394c83bdd9844dabc38873e97342be882985a9b"
+  },
+  "gain": 1.0,
+  "records": [
+    {
+      "slide": 2,
+      "sentence": 1,
+      "text": "使ったのは、太陽全面を Hα 線で観測した画像です。",
+      "reading": "使ったのは、太陽全面をエイチアルファせんで観測した画像です。",
+      "rate": 0.8130000000000001,
+      "start": 0.17,
+      "end": 5.077,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 2,
+      "text": "画像の一辺は、二千四十八画素です。",
+      "reading": "画像の一辺は、ニセンヨンジュウハチガソです。",
+      "rate": 0.801,
+      "start": 5.997,
+      "end": 9.457,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.42
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 3,
+      "text": "左の棒グラフを見ると、観測年によって画像数が大きく異なります。",
+      "reading": "左の棒グラフを見ると、観測年によって画像数が大きく異なります。",
+      "rate": 0.807,
+      "start": 10.417,
+      "end": 15.904,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 4,
+      "text": "右は、一枚の画像に何人が印を付けたかを示しています。",
+      "reading": "右は、イチマイの画像に何人が印を付けたかを示しています。",
+      "rate": 0.786,
+      "start": 17.514,
+      "end": 22.430999999999997,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 5,
+      "text": "二人や三人が同じ画像を見た場合、一本の筋をどこで区切るかは必ずしも一致しません。",
+      "reading": "二人や三人が同じ画像を見た場合、一本の筋をどこで区切るかは必ずしも一致しません。",
+      "rate": 0.801,
+      "start": 24.681,
+      "end": 31.628,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 6,
+      "text": "そこで、それぞれの注釈に対して別々に採点し、まず画像ごとに平均しました。",
+      "reading": "そこで、それぞれの注釈に対して別々に採点し、まず画像ごとに平均しました。",
+      "rate": 0.807,
+      "start": 32.548,
+      "end": 39.285000000000004,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 2,
+      "sentence": 7,
+      "text": "こうすれば、注釈者が多い画像だけが強く効くのを防げます。",
+      "reading": "こうすれば、注釈者が多い画像だけが強く効くのを防げます。",
+      "rate": 0.8130000000000001,
+      "start": 40.245,
+      "end": 44.885,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    }
+  ],
+  "final": true
+}

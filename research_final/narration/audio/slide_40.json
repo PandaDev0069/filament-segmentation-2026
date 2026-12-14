@@ -1,0 +1,125 @@
+{
+  "hash": "9a50faacff90dff2e6c41d2ada787b4aae4ba175d724f5419402d5140a7abd4f",
+  "timing": {
+    "slide": 40,
+    "title": "追加学習と段階的な幅の拡張",
+    "characters": 204,
+    "audio_seconds": 47.032,
+    "advance_seconds": 47.2,
+    "cpm": 260.2,
+    "peak": 24772,
+    "rms_dbfs": -25.6,
+    "sha256": "8b4b1d4ad6461ea3edbb2acbbaa9c0751654ff77a4a527ca61931aac84d59547"
+  },
+  "gain": 1.2259976454349857,
+  "records": [
+    {
+      "slide": 40,
+      "sentence": 1,
+      "text": "手元に残っていた途中段階のモデルも、同じテスト画像で確かめました。",
+      "reading": "手元に残っていた途中段階のモデルも、同じテスト画像で確かめました。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 5.547,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 2,
+      "text": "青は検証画像での評価、緑は非公開スコアです。",
+      "reading": "青は検証画像での評価、緑は非公開スコアです。",
+      "rate": 0.838,
+      "start": 6.387,
+      "end": 10.547,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.39
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 3,
+      "text": "左側は、学習率や損失の重みを変えた四条件です。",
+      "reading": "左側は、学習率や損失の重みを変えた四条件です。",
+      "rate": 0.826,
+      "start": 11.427,
+      "end": 16.194,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 4,
+      "text": "判定条件をそろえると、損失の重みを変えた条件が、この中で最も高い値を示しました。",
+      "reading": "判定条件をそろえると、損失の重みを変えた条件が、この中で最も高いアタイを示しました。",
+      "rate": 0.832,
+      "start": 17.114,
+      "end": 24.761000000000003,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.49,
+        0.46
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 5,
+      "text": "右側は、特徴幅を段階的に広げた実験です。",
+      "reading": "右側は、特徴幅を段階的に広げた実験です。",
+      "rate": 0.838,
+      "start": 26.371,
+      "end": 30.618,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 6,
+      "text": "最初の二つは、どちらも幅が一です。",
+      "reading": "最初の二つは、どちらも幅が一です。",
+      "rate": 0.826,
+      "start": 31.458,
+      "end": 34.467999999999996,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.42
+      ]
+    },
+    {
+      "slide": 40,
+      "sentence": 7,
+      "text": "出力層の構成や学習時間、判定条件も変わったため、棒の長さの違いを幅だけで説明することはできません。",
+      "reading": "出力層の構成や学習時間、判定条件も変わったため、棒の長さの違いを幅だけで説明することはできません。",
+      "rate": 0.832,
+      "start": 35.348,
+      "end": 44.582,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

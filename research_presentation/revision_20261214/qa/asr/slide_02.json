@@ -1,0 +1,6 @@
+{
+  "hash": "265cf6caf47c873c5294737ec71bf7603d0acca4de661a1b7db9d060d59ae0ae",
+  "similarity": 0.957,
+  "reference": "Here is the central finding. We compared a classical filter with a neural network on the same one hundred and forty-five images. Look at the lower right part of the plot. Every orange triangle is an image where overlap improved, yet the object score fell. There are thirty-seven such cases. Our question is what we can do after predicting foreground pixels to avoid breaking or combining filaments. We investigated the effect of changing candidate generation, scoring candidate regions, and learning which adjacent pixels belong together.",
+  "recognized": " Here is the central finding. We compared a classical filter with a neural network on the same 100 and 45 images. Look at the lower right part of the plot. Every orange triangle is an image where overlap improved, yet the object score fell. There are 37 such cases. Our question is what we can do after predicting foreground pixels to avoid breaking or combining filaments. We investigated the effect of changing candidate generation, scoring candidate regions, and learning which adjacent pixels belong together."
+}

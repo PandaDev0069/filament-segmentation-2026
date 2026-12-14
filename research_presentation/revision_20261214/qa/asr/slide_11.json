@@ -1,0 +1,6 @@
+{
+  "hash": "36fe881eeb6d0bf30e5a27c0678f2ae3c260736816cda3ab921fb052771e319b",
+  "similarity": 0.926,
+  "reference": "The first hybrid training run produced nonfinite values. Restoring full precision in the dense network resolved the numerical failure. Follow the two middle columns from H2 to H3. The local pooled score increased, while the private score slipped from zero point three five to zero point three four. Two later attempts refined the candidate regions using prompts or rectangular crops. Neither reached the predeclared calibration improvement of one hundredth, so their exported predictions stayed unchanged. The archive confirms this through identical file hashes.",
+  "recognized": " The first hybrid training run produced non-finite values. Restoring full precision in the dense network resolve the numerical failure. Follow the two middle columns from H2 to H3. The local pooled score increased, while the private score slipped from 0.35 to 0.34. Two later attempts refined the candidate regions, using prompt server rectangular crops. Neither reached the declared calibration improvement of 100th, so their exported predictions stayed and changed. The archive confirms this through identical file hashes."
+}

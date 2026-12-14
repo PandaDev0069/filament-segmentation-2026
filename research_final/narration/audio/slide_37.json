@@ -1,0 +1,154 @@
+{
+  "hash": "e20fb4483b9e3073e9a8c0a8f9d908bd424a86d00cbb94a22989f36c69a5ce15",
+  "timing": {
+    "slide": 37,
+    "title": "候補を固定して選別器だけを比較する",
+    "characters": 236,
+    "audio_seconds": 53.478,
+    "advance_seconds": 53.6,
+    "cpm": 264.8,
+    "peak": 26553,
+    "rms_dbfs": -25.6,
+    "sha256": "9cbf44e27cd3a77bea712a3680330f9bc6669989e8712b945a99491572324d74"
+  },
+  "gain": 1.1699078019679243,
+  "records": [
+    {
+      "slide": 37,
+      "sentence": 1,
+      "text": "前半の特徴幅の実験に戻ります。",
+      "reading": "前半の特徴幅の実験に戻ります。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 2.87,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 37,
+      "sentence": 2,
+      "text": "左の棒グラフで、背景に色を付けた二組を比べてください。",
+      "reading": "左の棒グラフで、背景に色を付けた二組を比べてください。",
+      "rate": 0.838,
+      "start": 3.75,
+      "end": 8.440000000000001,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.5
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 3,
+      "text": "ここでは、出発点となる候補も、まとめ方も全く同じです。",
+      "reading": "ここでは、出発点となる候補も、まとめ方も全く同じです。",
+      "rate": 0.826,
+      "start": 9.36,
+      "end": 14.459999999999999,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.44,
+        0.44
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 4,
+      "text": "右の組だけで、学習した選別器を使いました。",
+      "reading": "右の組だけで、学習した選別器を使いました。",
+      "rate": 0.832,
+      "start": 15.42,
+      "end": 19.267,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 5,
+      "text": "選別で残ったすべてのマスクが、元の候補と画素単位で一致することも確かめました。",
+      "reading": "選別で残ったすべてのマスクが、元の候補と画素単位で一致することも確かめました。",
+      "rate": 0.838,
+      "start": 20.877,
+      "end": 26.947,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.44
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 6,
+      "text": "どちらの幅でも、検証の PQ は上がりました。",
+      "reading": "どちらの幅でも、検証のピーキューは上がりました。",
+      "rate": 0.826,
+      "start": 27.827,
+      "end": 31.434,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 7,
+      "text": "ただし、正しく対応した個体は、幅が四で八十九件、幅が八で五十七件減っています。",
+      "reading": "ただし、正しく対応した個体は、ハバガヨンで八十キュウケン、ハバガハチで五十七件減っています。",
+      "rate": 0.832,
+      "start": 32.354,
+      "end": 40.217999999999996,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.45,
+        0.44,
+        0.45
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 8,
+      "text": "右の表では、選別前の非公開スコアはともに零点二です。",
+      "reading": "右の表では、選別前の非公開スコアはともに零点二です。",
+      "rate": 0.838,
+      "start": 41.178,
+      "end": 45.94799999999999,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.43
+      ]
+    },
+    {
+      "slide": 37,
+      "sentence": 9,
+      "text": "選別後は、零点二八と零点二七になりました。",
+      "reading": "選別後は、レーテンニハチと零点二七になりました。",
+      "rate": 0.826,
+      "start": 46.788,
+      "end": 51.028,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    }
+  ],
+  "final": true
+}

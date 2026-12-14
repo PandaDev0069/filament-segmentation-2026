@@ -1,0 +1,23 @@
+{
+  "best_epoch": 1,
+  "fixed_rule_calibration_PQ": 0.0,
+  "epochs": 1,
+  "requested_epochs": 1,
+  "updates": 2,
+  "checkpoint_sha": "197533786404e7d03317644fa3d81a4d9761b5e39c1acec85009415d0e282924",
+  "measured_plan": {
+    "member": 0,
+    "gpu": "cuda:0",
+    "gpu_name": "Tesla T4",
+    "batch_per_gpu": 1,
+    "global_batch": 2,
+    "crop": 256,
+    "precision": "float32",
+    "measured_forward_backward_seconds": 0.1,
+    "steps_per_epoch": 2,
+    "epochs": 1,
+    "loader_workers": 2,
+    "requested_steps": 2
+  },
+  "training_seconds": 10.900930643081665
+}

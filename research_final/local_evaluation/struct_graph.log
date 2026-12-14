@@ -1,0 +1,10 @@
+begin E4CC,E4,E5 Mon Dec 14 01:17:27 2026
+['E4CC', 'E4', 'E5'] 30
+['E4CC', 'E4', 'E5'] 60
+['E4CC', 'E4', 'E5'] 90
+['E4CC', 'E4', 'E5'] 120
+['E4CC', 'E4', 'E5'] 150
+['E4CC', 'E4', 'E5'] 180
+{'id': 'E4CC', 'test_images': 180, 'instances': 3005, 'predicted_images': 179, 'sha256': '2e0064dc846a28a58d4e0bcae4d847d5059b62106a8d6c1915d9ba325b7a8411', 'overlap_pixels': 0, 'checkpoint': 'research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt', 'checkpoint_sha256': '8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E4_affinity', 'decode': 'E4_connected_component_control'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.15565475430222364, 'dice': 0.505061293701714, 'total_tp': 850, 'total_fp': 3666, 'total_fn': 1002}
+{'id': 'E4', 'test_images': 180, 'instances': 2606, 'predicted_images': 179, 'sha256': 'f62ebbcc5a59ded13f04384cde95e8596d342b23524a535bed54f3e210779944', 'overlap_pixels': 0, 'checkpoint': 'research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt', 'checkpoint_sha256': '8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E4_affinity', 'decode': 'E4_affinity'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.18907661370150233, 'dice': 0.5298915598434314, 'total_tp': 901, 'total_fp': 3061, 'total_fn': 951}
+{'id': 'E5', 'test_images': 180, 'instances': 2613, 'predicted_images': 179, 'sha256': '93f2630758bfc4518b0ac3e0a8518cdd98881bd1bea0019bcfe51e8a901ae8f5', 'overlap_pixels': 0, 'checkpoint': 'research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt', 'checkpoint_sha256': '8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E4_affinity', 'decode': 'E5_reconnection'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.19005532454682547, 'dice': 0.5300306288690603, 'total_tp': 909, 'total_fp': 3056, 'total_fn': 943}

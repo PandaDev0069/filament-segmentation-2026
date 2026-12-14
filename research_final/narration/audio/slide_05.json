@@ -1,0 +1,112 @@
+{
+  "hash": "6cced97469469ed0c6b64674a08ccb9e948bb29517c8e425e5d1aedea7296b7e",
+  "timing": {
+    "slide": 5,
+    "title": "重なりを面積で測る　IoU と Dice",
+    "characters": 179,
+    "audio_seconds": 45.919,
+    "advance_seconds": 46.0,
+    "cpm": 233.9,
+    "peak": 27789,
+    "rms_dbfs": -25.6,
+    "sha256": "ae9d16976b8288fb7508c0e8de724d6512e72535a78ce4553471761eb4a35e74"
+  },
+  "gain": 1.1688211161854634,
+  "records": [
+    {
+      "slide": 5,
+      "sentence": 1,
+      "text": "一つ前の小さな筋に、幅が四のモデルの予測を重ねました。",
+      "reading": "ヒトツマエの小さな筋に、ハバガヨンのモデルの予測を重ねました。",
+      "rate": 0.8130000000000001,
+      "start": 0.17,
+      "end": 4.987,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 5,
+      "sentence": 2,
+      "text": "右端にご注目ください。",
+      "reading": "ミギハシにご注目ください。",
+      "rate": 0.801,
+      "start": 5.867,
+      "end": 7.867,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 5,
+      "sentence": 3,
+      "text": "緑は両方が重なった画素、朱色は予測だけの画素、青は注釈だけの画素です。",
+      "reading": "緑は両方が重なった画素、シュイロは予測だけの画素、青は注釈だけの画素です。",
+      "rate": 0.78,
+      "start": 8.787,
+      "end": 15.701,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 5,
+      "sentence": 4,
+      "text": "緑の面積を、三色すべての面積で割った値が、IoU です。",
+      "reading": "緑の面積を、サンショクすべての面積で割ったアタイが、アイオーユーです。",
+      "rate": 0.744,
+      "start": 17.951,
+      "end": 24.095,
+      "rest": 3.32,
+      "kind": "formula",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 5,
+      "sentence": 5,
+      "text": "一方、Dice では、緑の面積を二倍して、予測と注釈の面積の和で割ります。",
+      "reading": "一方、ダイスでは、緑の面積をニバイして、予測と注釈の面積の和で割ります。",
+      "rate": 0.801,
+      "start": 27.365,
+      "end": 34.432,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.46,
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 5,
+      "sentence": 6,
+      "text": "ここでは、ほぼ全ての参照画素を拾いましたが、予測が太いため、IoU は半分に届きません。",
+      "reading": "ここでは、ほぼ全ての参照画素を拾いましたが、予測が太いため、アイオーユーは半分に届きません。",
+      "rate": 0.807,
+      "start": 35.312,
+      "end": 43.468999999999994,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.45,
+        0.46,
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

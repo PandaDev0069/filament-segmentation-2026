@@ -1,0 +1,6 @@
+{
+  "hash": "b9ea5800ebdbe306d935599dc55fbb18e4045600ab23a03882c25db6a1c221bd",
+  "similarity": 0.8892,
+  "reference": "Compare the cyan reference and green prediction. In the last panel, green means that the two agree. Orange marks extra pixels, and blue marks the few missed pixels. The intersection contains two hundred and sixty-four pixels. The union contains five hundred and seventy-four. Dividing the intersection by the union gives an intersection over union, or IoU, of about zero point four six. Dice counts the intersection twice and divides by the two mask areas added together. Here it is about zero point six three. Both values describe the same pair of masks.",
+  "recognized": " Compare the cyan reference and green prediction. In the last panel, green means that the two agree. Orange marks extra pixels and blue marks the few missed pixels. The intersection contains 264 pixels. The union contains 574. Dividing the intersection by the union gives an intersection over union, or IoU, of about 0.46. Dice counts the intersection twice and divides by the two mask areas added together. Here it is about 0.63. Both values describe the same pair of masks."
+}

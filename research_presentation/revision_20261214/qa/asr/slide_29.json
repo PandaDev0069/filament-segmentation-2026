@@ -1,0 +1,6 @@
+{
+  "hash": "507b4a0eaa6983596e29e0b95027c570d8a096c0349cc417870ff96789435035",
+  "similarity": 0.9743,
+  "reference": "Read the bars from top to bottom. Centerline supervision helped in this short schedule. Adding the topology loss reduced quality. The next two rows share the same trained weights. Learned links increased validation quality by about three hundredths, and endpoint reconnection barely changed the mean. The last bar shows the effect of selecting candidates. The test scores in the table were obtained separately by submitting predictions from each stage. The final private score of zero point two two ties the calibrated baseline. This short schedule limits what we can infer about longer training.",
+  "recognized": " Read the bars from top to bottom. Centraline supervision helped in this short schedule. Adding the topology loss reduced quality. The next two rows share the same trained weights. Learned links increased validation quality by about three-hundreds, and end point reconnection barely changed the mean. The last bar shows the effect of selecting candidates. The test scores in the table were obtained separately by submitting predictions from each stage. The final private score of 0.22 ties the calibrated baseline. The short schedule limits what we can infer about longer training."
+}

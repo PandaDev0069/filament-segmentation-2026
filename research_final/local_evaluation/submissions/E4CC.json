@@ -1,0 +1,24 @@
+{
+  "id": "E4CC",
+  "test_images": 180,
+  "instances": 3005,
+  "predicted_images": 179,
+  "sha256": "2e0064dc846a28a58d4e0bcae4d847d5059b62106a8d6c1915d9ba325b7a8411",
+  "overlap_pixels": 0,
+  "checkpoint": "research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt",
+  "checkpoint_sha256": "8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd",
+  "settings": {
+    "threshold": 0.47,
+    "min_area": 350,
+    "arm": "E4_affinity",
+    "decode": "E4_connected_component_control"
+  },
+  "parameters": 122366,
+  "epoch": 5,
+  "preprocessing": "normalized_unet_multiview_full",
+  "pq": 0.15565475430222364,
+  "dice": 0.505061293701714,
+  "total_tp": 850,
+  "total_fp": 3666,
+  "total_fn": 1002
+}

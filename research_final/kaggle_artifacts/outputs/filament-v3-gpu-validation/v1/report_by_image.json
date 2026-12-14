@@ -1,0 +1,44 @@
+[
+  {
+    "stem": "20110221173814Mh",
+    "date": "20110221",
+    "geometry_ok": true,
+    "annotators": 1,
+    "predictions": 18,
+    "PQ": 0.0,
+    "SQ": 0.0,
+    "RQ": 0.0,
+    "TP": 0,
+    "FP": 18,
+    "FN": 1,
+    "sum_IoU": 0.0
+  },
+  {
+    "stem": "20110326170914Mh",
+    "date": "20110326",
+    "geometry_ok": true,
+    "annotators": 1,
+    "predictions": 13,
+    "PQ": 0.0,
+    "SQ": 0.0,
+    "RQ": 0.0,
+    "TP": 0,
+    "FP": 13,
+    "FN": 4,
+    "sum_IoU": 0.0
+  },
+  {
+    "stem": "20110509121334Ch",
+    "date": "20110509",
+    "geometry_ok": true,
+    "annotators": 1,
+    "predictions": 11,
+    "PQ": 0.0,
+    "SQ": 0.0,
+    "RQ": 0.0,
+    "TP": 0,
+    "FP": 11,
+    "FN": 8,
+    "sum_IoU": 0.0
+  }
+]

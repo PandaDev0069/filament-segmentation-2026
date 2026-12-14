@@ -1,0 +1,10 @@
+{
+  "source_images": 707,
+  "annotator_records": 1154,
+  "annotations": 8199,
+  "multi_annotator_sources": 296,
+  "identical_pixel_groups": 0,
+  "active_merged_instances": 5578,
+  "train_sources": 566,
+  "val_sources": 141
+}

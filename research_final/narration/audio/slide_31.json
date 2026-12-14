@@ -1,0 +1,122 @@
+{
+  "hash": "9dc65cf270710b3d952033c06fe44043fff22eef39df8f647bfb2634d9b1c30f",
+  "timing": {
+    "slide": 31,
+    "title": "同じ重みで判定条件を変える",
+    "characters": 200,
+    "audio_seconds": 44.77613,
+    "advance_seconds": 44.9,
+    "cpm": 268.0,
+    "peak": 21882,
+    "rms_dbfs": -25.6,
+    "sha256": "b35da0b9b0890bb4bc0b8df0d7e1726064d5d9dd5760c03a7c382487549be396"
+  },
+  "gain": 1.3081521268301135,
+  "records": [
+    {
+      "slide": 31,
+      "sentence": 1,
+      "text": "ここからは、手元で作ったモデルを追加で検証します。",
+      "reading": "ここからは、手元で作ったモデルを追加で検証します。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 4.32,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.5
+      ]
+    },
+    {
+      "slide": 31,
+      "sentence": 2,
+      "text": "表の二行目と三行目を見比べてください。",
+      "reading": "表の二行目と三行目を見比べてください。",
+      "rate": 0.838,
+      "start": 5.41,
+      "end": 8.370000000000001,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 31,
+      "sentence": 3,
+      "text": "学習済みの重みを固定し、前景のしきい値を上げ、三百五十画素に満たない候補を取り除きました。",
+      "reading": "学習済みの重みを固定し、前景のシキイチを上げ、三百五十画素に満たない候補を取り除きました。",
+      "rate": 0.774,
+      "start": 9.46,
+      "end": 17.624000000000002,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "slide": 31,
+      "sentence": 4,
+      "text": "非公開スコアは、零点一三から零点二二に上がっています。",
+      "reading": "非公開スコアは、零点一三から零点二二に上がっています。",
+      "rate": 0.832,
+      "start": 19.874,
+      "end": 24.764,
+      "rest": 1.045,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 31,
+      "sentence": 5,
+      "text": "下の二行は、学習時の損失の重みを変えたモデルです。",
+      "reading": "下の二行は、学習時の損失の重みを変えたモデルです。",
+      "rate": 0.838,
+      "start": 25.759125,
+      "end": 30.119125,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.47
+      ]
+    },
+    {
+      "slide": 31,
+      "sentence": 6,
+      "text": "こちらでも、判定条件を調整した場合に得点が上がりました。",
+      "reading": "こちらでも、判定条件を調整した場合に得点が上がりました。",
+      "rate": 0.826,
+      "start": 31.079125,
+      "end": 36.016125,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 31,
+      "sentence": 7,
+      "text": "学習による差と、判定条件による差を分けて考える必要があります。",
+      "reading": "学習による差と、判定条件による差を分けて考える必要があります。",
+      "rate": 0.832,
+      "start": 36.856125,
+      "end": 42.326125,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.5
+      ]
+    }
+  ],
+  "final": true
+}

@@ -1,0 +1,24 @@
+{
+  "recipe": {
+    "set": "avg_close_0.45",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 40
+  },
+  "calibration": {
+    "set": "avg_close_0.45",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 40,
+    "PQ": 0.4279869100656657,
+    "SQ": 0.6736172712412263,
+    "RQ": 0.6353562005277045,
+    "TP": 602,
+    "FP": 294,
+    "FN": 397,
+    "sum_IoU": 405.5175972872182,
+    "physical_predictions": 556
+  },
+  "score_type": "selection score; crossfitted quality; checkpoint/recipe selection is not independent CV",
+  "final_quality_fit": "calibration dates only; report untouched"
+}

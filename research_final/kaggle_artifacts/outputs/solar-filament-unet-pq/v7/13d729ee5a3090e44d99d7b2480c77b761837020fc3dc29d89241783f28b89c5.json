@@ -1,0 +1,18 @@
+{
+  "image_stem": "20210607142350Bh",
+  "source_hash": "3eebe5f504316a8a1c218246472d51ceb6d9263d8dd5e63e6e52a2c4e09f3d12",
+  "rows": [
+    {
+      "filament_id": "20210607142350Bh_1",
+      "segmentation_rle": "^XY[23mo12N0001Mcg\\d1"
+    },
+    {
+      "filament_id": "20210607142350Bh_2",
+      "segmentation_rle": "V\\]j15S1N`m1<lQN3om13cQN\\O2h0Yn1k0O1O01O1O1N3fNeQN>Yo1CkclT2"
+    },
+    {
+      "filament_id": "20210607142350Bh_3",
+      "segmentation_rle": "beWc18go12N2O0N3J501O1O1O00000N2O001001O001O1O1O2M3M2N2N2M]PNHco17^PNIbo14dZP[2"
+    }
+  ]
+}

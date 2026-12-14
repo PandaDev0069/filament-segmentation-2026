@@ -1,0 +1,123 @@
+{
+  "hash": "81fa88512cef65dc8406270d75dc344631879d13cd664f6c99c02a97e2237f38",
+  "timing": {
+    "slide": 39,
+    "title": "観測日による結果のばらつき",
+    "characters": 188,
+    "audio_seconds": 42.08954,
+    "advance_seconds": 42.2,
+    "cpm": 268.0,
+    "peak": 22695,
+    "rms_dbfs": -25.6,
+    "sha256": "3e39b379328a2a4e4efdc9776005d98382550005bb294b4d77d9645c74488b76"
+  },
+  "gain": 1.3455112497215416,
+  "records": [
+    {
+      "slide": 39,
+      "sentence": 1,
+      "text": "図の点が、処理を加えたときの平均の変化です。",
+      "reading": "図の点が、処理を加えたときの平均の変化です。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 3.98,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    },
+    {
+      "slide": 39,
+      "sentence": 2,
+      "text": "横線は、観測日を単位に一万回、復元抽出して求めた区間です。",
+      "reading": "横線は、かんそくびを単位に一万回、復元抽出して求めた区間です。",
+      "rate": 0.832,
+      "start": 5.07,
+      "end": 11.034,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 39,
+      "sentence": 3,
+      "text": "同じ日に撮影した画像をまとめて扱いました。",
+      "reading": "同じ日に撮影した画像をまとめて扱いました。",
+      "rate": 0.838,
+      "start": 12.124,
+      "end": 15.354000000000001,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 39,
+      "sentence": 4,
+      "text": "上から二番目、端点をつなぐ処理の区間には、ゼロが含まれます。",
+      "reading": "上から二番目、端点をつなぐ処理の区間には、ゼロが含まれます。",
+      "rate": 0.826,
+      "start": 16.964,
+      "end": 22.208,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 39,
+      "sentence": 5,
+      "text": "一方、下の二つ、候補を固定した選別の区間は、ともにゼロより右にあります。",
+      "reading": "一方、下の二つ、候補を固定した選別の区間は、ともにゼロより右にあります。",
+      "rate": 0.832,
+      "start": 23.298,
+      "end": 30.134999999999998,
+      "rest": 1.075,
+      "kind": "sentence",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.45,
+        0.46,
+        0.48
+      ]
+    },
+    {
+      "slide": 39,
+      "sentence": 6,
+      "text": "これらは、学習済みのモデルを固定した場合のばらつきです。",
+      "reading": "これらは、学習済みのモデルを固定した場合のばらつきです。",
+      "rate": 0.838,
+      "start": 31.159541666666666,
+      "end": 35.45954166666667,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.5
+      ]
+    },
+    {
+      "slide": 39,
+      "sentence": 7,
+      "text": "学習をやり直した場合の変化は含んでいません。",
+      "reading": "学習をやり直した場合の変化は含んでいません。",
+      "rate": 0.826,
+      "start": 36.29954166666667,
+      "end": 39.63954166666667,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 0,
+      "internal_pauses": []
+    }
+  ],
+  "final": true
+}

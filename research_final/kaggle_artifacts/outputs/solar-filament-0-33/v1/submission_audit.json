@@ -1,0 +1,23 @@
+{
+  "test_images_processed": 180,
+  "zero_prediction_images": 5,
+  "submitted_filaments": 1664,
+  "decoded_every_rle": true,
+  "exact_columns": true,
+  "unique_ids": true,
+  "sha256": "7f195a8f47e414073135b7e8a41868182b16d8f334ab887c1d21bb23e2c25c45",
+  "inference_seconds": 122.91252404700003,
+  "csv": "/kaggle/working/preprocessing_raw_union_v2_2e5c76130e/solar_filament_yolo26s_submission.csv",
+  "pipeline": {
+    "checkpoint": "/kaggle/working/preprocessing_raw_union_v2_2e5c76130e/yolo_runs/yolo26s_full_resolution/weights/best.pt",
+    "weights_sha256": "9e9886a6cc7ef95f9d9edf352a20c1af7cc0be334429325586034849c10c4a66",
+    "postprocessing": {
+      "confidence": 0.2,
+      "min_area": 0,
+      "mode": "instances",
+      "clip_to_disk": false
+    },
+    "calibration_PQ": 0.42778643197704724,
+    "run_fingerprint": "2e5c76130e00ad76bb95a0f0dc7a5322efab090b173bf9cfa529e28c233f43aa"
+  }
+}

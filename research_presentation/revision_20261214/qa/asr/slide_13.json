@@ -1,0 +1,6 @@
+{
+  "hash": "9b7093b299520f857fd856a9c823fd29eb1302a7eea8a111cdb96658f45486a0",
+  "similarity": 0.9231,
+  "reference": "In the first enlargement, gray represents a zero response to the signed Laplacian. The filter compares the center pixel with its eight neighbors. We split a dark range of intensities into twenty intervals and use the upper edge of the interval with the strongest mean response. Look at how many bright specks remain just after thresholding. Size, extent and limb conditions bring the total from eight thousand eight hundred and thirty-seven components to twenty-three across the full disk. This classical branch had morphological closing disabled.",
+  "recognized": " In the first enlargement, gray represents a zero response to the signed Laplacian. The filter compares the center pixel with its eight neighbors. We split a dark range of intensities into 20 intervals and use the upper edge of the interval with the strongest mean response. Look at how many bright specks remain just after thresholding. Size, extent and limb conditions bring the total from 8,837 components to 23 across the full disc. This classical branch had morphological closing disabled."
+}

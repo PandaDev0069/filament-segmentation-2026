@@ -1,0 +1,8 @@
+{
+  "path": "/kaggle/working/solar_yolo_sam_t4x2_full/detector_data",
+  "train": "images/train",
+  "val": "images/val",
+  "names": {
+    "0": "filament"
+  }
+}

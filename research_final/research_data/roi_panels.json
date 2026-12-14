@@ -1,0 +1,674 @@
+[
+ {
+  "slide": 3,
+  "index": 1,
+  "image": "20150825082034Lh",
+  "view": "010402-20150825082034Lh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20150825082034Lh.jpeg",
+  "source_sha256": "8dc17c77f584b07ce6cff75bb2f3e30ae35642cd48c7112813abfc4c320cd63a",
+  "raw": "20150825082034Lh",
+  "x": 265,
+  "y": 396,
+  "side": 370,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "03_1_raw",
+    "sha256": "b7400541ba5c74baa2fc1a06524a49c99aa819e8bdbec5cb588736b3b4b97a92",
+    "width": 370
+   },
+   {
+    "panel": "gt",
+    "key": "03_1_gt",
+    "sha256": "c8c4719cf1d7786374ea28fbf2efa2b09695dabfb2db460ca8053060e56ae3db",
+    "width": 370
+   }
+  ]
+ },
+ {
+  "slide": 4,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "050101-20121007131134Ch",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 1153,
+  "y": 1234,
+  "side": 112,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "04_1_raw",
+    "sha256": "1a65dc41fde92496879a0ae36c8a904ad5a61fce6d627d68857cbe3964bec717",
+    "width": 112
+   },
+   {
+    "panel": "gt",
+    "key": "04_1_gt",
+    "sha256": "2bd089f45ab50e753ca729eaade0def0c3ee359d883db6bd7ba1643159b0fba2",
+    "width": 112
+   },
+   {
+    "panel": "other",
+    "key": "04_1_other",
+    "sha256": "8c48a08644b1c5b74e47c2c50e6f0b4d6586698b508c7b1d2ca169990ca9f661",
+    "width": 112
+   }
+  ]
+ },
+ {
+  "slide": 5,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 1153,
+  "y": 1234,
+  "side": 112,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "05_1_gt",
+    "sha256": "2bd089f45ab50e753ca729eaade0def0c3ee359d883db6bd7ba1643159b0fba2",
+    "width": 112
+   },
+   {
+    "panel": "pred-W4F",
+    "key": "05_1_pred-W4F",
+    "sha256": "fdeb760c42fa7ed7c18c2b2ab8af9c5b80b74612927bdfd910e4d0aa502fe24a",
+    "width": 112
+   },
+   {
+    "panel": "err-W4F",
+    "key": "05_1_err-W4F",
+    "sha256": "1eed81ae1f238dc8fe0c69dabe96ea2761cadcdf0a71ff946cb3d687ff336700",
+    "width": 112
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 486,
+  "y": 1487,
+  "side": 216,
+  "panels": [
+   {
+    "panel": "err-W4F",
+    "key": "06_1_err-W4F",
+    "sha256": "6eae33e0eb2414d85d2cbfea26b08f39600120fb0e1967fad9b64d9b986ee890",
+    "width": 216
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "index": 2,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 1277,
+  "y": 1376,
+  "side": 216,
+  "panels": [
+   {
+    "panel": "err-W4F",
+    "key": "06_2_err-W4F",
+    "sha256": "c035abbc9e3691dbfe84396a0a939c10a5d8f2303e4d97b9821c4e03349ba908",
+    "width": 216
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "index": 3,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 1101,
+  "y": 1182,
+  "side": 216,
+  "panels": [
+   {
+    "panel": "err-W4F",
+    "key": "06_3_err-W4F",
+    "sha256": "542be179950a3e7ba86d559d911cb8e94344ef040b8c9cd7047a8bfa3948a5ac",
+    "width": 216
+   }
+  ]
+ },
+ {
+  "slide": 11,
+  "index": 1,
+  "image": "20150825082034Lh",
+  "view": "010402-20150825082034Lh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20150825082034Lh.jpeg",
+  "source_sha256": "8dc17c77f584b07ce6cff75bb2f3e30ae35642cd48c7112813abfc4c320cd63a",
+  "raw": "20150825082034Lh",
+  "x": 265,
+  "y": 396,
+  "side": 370,
+  "panels": [
+   {
+    "panel": "disk",
+    "key": "11_1_disk",
+    "sha256": "2351266b604434685eb0f56542ae21238c8d3552a97ed9bafccaabb808ae0507",
+    "width": 2048
+   },
+   {
+    "panel": "mask",
+    "key": "11_1_mask",
+    "sha256": "b356ea3b1bb5adb98804ab8f54172bc559c40442660afbf7905256117f7637b3",
+    "width": 2048
+   }
+  ]
+ },
+ {
+  "slide": 12,
+  "index": 1,
+  "image": "20150825082034Lh",
+  "view": "010402-20150825082034Lh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20150825082034Lh.jpeg",
+  "source_sha256": "8dc17c77f584b07ce6cff75bb2f3e30ae35642cd48c7112813abfc4c320cd63a",
+  "raw": "20150825082034Lh",
+  "x": 265,
+  "y": 396,
+  "side": 370,
+  "panels": [
+   {
+    "panel": "denoise",
+    "key": "12_1_denoise",
+    "sha256": "626440a2e8026fbbbb8f1c2d9b38aeabc737a2d4b1206f037dcf1712f1928f5e",
+    "width": 370
+   },
+   {
+    "panel": "corrected",
+    "key": "12_1_corrected",
+    "sha256": "b0a19f504d2f492b8094c9a2208309164a79889501acb664341d1d8ee69716d6",
+    "width": 370
+   },
+   {
+    "panel": "input",
+    "key": "12_1_input",
+    "sha256": "3929affb190a906af9f10e5597341cf26876ce69ff9dffb333358f25f2b2b839",
+    "width": 370
+   }
+  ]
+ },
+ {
+  "slide": 13,
+  "index": 1,
+  "image": "20150825082034Lh",
+  "view": "010402-20150825082034Lh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20150825082034Lh.jpeg",
+  "source_sha256": "8dc17c77f584b07ce6cff75bb2f3e30ae35642cd48c7112813abfc4c320cd63a",
+  "raw": "20150825082034Lh",
+  "x": 265,
+  "y": 396,
+  "side": 370,
+  "panels": [
+   {
+    "panel": "lap",
+    "key": "13_1_lap",
+    "sha256": "f006cc0e8277b5e99e460f108739d0caf2c0cd57a9944fc1d46674794c9f346b",
+    "width": 370
+   },
+   {
+    "panel": "rawmask",
+    "key": "13_1_rawmask",
+    "sha256": "35584618d22fd08e1a89163a2d24cf5948482d5d1fcb85ca453fcef000aef0ce",
+    "width": 370
+   },
+   {
+    "panel": "accepted",
+    "key": "13_1_accepted",
+    "sha256": "441a296cbd9e7ab0b72446a03ced0de33f523dfed143503b7231665fca31791a",
+    "width": 370
+   }
+  ]
+ },
+ {
+  "slide": 14,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 466,
+  "y": 1467,
+  "side": 256,
+  "panels": [
+   {
+    "panel": "input",
+    "key": "14_1_input",
+    "sha256": "5a4030b610b2f8ba7211eef4af825bcad5df3af93a444f1021a530a0d96662b6",
+    "width": 256
+   },
+   {
+    "panel": "prob",
+    "key": "14_1_prob",
+    "sha256": "33fb2219660d8bc12ca7730df0e5ce0967b95d00b3866b926ab230956cc43e92",
+    "width": 256
+   }
+  ]
+ },
+ {
+  "slide": 16,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 466,
+  "y": 1467,
+  "side": 256,
+  "panels": [
+   {
+    "panel": "prob",
+    "key": "16_1_prob",
+    "sha256": "33fb2219660d8bc12ca7730df0e5ce0967b95d00b3866b926ab230956cc43e92",
+    "width": 256
+   },
+   {
+    "panel": "bin",
+    "key": "16_1_bin",
+    "sha256": "8c5e6f5b045b0f591bd62d20c9ad3031ba7803d2c83c644610b6ee0e2636904f",
+    "width": 256
+   },
+   {
+    "panel": "ids-U",
+    "key": "16_1_ids-U",
+    "sha256": "660f08285e49a03e762eec5a6420fef400055f8bd53433775c02f420b5218b07",
+    "width": 256
+   }
+  ]
+ },
+ {
+  "slide": 18,
+  "index": 1,
+  "image": "20220104043050Uh",
+  "view": "040302-20220104043050Uh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20220104043050Uh.jpeg",
+  "source_sha256": "f3e98c0b37539482305038d14a969cc041abab4083d6d001e4a31fcd12fb9ee3",
+  "raw": "20220104043050Uh",
+  "x": 1177,
+  "y": 571,
+  "side": 110,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "18_1_raw",
+    "sha256": "85be37d215e50ca77cc1f4b00a4d15a762980f3db7b9d07b074c92ab82cd89d6",
+    "width": 110
+   },
+   {
+    "panel": "err-C",
+    "key": "18_1_err-C",
+    "sha256": "0db5a74cbe6a18378016cdcc0f99725c158bcaffae42f01cbfc6259cd7f62827",
+    "width": 110
+   },
+   {
+    "panel": "err-U",
+    "key": "18_1_err-U",
+    "sha256": "e7b7a3e193ea6d21fda77e3ba0bd754ca0a1b3f0df73c7aa927920594a75b3f0",
+    "width": 110
+   }
+  ]
+ },
+ {
+  "slide": 19,
+  "index": 1,
+  "image": "20200105073250Uh",
+  "view": "020101-20200105073250Uh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20200105073250Uh.jpeg",
+  "source_sha256": "7820b7104f57742f1203579e3b79bb48879b2ec7777687566527ca4bd8942de6",
+  "raw": "20200105073250Uh",
+  "x": 550,
+  "y": 1582,
+  "side": 110,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "19_1_raw",
+    "sha256": "76f4888a46535ab8236607f266d5cca4391e58453c9aa3b93e2700b5941f3669",
+    "width": 110
+   },
+   {
+    "panel": "err-C",
+    "key": "19_1_err-C",
+    "sha256": "30c9f958b195815d064e8a2454a7647195261f1abb8f5cb73ad83b03f56f2302",
+    "width": 110
+   },
+   {
+    "panel": "err-U",
+    "key": "19_1_err-U",
+    "sha256": "3ed7657dd066bb995a1d0c99bcc772776be1861da57e5906e4836da13ea189cb",
+    "width": 110
+   }
+  ]
+ },
+ {
+  "slide": 20,
+  "index": 1,
+  "image": "20120519070814Th",
+  "view": "010401-20120519070814Th",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20120519070814Th.jpeg",
+  "source_sha256": "8cc73b67c09434178b90c4249c039a23a7f9c95698535cf0238ba942ac18134c",
+  "raw": "20120519070814Th",
+  "x": 651,
+  "y": 1117,
+  "side": 224,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "20_1_raw",
+    "sha256": "641b43851e4495e048e1e2baf613cf9b185ab14afb28f061f7b5d46620d759bd",
+    "width": 224
+   },
+   {
+    "panel": "gt",
+    "key": "20_1_gt",
+    "sha256": "f7ee7347a14265fac6f56dc741a19cdf02490974d8aa7679b02951d16e66586d",
+    "width": 224
+   },
+   {
+    "panel": "err-U",
+    "key": "20_1_err-U",
+    "sha256": "b309aebca59c64b79cd3a6010e1e47195c8dacddc17bbfaa2cd7bfc5485d5075",
+    "width": 224
+   }
+  ]
+ },
+ {
+  "slide": 22,
+  "index": 1,
+  "image": "20121007131134Ch",
+  "view": "050103-20121007131134Ch",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121007131134Ch.jpeg",
+  "source_sha256": "7725870366b4166d79b7daf8d00309968c80f2ef4f00f44e710eca523d815872",
+  "raw": "20121007131134Ch",
+  "x": 466,
+  "y": 1467,
+  "side": 256,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "22_1_gt",
+    "sha256": "79da5ac04c3bfc44f72936bc8a68205edb22fe61074e7a12961d53d04f1d291c",
+    "width": 256
+   },
+   {
+    "panel": "ids-W4R",
+    "key": "22_1_ids-W4R",
+    "sha256": "3f673c269e10c8f583394dcb7af5ee2391951c3039afda76a3c2b5f51f342622",
+    "width": 256
+   },
+   {
+    "panel": "ids-W4F",
+    "key": "22_1_ids-W4F",
+    "sha256": "9768b5e69bbdf650361dd7997f8828b31166cdf93498798344d68dab6c04dff6",
+    "width": 256
+   }
+  ]
+ },
+ {
+  "slide": 24,
+  "index": 1,
+  "image": "20141004075414Th",
+  "view": "010203-20141004075414Th",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20141004075414Th.jpeg",
+  "source_sha256": "1d9165c6578c14da36c8ac636a479e2c73ea52444db735dca1c4c6d1daca4edc",
+  "raw": "20141004075414Th",
+  "x": 1619,
+  "y": 1355,
+  "side": 236,
+  "panels": [
+   {
+    "panel": "raw",
+    "key": "24_1_raw",
+    "sha256": "78f157e0a8b1f6d4047fbc9b32aa37e0af90a9c550e0169491b4fd26e7c0d449",
+    "width": 236
+   },
+   {
+    "panel": "err-W4R",
+    "key": "24_1_err-W4R",
+    "sha256": "021a1481882728db8f21612a2b9f8f48ec5c37b78d08cb30b39dbc5bbd9377a0",
+    "width": 236
+   },
+   {
+    "panel": "err-W4F",
+    "key": "24_1_err-W4F",
+    "sha256": "b71db5608fb1c105d3ccc4b12e92e6159496592df7fd63a3ca9b352406dd9e58",
+    "width": 236
+   }
+  ]
+ },
+ {
+  "slide": 25,
+  "index": 1,
+  "image": "20140401014754Uh",
+  "view": "030401-20140401014754Uh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20140401014754Uh.jpeg",
+  "source_sha256": "c816fdbb8091284052705dc56e977ab87ef612815835b441518a905fe7588dde",
+  "raw": "20140401014754Uh",
+  "x": 471,
+  "y": 1392,
+  "side": 238,
+  "panels": [
+   {
+    "panel": "ids-G",
+    "key": "25_1_ids-G",
+    "sha256": "fb7677ce5607a2490c38518535b5e60109f2ab3a117a3a587a10f111d39dcc1a",
+    "width": 238
+   },
+   {
+    "panel": "ids-W4R",
+    "key": "25_1_ids-W4R",
+    "sha256": "008c20333b6164db2476d18dce66ad8bb5b18bba3b1e8878a6aed2daf1c149f8",
+    "width": 238
+   },
+   {
+    "panel": "ids-W4F",
+    "key": "25_1_ids-W4F",
+    "sha256": "903c9d5a73c83c75ce1ba59a3bf1b0714c00d48d664489f01b5725add3d8e36e",
+    "width": 238
+   }
+  ]
+ },
+ {
+  "slide": 26,
+  "index": 1,
+  "image": "20150621161314Mh",
+  "view": "050202-20150621161314Mh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20150621161314Mh.jpeg",
+  "source_sha256": "f057f6313a92eb7e3c13f0f9348fc57cf8f69b399cdfdbedd821f8df22ceaef7",
+  "raw": "20150621161314Mh",
+  "x": 20,
+  "y": 1005,
+  "side": 358,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "26_1_gt",
+    "sha256": "5989af22959d6435a082e7fbfcc82894941288f655792efd535683b22598150f",
+    "width": 358
+   },
+   {
+    "panel": "err-W4R",
+    "key": "26_1_err-W4R",
+    "sha256": "8ff82770b31635e01df7ab56e13e7227faf22b14c8930b4740802004ad6f6ded",
+    "width": 358
+   },
+   {
+    "panel": "err-W4F",
+    "key": "26_1_err-W4F",
+    "sha256": "0b3b3706a4b2b13f0606bc055150db6a466bc5cfc699e9e51a36ae3363ac5418",
+    "width": 358
+   }
+  ]
+ },
+ {
+  "slide": 30,
+  "index": 1,
+  "image": "20111017113714Th",
+  "view": "test-20111017113714Th",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/test/test_images/20111017113714Th.jpeg",
+  "source_sha256": "2d3a4f0af264807de4c7381fede5bfbd20f3b388666dfa6c7b2f229bcf52387d",
+  "raw": "20111017113714Th",
+  "x": 1370,
+  "y": 1448,
+  "side": 244,
+  "panels": [
+   {
+    "panel": "sub-Y12",
+    "key": "30_1_sub-Y12",
+    "sha256": "0797b098ff4cfe6d5cee5056f676113d9974ffc9d38c897b99076e46a038ba46",
+    "width": 244
+   },
+   {
+    "panel": "sub-H3",
+    "key": "30_1_sub-H3",
+    "sha256": "fdbef01fb8b9b9d3c5929ea7d5d533dde85495c4413638d498d754923c4fc5ff",
+    "width": 244
+   },
+   {
+    "panel": "sub-W4F",
+    "key": "30_1_sub-W4F",
+    "sha256": "8479b0fce47b82f815d622d2924d001f981681b71841ae8118ab29a432466d1c",
+    "width": 244
+   }
+  ]
+ },
+ {
+  "slide": 33,
+  "index": 1,
+  "image": "20130828141354Bh",
+  "view": "040301-20130828141354Bh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20130828141354Bh.jpeg",
+  "source_sha256": "7427b5070acb7e2989208b45c7577eaff5c8cd2649e77305ea61a952301ee41a",
+  "raw": "20130828141354Bh",
+  "x": 786,
+  "y": 1370,
+  "side": 265,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "33_1_gt",
+    "sha256": "61e798bc1b46975386fd343a399347e9a2ca17d71665c8c4ef77ab4b966bf419",
+    "width": 265
+   },
+   {
+    "panel": "E4CC",
+    "key": "33_1_E4CC",
+    "sha256": "4710d263db33a161c9befd9bc4a672032915d16d4958a1a79e630df9cefc05f2",
+    "width": 265
+   },
+   {
+    "panel": "E4",
+    "key": "33_1_E4",
+    "sha256": "5ecb271001330b3b3d51dedaede14d835b63e02eb75aa18c95fe1a953af5c480",
+    "width": 265
+   }
+  ]
+ },
+ {
+  "slide": 34,
+  "index": 1,
+  "image": "20141004075414Th",
+  "view": "010203-20141004075414Th",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20141004075414Th.jpeg",
+  "source_sha256": "1d9165c6578c14da36c8ac636a479e2c73ea52444db735dca1c4c6d1daca4edc",
+  "raw": "20141004075414Th",
+  "x": 1324,
+  "y": 714,
+  "side": 150,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "34_1_gt",
+    "sha256": "d18cd13425936520373ef75415785d453a40e46ae52ca27a67c7283c74070ee8",
+    "width": 150
+   },
+   {
+    "panel": "E4",
+    "key": "34_1_E4",
+    "sha256": "fa048493522d322262e7a4552603069fd0ddeaaeff12af64d1c589570132142d",
+    "width": 150
+   },
+   {
+    "panel": "E5",
+    "key": "34_1_E5",
+    "sha256": "c1c7875c292790a010ed4e43d6161c471331ec385deec939f5c117db0e9e70b0",
+    "width": 150
+   }
+  ]
+ },
+ {
+  "slide": 35,
+  "index": 1,
+  "image": "20121218063534Lh",
+  "view": "010402-20121218063534Lh",
+  "additional_view": "",
+  "source": "MAGFilo_1.0_Kaggle_2026/train/train_images/20121218063534Lh.jpeg",
+  "source_sha256": "0c0a3553a31eb102f8b36af534095deece7b32e32db2a1aa22f50cc4a11d2b2a",
+  "raw": "20121218063534Lh",
+  "x": 586,
+  "y": 516,
+  "side": 150,
+  "panels": [
+   {
+    "panel": "gt",
+    "key": "35_1_gt",
+    "sha256": "2ed37d7f47d45240d467217162e2314c57812aaad029840b18ee182f30b6a081",
+    "width": 150
+   },
+   {
+    "panel": "E5",
+    "key": "35_1_E5",
+    "sha256": "1652a8c17890860a56246d484f081bcd7109aa85dcb8a32468988fc40d569b43",
+    "width": 150
+   },
+   {
+    "panel": "E6",
+    "key": "35_1_E6",
+    "sha256": "444c5a6eee4470d7c9b0299d194f47dac12724c54b0c7df5b557bffa09f28958",
+    "width": 150
+   }
+  ]
+ }
+]

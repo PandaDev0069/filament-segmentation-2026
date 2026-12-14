@@ -1,0 +1,137 @@
+{
+  "hash": "5ec4b24baadf5f98755336991c158289069fa2cfeba5f956295095acfa3b45ff",
+  "timing": {
+    "slide": 11,
+    "title": "太陽円盤を検出し、背景を除く",
+    "characters": 177,
+    "audio_seconds": 44.419,
+    "advance_seconds": 44.5,
+    "cpm": 239.1,
+    "peak": 29638,
+    "rms_dbfs": -25.6,
+    "sha256": "f0394c0ecb598a78caef252b14b31d33c0f18e3e4c2fa2f31bc7e5523a8f6837"
+  },
+  "gain": 1.0773017515071523,
+  "records": [
+    {
+      "slide": 11,
+      "sentence": 1,
+      "text": "ここからは、全面画像を使う実験です。",
+      "reading": "ここからは、ゼンメンガゾウを使う実験です。",
+      "rate": 0.8130000000000001,
+      "start": 0.17,
+      "end": 3.507,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 11,
+      "sentence": 2,
+      "text": "左は観測画像です。",
+      "reading": "左は観測画像です。",
+      "rate": 0.801,
+      "start": 4.467,
+      "end": 6.226999999999999,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 11,
+      "sentence": 3,
+      "text": "中央では、太陽の縁に沿って、円を重ねています。",
+      "reading": "中央では、タイヨウノフチに沿って、円を重ねています。",
+      "rate": 0.78,
+      "start": 7.067,
+      "end": 11.701,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 11,
+      "sentence": 4,
+      "text": "まず小さな画像で見当をつけ、次に細かく調べて、円の中心と半径を求めました。",
+      "reading": "まず小さな画像で見当をつけ、次に細かく調べて、円の中心と半径を求めました。",
+      "rate": 0.8130000000000001,
+      "start": 13.951,
+      "end": 21.108,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 11,
+      "sentence": 5,
+      "text": "右は、小さな範囲の明るさの中央値を使って、点状の雑音を抑えた画像です。",
+      "reading": "右は、小さな範囲の明るさのチュウオウチを使って、点状の雑音を抑えた画像です。",
+      "rate": 0.801,
+      "start": 22.718,
+      "end": 29.772,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 11,
+      "sentence": 6,
+      "text": "円盤の外側を黒くしています。",
+      "reading": "円盤の外側を黒くしています。",
+      "rate": 0.807,
+      "start": 30.732,
+      "end": 33.062,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 11,
+      "sentence": 7,
+      "text": "中央と縁では、まだ明るさに差が残っていますね。",
+      "reading": "中央とフチでは、まだ明るさに差が残っていますね。",
+      "rate": 0.8130000000000001,
+      "start": 33.902,
+      "end": 37.852000000000004,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    },
+    {
+      "slide": 11,
+      "sentence": 8,
+      "text": "次に、この緩やかな変化を補正します。",
+      "reading": "次に、この緩やかな変化を補正します。",
+      "rate": 0.801,
+      "start": 38.732,
+      "end": 41.969,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

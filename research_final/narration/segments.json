@@ -1,0 +1,4342 @@
+[
+  {
+    "slide": 1,
+    "sentence": 1,
+    "text": "太陽の表面に、細長い暗い筋が何本も見えています。",
+    "reading": "太陽の表面に、細長い暗い筋が何本も見えています。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 4.68,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 2,
+    "text": "この一本一本を、画像からどこまで正確に取り出せるでしょうか。",
+    "reading": "この一本一本を、画像からどこまで正確に取り出せるでしょうか。",
+    "rate": 0.838,
+    "start": 5.77,
+    "end": 10.579999999999998,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 3,
+    "text": "今回は、太陽フィラメントの個体分割についてお話しします。",
+    "reading": "今回は、太陽フィラメントのこたいぶんかつについてお話しします。",
+    "rate": 0.774,
+    "start": 11.67,
+    "end": 16.576999999999998,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 4,
+    "text": "出発点は、ある小さな疑問でした。",
+    "reading": "出発点は、ある小さな疑問でした。",
+    "rate": 0.832,
+    "start": 18.827,
+    "end": 21.797,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 5,
+    "text": "予測した領域と専門家の印がよく重なっても、本数まで正しく捉えたと言えるのでしょうか。",
+    "reading": "予測した領域と専門家の印がよく重なっても、本数まで正しく捉えたと言えるのでしょうか。",
+    "rate": 0.838,
+    "start": 22.887,
+    "end": 29.744,
+    "rest": 0.999,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 6,
+    "text": "そこで、同じ画像の予測を二通りの指標で測り直しました。",
+    "reading": "そこで、同じ画像の予測を二通りの指標で測り直しました。",
+    "rate": 0.826,
+    "start": 30.692708333333332,
+    "end": 35.299708333333335,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 1,
+    "sentence": 7,
+    "text": "まず、どのような観測画像と注釈を扱ったかをご覧ください。",
+    "reading": "まず、どのような観測画像と注釈を扱ったかをご覧ください。",
+    "rate": 0.832,
+    "start": 36.21970833333334,
+    "end": 41.20670833333334,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 1,
+    "text": "使ったのは、太陽全面を Hα 線で観測した画像です。",
+    "reading": "使ったのは、太陽全面をエイチアルファせんで観測した画像です。",
+    "rate": 0.8130000000000001,
+    "start": 0.17,
+    "end": 5.077,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 2,
+    "text": "画像の一辺は、二千四十八画素です。",
+    "reading": "画像の一辺は、ニセンヨンジュウハチガソです。",
+    "rate": 0.801,
+    "start": 5.997,
+    "end": 9.457,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 3,
+    "text": "左の棒グラフを見ると、観測年によって画像数が大きく異なります。",
+    "reading": "左の棒グラフを見ると、観測年によって画像数が大きく異なります。",
+    "rate": 0.807,
+    "start": 10.417,
+    "end": 15.904,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 4,
+    "text": "右は、一枚の画像に何人が印を付けたかを示しています。",
+    "reading": "右は、イチマイの画像に何人が印を付けたかを示しています。",
+    "rate": 0.786,
+    "start": 17.514,
+    "end": 22.430999999999997,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 5,
+    "text": "二人や三人が同じ画像を見た場合、一本の筋をどこで区切るかは必ずしも一致しません。",
+    "reading": "二人や三人が同じ画像を見た場合、一本の筋をどこで区切るかは必ずしも一致しません。",
+    "rate": 0.801,
+    "start": 24.681,
+    "end": 31.628,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 6,
+    "text": "そこで、それぞれの注釈に対して別々に採点し、まず画像ごとに平均しました。",
+    "reading": "そこで、それぞれの注釈に対して別々に採点し、まず画像ごとに平均しました。",
+    "rate": 0.807,
+    "start": 32.548,
+    "end": 39.285000000000004,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 2,
+    "sentence": 7,
+    "text": "こうすれば、注釈者が多い画像だけが強く効くのを防げます。",
+    "reading": "こうすれば、注釈者が多い画像だけが強く効くのを防げます。",
+    "rate": 0.8130000000000001,
+    "start": 40.245,
+    "end": 44.885,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 1,
+    "text": "左は、観測された太陽の全面画像です。",
+    "reading": "左は、観測された太陽のゼンメンガゾウです。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 3.8169999999999997,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 2,
+    "text": "左上の黄色い枠にご注目ください。",
+    "reading": "左上の黄色い枠にご注目ください。",
+    "rate": 0.832,
+    "start": 4.777,
+    "end": 7.7170000000000005,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 3,
+    "sentence": 3,
+    "text": "そこだけを切り出して拡大したのが、中央の画像です。",
+    "reading": "そこだけをきりだして拡大したのが、中央の画像です。",
+    "rate": 0.786,
+    "start": 8.557,
+    "end": 12.784,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 4,
+    "text": "明るい背景の中に、縦に長く伸びる、濃い灰色の筋が見えます。",
+    "reading": "明るい背景の中に、縦に長く伸びる、濃い灰色の筋が見えます。",
+    "rate": 0.826,
+    "start": 15.034,
+    "end": 20.548000000000002,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 5,
+    "text": "右には、専門家が印を付けた範囲を水色で重ねました。",
+    "reading": "右には、専門家が印を付けた範囲を水色で重ねました。",
+    "rate": 0.832,
+    "start": 22.158,
+    "end": 26.818,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 6,
+    "text": "筋の幅は一定ではなく、ところどころ曲がっています。",
+    "reading": "筋の幅は一定ではなく、ところどころ曲がっています。",
+    "rate": 0.838,
+    "start": 27.778,
+    "end": 31.787999999999997,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 7,
+    "text": "こうした形を残しながら、筋の両端をどこに置くのかが、今回の課題です。",
+    "reading": "こうした形を残しながら、筋の両端をどこに置くのかが、今回の課題です。",
+    "rate": 0.826,
+    "start": 32.628,
+    "end": 38.595,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.42,
+      0.46
+    ]
+  },
+  {
+    "slide": 3,
+    "sentence": 8,
+    "text": "次は、小さな構造を二人がどう捉えたかを見てみましょう。",
+    "reading": "次は、小さな構造を二人がどう捉えたかを見てみましょう。",
+    "rate": 0.832,
+    "start": 39.475,
+    "end": 43.792,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "sentence": 1,
+    "text": "今度は、円盤の中心より少し右下です。",
+    "reading": "今度は、円盤の中心より少し右下です。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 3.78,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 4,
+    "sentence": 2,
+    "text": "黄色い枠の中にある短い筋を、同じ倍率で拡大しました。",
+    "reading": "黄色い枠の中にある短い筋を、同じ倍率で拡大しました。",
+    "rate": 0.838,
+    "start": 4.62,
+    "end": 9.45,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 4,
+    "sentence": 3,
+    "text": "左の拡大図は元の画像です。",
+    "reading": "左の拡大図は元の画像です。",
+    "rate": 0.774,
+    "start": 10.33,
+    "end": 12.870000000000001,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 4,
+    "sentence": 4,
+    "text": "隣り合う二つの水色の領域を見比べてください。",
+    "reading": "隣り合う二つの水色の領域を見比べてください。",
+    "rate": 0.832,
+    "start": 15.12,
+    "end": 18.619999999999997,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 4,
+    "sentence": 5,
+    "text": "二人とも同じ場所に印を付けていますが、塗った面積にはかなりの差があります。",
+    "reading": "二人とも同じ場所に印を付けていますが、塗った面積にはかなりの差があります。",
+    "rate": 0.838,
+    "start": 20.23,
+    "end": 25.85,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "sentence": 6,
+    "text": "特に小さな筋では、輪郭が数画素ずれただけでも、重なりの割合が大きく変わります。",
+    "reading": "特に小さな筋では、輪郭が数画素ずれただけでも、かさなりの割合が大きく変わります。",
+    "rate": 0.826,
+    "start": 26.69,
+    "end": 33.584,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 4,
+    "sentence": 7,
+    "text": "ここからの計算では、まず面積の小さいほうの注釈を使います。",
+    "reading": "ここからの計算では、まず面積の小さいほうの注釈を使います。",
+    "rate": 0.832,
+    "start": 34.464,
+    "end": 39.524,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.44
+    ]
+  },
+  {
+    "slide": 5,
+    "sentence": 1,
+    "text": "一つ前の小さな筋に、幅が四のモデルの予測を重ねました。",
+    "reading": "ヒトツマエの小さな筋に、ハバガヨンのモデルの予測を重ねました。",
+    "rate": 0.8130000000000001,
+    "start": 0.17,
+    "end": 4.987,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 5,
+    "sentence": 2,
+    "text": "右端にご注目ください。",
+    "reading": "ミギハシにご注目ください。",
+    "rate": 0.801,
+    "start": 5.867,
+    "end": 7.867,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 5,
+    "sentence": 3,
+    "text": "緑は両方が重なった画素、朱色は予測だけの画素、青は注釈だけの画素です。",
+    "reading": "緑は両方が重なった画素、シュイロは予測だけの画素、青は注釈だけの画素です。",
+    "rate": 0.78,
+    "start": 8.787,
+    "end": 15.701,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 5,
+    "sentence": 4,
+    "text": "緑の面積を、三色すべての面積で割った値が、IoU です。",
+    "reading": "緑の面積を、サンショクすべての面積で割ったアタイが、アイオーユーです。",
+    "rate": 0.744,
+    "start": 17.951,
+    "end": 24.095,
+    "rest": 3.32,
+    "kind": "formula",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 5,
+    "sentence": 5,
+    "text": "一方、Dice では、緑の面積を二倍して、予測と注釈の面積の和で割ります。",
+    "reading": "一方、ダイスでは、緑の面積をニバイして、予測と注釈の面積の和で割ります。",
+    "rate": 0.801,
+    "start": 27.365,
+    "end": 34.432,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.46,
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 5,
+    "sentence": 6,
+    "text": "ここでは、ほぼ全ての参照画素を拾いましたが、予測が太いため、IoU は半分に届きません。",
+    "reading": "ここでは、ほぼ全ての参照画素を拾いましたが、予測が太いため、アイオーユーは半分に届きません。",
+    "rate": 0.807,
+    "start": 35.312,
+    "end": 43.468999999999994,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.45,
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 1,
+    "text": "同じ画像にある、三つの筋を並べました。",
+    "reading": "同じ画像にある、ミッツの筋を並べました。",
+    "rate": 0.801,
+    "start": 0.17,
+    "end": 3.48,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 2,
+    "text": "左の全面画像の番号と、右の拡大図の番号を見比べてください。",
+    "reading": "左のゼンメンガゾウの番号と、右の拡大図の番号を見比べてください。",
+    "rate": 0.807,
+    "start": 4.4,
+    "end": 10.05,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 3,
+    "text": "一番と二番は、緑が大きく広がり、重なりの割合が半分を超えます。",
+    "reading": "一番と二番は、緑が大きく広がり、かさなりの割合が半分を超えます。",
+    "rate": 0.786,
+    "start": 11.01,
+    "end": 17.337,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 4,
+    "text": "三番が、今見た小さな筋です。",
+    "reading": "サンバンが、今見た小さな筋です。",
+    "rate": 0.801,
+    "start": 19.587,
+    "end": 22.467,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 5,
+    "text": "予測した三つのうち、正しく対応したのは二つです。",
+    "reading": "予測したミッツのうち、正しく対応したのは二つです。",
+    "rate": 0.744,
+    "start": 24.077,
+    "end": 28.374000000000002,
+    "rest": 3.32,
+    "kind": "formula",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 6,
+    "text": "これが適合率の考え方です。",
+    "reading": "これがテキゴウリツの考え方です。",
+    "rate": 0.8130000000000001,
+    "start": 31.644,
+    "end": 33.964,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 6,
+    "sentence": 7,
+    "text": "逆に、注釈の三つを分母にしたものが再現率です。",
+    "reading": "逆に、注釈のミッツを分母にしたものがサイゲンリツです。",
+    "rate": 0.801,
+    "start": 34.924,
+    "end": 39.281,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 6,
+    "sentence": 8,
+    "text": "三番では、一件の誤検出と、一件の見落としを同時に数えます。",
+    "reading": "サンバンでは、イッケンのゴケンシュツと、イッケンの見落としを同時に数えます。",
+    "rate": 0.807,
+    "start": 40.121,
+    "end": 45.795,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 1,
+    "text": "左の二つは、対応できた筋の重なり具合です。",
+    "reading": "左の二つは、対応できた筋のかさなり具合です。",
+    "rate": 0.807,
+    "start": 0.17,
+    "end": 4.077,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 2,
+    "text": "この平均を、形の一致度を表す、SQ と呼びます。",
+    "reading": "この平均を、形のイッチドを表す、エスキューと呼びます。",
+    "rate": 0.744,
+    "start": 5.037,
+    "end": 10.301,
+    "rest": 3.32,
+    "kind": "formula",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 3,
+    "text": "対応しなかった小さな筋は、この平均には入りません。",
+    "reading": "対応しなかった小さな筋は、この平均には入りません。",
+    "rate": 0.774,
+    "start": 13.571,
+    "end": 18.038,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 4,
+    "text": "そこで、何本を正しく認識できたかも考えます。",
+    "reading": "そこで、何本を正しく認識できたかも考えます。",
+    "rate": 0.807,
+    "start": 20.288,
+    "end": 24.268,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 5,
+    "text": "正しく対応した数を、予測数と参照数の平均で割った値が、RQ です。",
+    "reading": "正しく対応した数を、予測数と参照数の平均で割ったアタイが、アールキューです。",
+    "rate": 0.744,
+    "start": 25.188,
+    "end": 32.504999999999995,
+    "rest": 3.32,
+    "kind": "formula",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.49,
+      0.46
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 6,
+    "text": "最後に、SQ と RQ を掛けると、個体分割の総合指標である PQ が求まります。",
+    "reading": "最後に、エスキューとアールキューを掛けると、こたいぶんかつの総合指標であるピーキューが求まります。",
+    "rate": 0.801,
+    "start": 35.775,
+    "end": 43.248999999999995,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 7,
+    "sentence": 7,
+    "text": "以降も、必ず一対一の対応かどうかを確認して、結果を読みます。",
+    "reading": "以降も、必ずイッタイイチの対応かどうかを確認して、結果を読みます。",
+    "rate": 0.807,
+    "start": 44.089,
+    "end": 49.923,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 1,
+    "text": "研究の流れを、観測画像の分け方から整理します。",
+    "reading": "研究の流れを、観測画像の分け方から整理します。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 4.3069999999999995,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 2,
+    "text": "初期には、検出器で位置を絞る方法や、小さな画像に切り分けて学ぶ方法を試しました。",
+    "reading": "初期には、検出器で位置を絞る方法や、小さな画像に切り分けて学ぶ方法を試しました。",
+    "rate": 0.838,
+    "start": 5.147,
+    "end": 12.283999999999999,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 3,
+    "text": "次に、複数の分割器を組み合わせ、候補の良し悪しを判定するようになりました。",
+    "reading": "次に、複数の分割器を組み合わせ、候補の良し悪しを判定するようになりました。",
+    "rate": 0.826,
+    "start": 13.164,
+    "end": 19.591,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.47
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 4,
+    "text": "最後の系列では、太陽全面を一度に扱います。",
+    "reading": "最後の系列では、太陽全面を一度に扱います。",
+    "rate": 0.78,
+    "start": 21.201,
+    "end": 25.608,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 5,
+    "text": "学習と検証に同じ観測日が入らないようにして、百四十五枚を検証に回しました。",
+    "reading": "学習と検証にオナジカンソクビが入らないようにして、ひゃくよんじゅうごまいを検証に回しました。",
+    "rate": 0.838,
+    "start": 27.858,
+    "end": 34.788,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 8,
+    "sentence": 6,
+    "text": "表の各段で対象も平均の取り方も違うため、ここからは同じ実験系列の中で比較していきます。",
+    "reading": "表の各段で対象も平均の取り方も違うため、ここからは同じ実験系列の中で比較していきます。",
+    "rate": 0.826,
+    "start": 35.628,
+    "end": 43.185,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 1,
+    "text": "横軸は、締め切り前に提出した順番です。",
+    "reading": "横軸は、締め切り前に提出した順番です。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 3.77,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 2,
+    "text": "青は公開スコア、緑は非公開スコアです。",
+    "reading": "青は公開スコア、緑は非公開スコアです。",
+    "rate": 0.832,
+    "start": 4.86,
+    "end": 8.397,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 3,
+    "text": "下にある五つの印は、評価を受けられなかった提出を表します。",
+    "reading": "下にある五つの印は、評価を受けられなかった提出を表します。",
+    "rate": 0.838,
+    "start": 9.487,
+    "end": 14.567,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.4
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 4,
+    "text": "ファイルを復号して画素を調べると、五件すべてで同じ位置に複数のマスクが重なっていました。",
+    "reading": "ファイルを復号して画素を調べると、五件すべてで同じ位置に複数のマスクが重なっていました。",
+    "rate": 0.774,
+    "start": 16.177,
+    "end": 23.284,
+    "rest": 2.487,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 5,
+    "text": "そこで、提出できる領域の条件と、分割精度そのものを分けて整理しました。",
+    "reading": "そこで、提出できる領域の条件と、分割精度そのものを分けて整理しました。",
+    "rate": 0.832,
+    "start": 25.720958333333332,
+    "end": 32.05495833333333,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 6,
+    "text": "右の表では、保存した出力と提出ファイルの中身が一致する場合だけ、モデルに得点を結び付けています。",
+    "reading": "右の表では、保存した出力と提出ファイルの中身が一致する場合だけ、モデルに得点を結び付けています。",
+    "rate": 0.838,
+    "start": 33.144958333333335,
+    "end": 41.104958333333336,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.49,
+      0.36
+    ]
+  },
+  {
+    "slide": 9,
+    "sentence": 7,
+    "text": "第九版については、保存していた予測を今回提出し、非公開の評価で零点三二を得ました。",
+    "reading": "第九版については、保存していた予測を今回提出し、非公開の評価で零点三二を得ました。",
+    "rate": 0.826,
+    "start": 42.19495833333333,
+    "end": 50.16195833333333,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.49,
+      0.46
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 1,
+    "text": "二つの分割器を組み合わせた系列では、初期の学習中に損失が計算できなくなりました。",
+    "reading": "二つの分割器を組み合わせた系列では、初期の学習中に損失が計算できなくなりました。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 6.93,
+    "rest": 1.924,
+    "kind": "figure",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 2,
+    "text": "修正後の二条件を同じ九十三枚で比べると、後の条件で PQ が上がりました。",
+    "reading": "修正後の二条件を同じきゅうじゅうさんまいで比べると、後の条件でピーキューが上がりました。",
+    "rate": 0.832,
+    "start": 8.804416666666667,
+    "end": 15.311416666666666,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 3,
+    "text": "ところが、公開スコアは同じで、非公開スコアはわずかに下がりました。",
+    "reading": "ところが、公開スコアは同じで、非公開スコアはわずかに下がりました。",
+    "rate": 0.786,
+    "start": 16.401416666666666,
+    "end": 22.045416666666668,
+    "rest": 2.89,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 4,
+    "text": "さらに、候補を切り出してもう一度分割する方法も調べました。",
+    "reading": "さらに、候補をきりだしてもう一度分割する方法も調べました。",
+    "rate": 0.826,
+    "start": 24.885416666666668,
+    "end": 29.622416666666666,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 5,
+    "text": "矩形を使う実験は最後まで実行されていましたが、改善幅は事前に決めた基準に届きませんでした。",
+    "reading": "矩形を使う実験は最後まで実行されていましたが、改善幅は事前に決めた基準に届きませんでした。",
+    "rate": 0.832,
+    "start": 30.712416666666666,
+    "end": 38.189416666666666,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 10,
+    "sentence": 6,
+    "text": "そのため、出力には元の予測がそのまま残りました。",
+    "reading": "そのため、出力には元の予測がそのまま残りました。",
+    "rate": 0.838,
+    "start": 39.27941666666667,
+    "end": 43.29941666666667,
+    "rest": 2.87,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 1,
+    "text": "ここからは、全面画像を使う実験です。",
+    "reading": "ここからは、ゼンメンガゾウを使う実験です。",
+    "rate": 0.8130000000000001,
+    "start": 0.17,
+    "end": 3.507,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 2,
+    "text": "左は観測画像です。",
+    "reading": "左は観測画像です。",
+    "rate": 0.801,
+    "start": 4.467,
+    "end": 6.226999999999999,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 11,
+    "sentence": 3,
+    "text": "中央では、太陽の縁に沿って、円を重ねています。",
+    "reading": "中央では、タイヨウノフチに沿って、円を重ねています。",
+    "rate": 0.78,
+    "start": 7.067,
+    "end": 11.701,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 4,
+    "text": "まず小さな画像で見当をつけ、次に細かく調べて、円の中心と半径を求めました。",
+    "reading": "まず小さな画像で見当をつけ、次に細かく調べて、円の中心と半径を求めました。",
+    "rate": 0.8130000000000001,
+    "start": 13.951,
+    "end": 21.108,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 5,
+    "text": "右は、小さな範囲の明るさの中央値を使って、点状の雑音を抑えた画像です。",
+    "reading": "右は、小さな範囲の明るさのチュウオウチを使って、点状の雑音を抑えた画像です。",
+    "rate": 0.801,
+    "start": 22.718,
+    "end": 29.772,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 6,
+    "text": "円盤の外側を黒くしています。",
+    "reading": "円盤の外側を黒くしています。",
+    "rate": 0.807,
+    "start": 30.732,
+    "end": 33.062,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 11,
+    "sentence": 7,
+    "text": "中央と縁では、まだ明るさに差が残っていますね。",
+    "reading": "中央とフチでは、まだ明るさに差が残っていますね。",
+    "rate": 0.8130000000000001,
+    "start": 33.902,
+    "end": 37.852000000000004,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 11,
+    "sentence": 8,
+    "text": "次に、この緩やかな変化を補正します。",
+    "reading": "次に、この緩やかな変化を補正します。",
+    "rate": 0.801,
+    "start": 38.732,
+    "end": 41.969,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 12,
+    "sentence": 1,
+    "text": "左の黄色い枠を、右の三枚で同じ大きさに拡大しています。",
+    "reading": "左の黄色い枠を、右のサンマイで同じ大きさに拡大しています。",
+    "rate": 0.801,
+    "start": 0.17,
+    "end": 5.39,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 12,
+    "sentence": 2,
+    "text": "一枚目は、雑音を抑えた直後です。",
+    "reading": "イチマイ目は、雑音を抑えた直後です。",
+    "rate": 0.807,
+    "start": 6.23,
+    "end": 9.46,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 12,
+    "sentence": 3,
+    "text": "次に、円盤の中心からの距離に応じて明るさを補正し、さらに、なだらかな偏りを三次の曲面で近似して取り除きました。",
+    "reading": "次に、円盤の中心からの距離に応じて明るさを補正し、さらに、なだらかな偏りをサンジノキョクメンで近似して取り除きました。",
+    "rate": 0.786,
+    "start": 10.34,
+    "end": 20.731,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.46,
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 12,
+    "sentence": 4,
+    "text": "右端は、場所ごとに濃淡を強調してから、値の範囲をそろえた画像です。",
+    "reading": "ミギハシは、場所ごとに濃淡を強調してから、アタイの範囲をそろえた画像です。",
+    "rate": 0.801,
+    "start": 22.981,
+    "end": 29.341,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.5,
+      0.43
+    ]
+  },
+  {
+    "slide": 12,
+    "sentence": 5,
+    "text": "暗い筋と周囲の違いにご注目ください。",
+    "reading": "暗い筋と周囲の違いにご注目ください。",
+    "rate": 0.807,
+    "start": 30.301,
+    "end": 33.421,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 12,
+    "sentence": 6,
+    "text": "こうして得た画像を、位置を変えずに、全面のままモデルに渡します。",
+    "reading": "こうして得た画像を、位置を変えずに、全面のままモデルに渡します。",
+    "rate": 0.8130000000000001,
+    "start": 34.261,
+    "end": 39.605000000000004,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 1,
+    "text": "古典的な処理の参考にしたのは、ユアンさんの博士論文の第二章です。",
+    "reading": "コテンテキナショリの参考にしたのは、ユアンさんのハクシロンブンのダイニショウです。",
+    "rate": 0.807,
+    "start": 0.17,
+    "end": 5.64,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 2,
+    "text": "左の枠を拡大しました。",
+    "reading": "左の枠を拡大しました。",
+    "rate": 0.8130000000000001,
+    "start": 6.52,
+    "end": 8.459999999999999,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 13,
+    "sentence": 3,
+    "text": "最初の図では、周囲より暗い画素ほど、ラプラシアンの応答が明るく表れます。",
+    "reading": "最初の図では、周囲より暗い画素ほど、ラプラシアンの応答が明るく表れます。",
+    "rate": 0.774,
+    "start": 9.38,
+    "end": 15.954,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 4,
+    "text": "この応答を、明るさの範囲ごとに平均して、暗い部分を取り出すしきい値を決めます。",
+    "reading": "この応答を、明るさの範囲ごとに平均して、暗い部分を取り出すシキイチを決めます。",
+    "rate": 0.807,
+    "start": 18.204,
+    "end": 24.918,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 5,
+    "text": "中央では、小さな白い点が数多く残っています。",
+    "reading": "中央では、小さな白い点が数多く残っています。",
+    "rate": 0.8130000000000001,
+    "start": 25.758,
+    "end": 29.835,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 6,
+    "text": "右端は、面積や長さ、太陽の縁からの距離で候補を絞った結果です。",
+    "reading": "ミギハシは、面積や長さ、タイヨウノフチカラの距離で候補を絞った結果です。",
+    "rate": 0.801,
+    "start": 30.715,
+    "end": 36.809,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 13,
+    "sentence": 7,
+    "text": "こうした条件は、今回のデータに合わせて設定しました。",
+    "reading": "こうした条件は、今回のデータに合わせて設定しました。",
+    "rate": 0.807,
+    "start": 37.729,
+    "end": 42.025999999999996,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 1,
+    "text": "左端には、補正した入力画像の一部を置きました。",
+    "reading": "ヒダリハシには、補正した入力画像の一部を置きました。",
+    "rate": 0.807,
+    "start": 0.17,
+    "end": 4.43,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 2,
+    "text": "中央の図で、左から下へたどってください。",
+    "reading": "中央の図で、左から下へたどってください。",
+    "rate": 0.8130000000000001,
+    "start": 5.31,
+    "end": 8.8,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 3,
+    "text": "画像を三回縮小して、少し離れた場所との関係を捉えます。",
+    "reading": "画像をサンカイ縮小して、少し離れた場所との関係を捉えます。",
+    "rate": 0.774,
+    "start": 9.72,
+    "end": 14.877,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 4,
+    "text": "次に右側で、元の大きさに戻します。",
+    "reading": "次に右側で、元の大きさに戻します。",
+    "rate": 0.807,
+    "start": 17.127,
+    "end": 20.416999999999998,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.4
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 5,
+    "text": "このとき、点線の経路を通して、縮小する前に得た細かい位置の情報も渡します。",
+    "reading": "このとき、点線の経路を通して、縮小する前に得た細かい位置の情報も渡します。",
+    "rate": 0.8130000000000001,
+    "start": 21.257,
+    "end": 28.264000000000003,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.5
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 6,
+    "text": "右端で白く見えるのが、前景である確率の高い部分です。",
+    "reading": "ミギハシで白く見えるのが、前景である確率の高い部分です。",
+    "rate": 0.801,
+    "start": 29.144,
+    "end": 33.980999999999995,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 14,
+    "sentence": 7,
+    "text": "この段階では、まだ一本ずつに番号は付いていません。",
+    "reading": "この段階では、まだ一本ずつに番号は付いていません。",
+    "rate": 0.807,
+    "start": 34.901,
+    "end": 39.201,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 15,
+    "sentence": 1,
+    "text": "左は学習中の損失、右は検証用の Dice です。",
+    "reading": "左は学習中の損失、右は検証用のダイスです。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 4.58,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.41
+    ]
+  },
+  {
+    "slide": 15,
+    "sentence": 2,
+    "text": "一枚に複数の注釈があるときは、学習のたびに全員の印を重ねずに、エポックごとに担当する注釈者を切り替えました。",
+    "reading": "イチマイに複数の注釈があるときは、学習のたびに全員の印を重ねずに、エポックごとに担当する注釈者を切り替えました。",
+    "rate": 0.826,
+    "start": 5.42,
+    "end": 15.244,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 15,
+    "sentence": 3,
+    "text": "左の青い線は後半も下がっています。",
+    "reading": "左の青い線は後半も下がっています。",
+    "rate": 0.832,
+    "start": 16.854,
+    "end": 19.753999999999998,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 15,
+    "sentence": 4,
+    "text": "しかし右の曲線は、第九エポックで最も高くなり、その後は上下しています。",
+    "reading": "しかし右の曲線は、だいきゅうエポックで最も高くなり、その後は上下しています。",
+    "rate": 0.786,
+    "start": 20.674,
+    "end": 27.198,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.47
+    ]
+  },
+  {
+    "slide": 15,
+    "sentence": 5,
+    "text": "そこで、縦の破線の位置の重みを基準にしました。",
+    "reading": "そこで、縦の破線の位置の重みを基準にしました。",
+    "rate": 0.826,
+    "start": 29.448,
+    "end": 33.235,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 15,
+    "sentence": 6,
+    "text": "ここで使った検証画像が後の比較にも登場する点に注意してください。",
+    "reading": "ここで使った検証画像が後の比較にも登場する点に注意してください。",
+    "rate": 0.832,
+    "start": 34.075,
+    "end": 39.175000000000004,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 16,
+    "sentence": 1,
+    "text": "左の黄色い枠の中に、横に伸びる筋があります。",
+    "reading": "左の黄色い枠の中に、横に伸びる筋があります。",
+    "rate": 0.801,
+    "start": 0.17,
+    "end": 4.18,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 16,
+    "sentence": 2,
+    "text": "最初の拡大図では、明るいほど、モデルが前景らしいと考えた画素です。",
+    "reading": "最初の拡大図では、明るいほど、モデルが前景らしいと考えた画素です。",
+    "rate": 0.807,
+    "start": 5.14,
+    "end": 11.187,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.44
+    ]
+  },
+  {
+    "slide": 16,
+    "sentence": 3,
+    "text": "次の白黒画像は、確率が半分以上の場所を白く塗ったものです。",
+    "reading": "次の白黒画像は、確率が半分以上の場所を白く塗ったものです。",
+    "rate": 0.786,
+    "start": 12.027,
+    "end": 17.494,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 16,
+    "sentence": 4,
+    "text": "右端を見ると、途中で色が変わっています。",
+    "reading": "ミギハシを見ると、途中で色が変わっています。",
+    "rate": 0.801,
+    "start": 19.744,
+    "end": 23.211,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 16,
+    "sentence": 5,
+    "text": "斜めも含めて隣り合う画素に同じ番号を付けると、筋の途中に切れ目があり、別々の個体になりました。",
+    "reading": "斜めも含めて隣り合う画素に同じ番号を付けると、筋の途中に切れ目があり、別々の個体になりました。",
+    "rate": 0.807,
+    "start": 24.131,
+    "end": 32.215,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 16,
+    "sentence": 6,
+    "text": "専門家が一本としたものが、なぜ二本と数えられるかが分かります。",
+    "reading": "専門家が一本としたものが、なぜ二本と数えられるかが分かります。",
+    "rate": 0.8130000000000001,
+    "start": 33.175,
+    "end": 38.305,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 1,
+    "text": "一つの点が、検証画像一枚に対応します。",
+    "reading": "一つの点が、検証画像イチマイに対応します。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 3.967,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 2,
+    "text": "横軸も縦軸も、基準の U-Net の値から、古典的な方法の値を引いています。",
+    "reading": "横軸も縦軸も、基準のユーネットのアタイから、古典的な方法のアタイを引いています。",
+    "rate": 0.832,
+    "start": 4.807,
+    "end": 11.621,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 3,
+    "text": "右へ行くほど画素の重なりが増え、上へ行くほど個体の対応がよくなります。",
+    "reading": "右へ行くほど画素のかさなりが増え、上へ行くほど個体の対応がよくなります。",
+    "rate": 0.838,
+    "start": 12.541,
+    "end": 17.978,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 4,
+    "text": "注目していただきたいのは、右下の三角の印です。",
+    "reading": "注目していただきたいのは、右下の三角の印です。",
+    "rate": 0.826,
+    "start": 19.588,
+    "end": 23.598,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.39
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 5,
+    "text": "この条件に当てはまるのは、三十七枚です。",
+    "reading": "この条件に当てはまるのは、サンジュウナナマイです。",
+    "rate": 0.78,
+    "start": 24.438,
+    "end": 28.118,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 6,
+    "text": "前景の抽出が改善しても、一本ずつの認識が難しいままの画像があるわけです。",
+    "reading": "前景の抽出が改善しても、一本ずつの認識が難しいままの画像があるわけです。",
+    "rate": 0.838,
+    "start": 30.368,
+    "end": 36.835,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 17,
+    "sentence": 7,
+    "text": "実際の見え方を、次の二つの例で確認します。",
+    "reading": "実際の見え方を、次の二つの例で確認します。",
+    "rate": 0.826,
+    "start": 37.755,
+    "end": 41.705000000000005,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 1,
+    "text": "二つの極端な例を、順にお見せします。",
+    "reading": "二つの極端な例を、順にお見せします。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 3.4499999999999997,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 2,
+    "text": "最初は、画像全体の Dice が最も大きく伸びた例です。",
+    "reading": "最初は、画像全体のダイスが最も大きく伸びた例です。",
+    "rate": 0.826,
+    "start": 4.33,
+    "end": 8.8,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 3,
+    "text": "黄色い枠を拡大すると、横に短く伸びた暗い部分が見えます。",
+    "reading": "黄色い枠を拡大すると、横に短く伸びた暗い部分が見えます。",
+    "rate": 0.78,
+    "start": 9.72,
+    "end": 15.02,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 4,
+    "text": "古典的な方法と、基準の U-Net の結果を比べてください。",
+    "reading": "古典的な方法と、基準のユーネットの結果を比べてください。",
+    "rate": 0.838,
+    "start": 17.27,
+    "end": 21.967,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 5,
+    "text": "右端で緑が広がっている部分は、注釈と予測が一致した画素です。",
+    "reading": "ミギハシで緑が広がっている部分は、注釈と予測が一致した画素です。",
+    "rate": 0.826,
+    "start": 22.807,
+    "end": 28.163999999999998,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 6,
+    "text": "この筋については、個体としても正しく対応しました。",
+    "reading": "この筋については、個体としても正しく対応しました。",
+    "rate": 0.832,
+    "start": 29.044,
+    "end": 33.051,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 18,
+    "sentence": 7,
+    "text": "続いて、逆に重なりが失われた例です。",
+    "reading": "続いて、逆にかさなりが失われた例です。",
+    "rate": 0.838,
+    "start": 33.971,
+    "end": 37.297999999999995,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 1,
+    "text": "今度は、太陽の左下をご覧ください。",
+    "reading": "今度は、太陽の左下をご覧ください。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 3.44,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 2,
+    "text": "拡大した範囲の大きさは、先ほどと同じです。",
+    "reading": "拡大した範囲の大きさは、先ほどと同じです。",
+    "rate": 0.832,
+    "start": 4.36,
+    "end": 8.01,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.41
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 3,
+    "text": "右端には、青い領域だけが残っています。",
+    "reading": "ミギハシには、青い領域だけが残っています。",
+    "rate": 0.786,
+    "start": 8.97,
+    "end": 12.567,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 4,
+    "text": "専門家が印を付けた部分に、基準モデルの予測が重なっていません。",
+    "reading": "専門家が印を付けた部分に、基準モデルの予測が重なっていません。",
+    "rate": 0.826,
+    "start": 14.817,
+    "end": 20.004,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 5,
+    "text": "この画像で印が付いたのは、この一か所だけでした。",
+    "reading": "この画像で印が付いたのは、このイッカショだけでした。",
+    "rate": 0.832,
+    "start": 21.614,
+    "end": 25.371000000000002,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 6,
+    "text": "別の場所には予測が三つありましたが、画素の重なりはゼロでした。",
+    "reading": "別の場所には予測がミッツありましたが、画素のかさなりはゼロでした。",
+    "rate": 0.838,
+    "start": 26.291,
+    "end": 31.038,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 19,
+    "sentence": 7,
+    "text": "ここで示した両端の例だけでは、全体の傾向を判断できない点にもご注意ください。",
+    "reading": "ここで示した両端の例だけでは、全体の傾向を判断できない点にもご注意ください。",
+    "rate": 0.826,
+    "start": 31.998,
+    "end": 38.465,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 20,
+    "sentence": 1,
+    "text": "次に、太陽の中央より少し左下にある、非常に細い筋です。",
+    "reading": "次に、太陽の中央より少し左下にある、非常に細い筋です。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 5.697,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.42
+    ]
+  },
+  {
+    "slide": 20,
+    "sentence": 2,
+    "text": "水色で示した一本の筋に沿って、右の画像の緑と青を目で追ってみてください。",
+    "reading": "水色で示した一本の筋に沿って、右の画像の緑と青を目で追ってみてください。",
+    "rate": 0.838,
+    "start": 6.657,
+    "end": 12.767,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.41
+    ]
+  },
+  {
+    "slide": 20,
+    "sentence": 3,
+    "text": "緑は拾えた部分です。",
+    "reading": "緑は拾えた部分です。",
+    "rate": 0.774,
+    "start": 13.607,
+    "end": 15.497,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 20,
+    "sentence": 4,
+    "text": "青い部分は取りこぼしています。",
+    "reading": "青い部分は取りこぼしています。",
+    "rate": 0.832,
+    "start": 17.747,
+    "end": 19.756999999999998,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 20,
+    "sentence": 5,
+    "text": "この一本に対しては、注釈の面積の七割ほどに予測が重なりました。",
+    "reading": "この一本に対しては、注釈の面積のナナワリほどに予測がかさなりました。",
+    "rate": 0.838,
+    "start": 21.367,
+    "end": 26.784,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 20,
+    "sentence": 6,
+    "text": "しかし、二つの予測に分かれ、それぞれを一本の注釈と比べると、どちらも対応の条件を満たしません。",
+    "reading": "しかし、二つの予測に分かれ、それぞれを一本の注釈と比べると、どちらも対応の条件を満たしません。",
+    "rate": 0.826,
+    "start": 27.744,
+    "end": 36.228,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.47,
+      0.48,
+      0.45
+    ]
+  },
+  {
+    "slide": 20,
+    "sentence": 7,
+    "text": "こうした問題に、後処理でどう向き合えるでしょうか。",
+    "reading": "こうした問題に、後処理でどう向き合えるでしょうか。",
+    "rate": 0.832,
+    "start": 37.068,
+    "end": 40.608,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.41
+    ]
+  },
+  {
+    "slide": 21,
+    "sentence": 1,
+    "text": "上の二本は、前景を決めるしきい値を同じにして、学習済みの重みを変えた結果です。",
+    "reading": "上の二本は、前景を決めるシキイチを同じにして、学習済みの重みを変えた結果です。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 6.784,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 21,
+    "sentence": 2,
+    "text": "緑の棒が少し伸びています。",
+    "reading": "緑の棒が少し伸びています。",
+    "rate": 0.826,
+    "start": 7.744,
+    "end": 9.754,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 21,
+    "sentence": 3,
+    "text": "次に、上から三本目の青い棒をご覧ください。",
+    "reading": "次に、上から三本目の青い棒をご覧ください。",
+    "rate": 0.832,
+    "start": 10.594,
+    "end": 14.574,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 21,
+    "sentence": 4,
+    "text": "元の重みを使ったまま、しきい値と面積の下限を調整しただけで、さらに大きな変化が現れました。",
+    "reading": "元の重みを使ったまま、シキイチと面積の下限を調整しただけで、さらに大きな変化が現れました。",
+    "rate": 0.838,
+    "start": 16.184,
+    "end": 23.964000000000002,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.44
+    ]
+  },
+  {
+    "slide": 21,
+    "sentence": 5,
+    "text": "一番下は、重みと後処理の双方を変えた条件です。",
+    "reading": "一番下は、重みと後処理の双方を変えた条件です。",
+    "rate": 0.774,
+    "start": 24.884,
+    "end": 29.481,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 21,
+    "sentence": 6,
+    "text": "この順序で調べると、改善のすべてを追加学習で説明するのは難しいと分かります。",
+    "reading": "この順序で調べると、改善のすべてを追加学習で説明するのは難しいと分かります。",
+    "rate": 0.832,
+    "start": 31.731,
+    "end": 38.268,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 1,
+    "text": "先ほど途中で切れた、左下の筋に戻ります。",
+    "reading": "先ほど途中で切れた、左下の筋に戻ります。",
+    "rate": 0.801,
+    "start": 0.17,
+    "end": 3.88,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 2,
+    "text": "ここからは幅が四のモデルを使い、重みは固定します。",
+    "reading": "ここからはハバガヨンのモデルを使い、重みは固定します。",
+    "rate": 0.807,
+    "start": 4.76,
+    "end": 9.067,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 3,
+    "text": "水色の注釈では一本ですが、基準の予測では色が二つに分かれます。",
+    "reading": "水色の注釈では一本ですが、基準の予測では色が二つに分かれます。",
+    "rate": 0.786,
+    "start": 9.987,
+    "end": 15.744,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 4,
+    "text": "右端では、候補を作るしきい値を下げ、近い断片をまとめた上で、残すものを選びました。",
+    "reading": "ミギハシでは、候補を作るシキイチを下げ、近い断片をまとめた上で、残すものを選びました。",
+    "rate": 0.801,
+    "start": 17.994,
+    "end": 25.448,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.46,
+      0.47,
+      0.37
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 5,
+    "text": "同じ色は同じ個体です。",
+    "reading": "同じ色は同じ個体です。",
+    "rate": 0.807,
+    "start": 26.288,
+    "end": 28.188,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 22,
+    "sentence": 6,
+    "text": "まとめるために一時的に領域を広げても、広げた分を面積には加えません。",
+    "reading": "まとめるために一時的に領域を広げても、広げた分を面積には加えません。",
+    "rate": 0.8130000000000001,
+    "start": 29.068,
+    "end": 35.278,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 22,
+    "sentence": 7,
+    "text": "この例では、一本として対応できました。",
+    "reading": "この例では、一本として対応できました。",
+    "rate": 0.801,
+    "start": 36.198,
+    "end": 39.468,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 23,
+    "sentence": 1,
+    "text": "左は特徴幅が四、右は八のモデルです。",
+    "reading": "左は特徴ハバガヨン、右は八のモデルです。",
+    "rate": 0.807,
+    "start": 0.17,
+    "end": 3.907,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 23,
+    "sentence": 2,
+    "text": "それぞれの組で、左から基準、近接領域の統合と面積制限、最後に学習した選別器を使う条件を示しています。",
+    "reading": "それぞれの組で、左から基準、近接領域の統合と面積制限、最後に学習した選別器を使う条件を示しています。",
+    "rate": 0.8130000000000001,
+    "start": 4.827,
+    "end": 15.131,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.47,
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 23,
+    "sentence": 3,
+    "text": "選別器は、形や面積に加えて、周囲との明るさの差などを使います。",
+    "reading": "選別器は、形や面積に加えて、周囲との明るさの差などを使います。",
+    "rate": 0.801,
+    "start": 16.741,
+    "end": 22.817999999999998,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.49
+    ]
+  },
+  {
+    "slide": 23,
+    "sentence": 4,
+    "text": "学習画像を観測日で五つに分け、選別器が学習に使わなかった日の候補を採点して、採択の基準を決めました。",
+    "reading": "学習画像をかんそくびで五つに分け、選別器が学習に使わなかった日の候補を採点して、採択の基準を決めました。",
+    "rate": 0.807,
+    "start": 23.658,
+    "end": 33.128,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.42,
+      0.5
+    ]
+  },
+  {
+    "slide": 23,
+    "sentence": 5,
+    "text": "両方の幅で緑の棒が最も高くなります。",
+    "reading": "両方の幅で緑の棒が最も高くなります。",
+    "rate": 0.786,
+    "start": 34.008,
+    "end": 37.438,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 23,
+    "sentence": 6,
+    "text": "ただし候補を作る条件も変えたため、組合せとしての効果です。",
+    "reading": "ただし候補を作る条件も変えたため、組合せとしての効果です。",
+    "rate": 0.801,
+    "start": 39.688,
+    "end": 44.555,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 1,
+    "text": "円盤の右下の枠をご覧ください。",
+    "reading": "円盤の右下の枠をご覧ください。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 2.82,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 24,
+    "sentence": 2,
+    "text": "今回は、基準の条件で誤検出が多かった画像を選びました。",
+    "reading": "今回は、基準の条件でゴケンシュツが多かった画像を選びました。",
+    "rate": 0.826,
+    "start": 3.78,
+    "end": 8.637,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 3,
+    "text": "朱色は、この注釈者が印を付けなかった場所に、モデルが出した予測です。",
+    "reading": "シュイロは、この注釈者が印を付けなかった場所に、モデルが出した予測です。",
+    "rate": 0.78,
+    "start": 9.477,
+    "end": 15.674,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.48
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 4,
+    "text": "右端では、大きな朱色の領域が消えています。",
+    "reading": "ミギハシでは、大きなシュイロの領域が消えています。",
+    "rate": 0.838,
+    "start": 17.924,
+    "end": 21.753999999999998,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 5,
+    "text": "この一枚の同じ注釈に対して、誤検出は二十一件から九件に減りました。",
+    "reading": "このイチマイの同じ注釈に対して、ゴケンシュツはニジュウイッケンからキュウケンに減りました。",
+    "rate": 0.826,
+    "start": 22.674,
+    "end": 28.733999999999998,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 6,
+    "text": "ただし、ここでの誤検出とは、あくまで参照マスクとの関係です。",
+    "reading": "ただし、ここでのゴケンシュツとは、あくまで参照マスクとの関係です。",
+    "rate": 0.832,
+    "start": 29.694,
+    "end": 34.978,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "slide": 24,
+    "sentence": 7,
+    "text": "太陽の上に構造が存在しないとは言い切れません。",
+    "reading": "太陽の上に構造が存在しないとは言い切れません。",
+    "rate": 0.838,
+    "start": 35.818,
+    "end": 39.378,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 25,
+    "sentence": 1,
+    "text": "先ほどは、近くの断片をまとめることで一本を取り戻せました。",
+    "reading": "先ほどは、近くの断片をまとめることで一本を取り戻せました。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 4.957,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 25,
+    "sentence": 2,
+    "text": "今度は、左下の枠で、逆のことが起きています。",
+    "reading": "今度は、左下の枠で、逆のことが起きています。",
+    "rate": 0.832,
+    "start": 5.797,
+    "end": 9.977,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.41,
+      0.5
+    ]
+  },
+  {
+    "slide": 25,
+    "sentence": 3,
+    "text": "拡大図の色は、一本ごとの番号を表します。",
+    "reading": "拡大図の色は、一本ごとの番号を表します。",
+    "rate": 0.786,
+    "start": 10.857,
+    "end": 14.956999999999999,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 25,
+    "sentence": 4,
+    "text": "専門家は二本に分けています。",
+    "reading": "専門家は二本に分けています。",
+    "rate": 0.826,
+    "start": 17.207,
+    "end": 19.297,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 25,
+    "sentence": 5,
+    "text": "中央の基準でも別々に捉えましたが、右端では同じ色になりました。",
+    "reading": "中央の基準でも別々に捉えましたが、ミギハシでは同じ色になりました。",
+    "rate": 0.832,
+    "start": 20.257,
+    "end": 25.607,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.44
+    ]
+  },
+  {
+    "slide": 25,
+    "sentence": 6,
+    "text": "一つにまとめた結果、どちらの注釈と比べても、重なりは半分に届きません。",
+    "reading": "一つにまとめた結果、どちらの注釈と比べても、かさなりは半分に届きません。",
+    "rate": 0.838,
+    "start": 26.447,
+    "end": 32.774,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.44,
+      0.45
+    ]
+  },
+  {
+    "slide": 25,
+    "sentence": 7,
+    "text": "画素を多く拾っていても、個体の評価が下がる例です。",
+    "reading": "画素を多く拾っていても、個体の評価が下がる例です。",
+    "rate": 0.826,
+    "start": 33.654,
+    "end": 37.751000000000005,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 1,
+    "text": "円盤の左端に移ります。",
+    "reading": "円盤のヒダリハシに移ります。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 2.2199999999999998,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 26,
+    "sentence": 2,
+    "text": "水色の印に沿って、縦に長く伸びる筋をたどってください。",
+    "reading": "水色の印に沿って、縦に長く伸びる筋をたどってください。",
+    "rate": 0.838,
+    "start": 3.1,
+    "end": 7.7669999999999995,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 3,
+    "text": "中央の予測では、一部が緑になっていますが、残りは青です。",
+    "reading": "中央の予測では、一部が緑になっていますが、残りは青です。",
+    "rate": 0.774,
+    "start": 8.687,
+    "end": 14.064,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.47
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 4,
+    "text": "右端では、その緑もなくなりました。",
+    "reading": "ミギハシでは、その緑もなくなりました。",
+    "rate": 0.832,
+    "start": 16.314,
+    "end": 19.194,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.44
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 5,
+    "text": "位置や明るさの特徴を使うと、縁の近くで本物の候補まで落とす可能性があります。",
+    "reading": "位置や明るさの特徴を使うと、フチのチカクで本物の候補まで落とす可能性があります。",
+    "rate": 0.838,
+    "start": 20.804,
+    "end": 27.211,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 6,
+    "text": "ただし、この一例から原因までは分かりません。",
+    "reading": "ただし、この一例から原因までは分かりません。",
+    "rate": 0.826,
+    "start": 28.091,
+    "end": 31.698,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 26,
+    "sentence": 7,
+    "text": "次に、こうした成功と失敗をすべて含めて、平均の差をどこまで信頼できるかを考えます。",
+    "reading": "次に、こうした成功と失敗をすべて含めて、平均の差をどこまで信頼できるかを考えます。",
+    "rate": 0.832,
+    "start": 32.618,
+    "end": 39.938,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.48,
+      0.48
+    ]
+  },
+  {
+    "slide": 27,
+    "sentence": 1,
+    "text": "点は平均の差を表し、横線はその不確かさを表します。",
+    "reading": "点は平均の差を表し、横線はその不確かさを表します。",
+    "rate": 0.807,
+    "start": 0.17,
+    "end": 5.15,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.44
+    ]
+  },
+  {
+    "slide": 27,
+    "sentence": 2,
+    "text": "同じ日に撮られた画像には共通する特徴があるため、一枚ずつ独立に選び直すのではなく、同じ日の画像をひとまとめにして、一万回選び直しました。",
+    "reading": "同じ日に撮られた画像には共通する特徴があるため、イチマイずつ独立に選び直すのではなく、同じ日の画像をひとまとめにして、一万回選び直しました。",
+    "rate": 0.801,
+    "start": 6.03,
+    "end": 18.464,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.46,
+      0.47,
+      0.46
+    ]
+  },
+  {
+    "slide": 27,
+    "sentence": 3,
+    "text": "中央の二本では、区間全体がゼロより右にあります。",
+    "reading": "中央の二本では、区間全体がゼロより右にあります。",
+    "rate": 0.801,
+    "start": 20.074,
+    "end": 24.331000000000003,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 27,
+    "sentence": 4,
+    "text": "一番下は、選別後に二つのモデルを見比べたときの差です。",
+    "reading": "一番下は、選別後に二つのモデルを見比べたときの差です。",
+    "rate": 0.78,
+    "start": 25.291,
+    "end": 30.201,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 27,
+    "sentence": 5,
+    "text": "この区間はゼロをまたぎます。",
+    "reading": "この区間はゼロをまたぎます。",
+    "rate": 0.8130000000000001,
+    "start": 32.451,
+    "end": 34.331,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 27,
+    "sentence": 6,
+    "text": "学習時間や教師の作り方も違うので、幅を狭くしたほうが優れているとは言えません。",
+    "reading": "学習時間や教師の作り方も違うので、幅を狭くしたほうが優れているとは言えません。",
+    "rate": 0.801,
+    "start": 35.211,
+    "end": 41.841,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 1,
+    "text": "細長い筋の中心を意識して学習すると、一本の形を保ちやすくなるかもしれません。",
+    "reading": "細長い筋の中心を意識して学習すると、一本の形を保ちやすくなるかもしれません。",
+    "rate": 0.8130000000000001,
+    "start": 0.17,
+    "end": 7.007,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 2,
+    "text": "そこで、中央の条件ではマスクに加えて、中心線も予測させました。",
+    "reading": "そこで、中央の条件ではマスクに加えて、ちゅうしんせんも予測させました。",
+    "rate": 0.801,
+    "start": 7.927,
+    "end": 13.834,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.48
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 3,
+    "text": "右端では、さらに個体ごとのつながりを重視する損失を加えました。",
+    "reading": "ミギハシでは、さらに個体ごとのつながりを重視する損失を加えました。",
+    "rate": 0.8130000000000001,
+    "start": 14.794,
+    "end": 20.054000000000002,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 4,
+    "text": "青い棒を見ると、中心線を加えた条件では改善しましたが、右端では最初の条件を下回りました。",
+    "reading": "青い棒を見ると、ちゅうしんせんを加えた条件では改善しましたが、ミギハシでは最初の条件を下回りました。",
+    "rate": 0.774,
+    "start": 21.664,
+    "end": 30.431,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.48
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 5,
+    "text": "どの条件も学習は五エポックで、同じしきい値を使っています。",
+    "reading": "どの条件も学習は五エポックで、同じシキイチを使っています。",
+    "rate": 0.801,
+    "start": 32.681,
+    "end": 37.587999999999994,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 28,
+    "sentence": 6,
+    "text": "長く学習した場合の効果については、まだ判断できません。",
+    "reading": "長く学習した場合の効果については、まだ判断できません。",
+    "rate": 0.807,
+    "start": 38.508,
+    "end": 43.288000000000004,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 29,
+    "sentence": 1,
+    "text": "ここからは、テスト画像百八十枚での検証です。",
+    "reading": "ここからは、テスト画像ひゃくはちじゅうまいでの検証です。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 4.25,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 29,
+    "sentence": 2,
+    "text": "保存していた重みを読み込み、学習をやり直さずに、四通りの予測を提出しました。",
+    "reading": "保存していた重みを読み込み、学習をやり直さずに、四通りの予測を提出しました。",
+    "rate": 0.826,
+    "start": 5.13,
+    "end": 11.797,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.47
+    ]
+  },
+  {
+    "slide": 29,
+    "sentence": 3,
+    "text": "表の非公開スコアの列をご覧ください。",
+    "reading": "表の非公開スコアの列をご覧ください。",
+    "rate": 0.78,
+    "start": 13.407,
+    "end": 16.347,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 29,
+    "sentence": 4,
+    "text": "幅が四のモデルでは、零点二五から零点二八に上がりました。",
+    "reading": "ハバガヨンのモデルでは、レーテンニゴからレーテンニハチに上がりました。",
+    "rate": 0.786,
+    "start": 18.597,
+    "end": 23.444000000000003,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 29,
+    "sentence": 5,
+    "text": "幅が八の場合も、同じだけ上がっています。",
+    "reading": "ハバガハチの場合も、同じだけ上がっています。",
+    "rate": 0.826,
+    "start": 25.694,
+    "end": 29.051,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 29,
+    "sentence": 6,
+    "text": "どちらも候補の作り方と選び方を合わせた変更です。",
+    "reading": "どちらも候補の作り方と選び方を合わせた変更です。",
+    "rate": 0.832,
+    "start": 29.931,
+    "end": 33.681,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 29,
+    "sentence": 7,
+    "text": "これらは、締め切り後に追加した検証ですので、当時の順位とは区別して扱います。",
+    "reading": "これらは、締め切り後に追加した検証ですので、当時の順位とは区別して扱います。",
+    "rate": 0.838,
+    "start": 34.601,
+    "end": 40.961,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.43,
+      0.46
+    ]
+  },
+  {
+    "slide": 30,
+    "sentence": 1,
+    "text": "こちらは、テスト画像の右下を拡大したものです。",
+    "reading": "こちらは、テスト画像の右下を拡大したものです。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 3.9699999999999998,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 30,
+    "sentence": 2,
+    "text": "左から、検出器を使った方法、複数の分割器を組み合わせた方法、今回追加で提出した方法です。",
+    "reading": "左から、検出器を使った方法、複数の分割器を組み合わせた方法、今回追加で提出した方法です。",
+    "rate": 0.826,
+    "start": 5.06,
+    "end": 14.024000000000001,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.49,
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 30,
+    "sentence": 3,
+    "text": "緑は、それぞれの提出ファイルから読み戻した予測です。",
+    "reading": "緑は、それぞれの提出ファイルから読み戻した予測です。",
+    "rate": 0.78,
+    "start": 15.114,
+    "end": 19.584,
+    "rest": 2.865,
+    "kind": "finding",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 30,
+    "sentence": 4,
+    "text": "最初の二つがよく似た場所に領域を出す一方で、右端では、同じ筋に対応する領域が見当たりません。",
+    "reading": "最初の二つがよく似た場所に領域を出す一方で、ミギハシでは、同じ筋に対応する領域が見当たりません。",
+    "rate": 0.838,
+    "start": 22.398833333333332,
+    "end": 30.655833333333334,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.42,
+      0.46
+    ]
+  },
+  {
+    "slide": 30,
+    "sentence": 5,
+    "text": "こうした違いが大きい場所を選んでいます。",
+    "reading": "こうした違いが大きい場所を選んでいます。",
+    "rate": 0.826,
+    "start": 31.745833333333334,
+    "end": 34.365833333333335,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 30,
+    "sentence": 6,
+    "text": "正解が公開されていないため、この場所でどれが正しいかは判断できません。",
+    "reading": "正解が公開されていないため、この場所でどれが正しいかは判断できません。",
+    "rate": 0.832,
+    "start": 35.45583333333333,
+    "end": 40.98283333333333,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 1,
+    "text": "ここからは、手元で作ったモデルを追加で検証します。",
+    "reading": "ここからは、手元で作ったモデルを追加で検証します。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 4.32,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 2,
+    "text": "表の二行目と三行目を見比べてください。",
+    "reading": "表の二行目と三行目を見比べてください。",
+    "rate": 0.838,
+    "start": 5.41,
+    "end": 8.370000000000001,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 31,
+    "sentence": 3,
+    "text": "学習済みの重みを固定し、前景のしきい値を上げ、三百五十画素に満たない候補を取り除きました。",
+    "reading": "学習済みの重みを固定し、前景のシキイチを上げ、三百五十画素に満たない候補を取り除きました。",
+    "rate": 0.774,
+    "start": 9.46,
+    "end": 17.624000000000002,
+    "rest": 2.3,
+    "kind": "finding",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 4,
+    "text": "非公開スコアは、零点一三から零点二二に上がっています。",
+    "reading": "非公開スコアは、零点一三から零点二二に上がっています。",
+    "rate": 0.832,
+    "start": 19.874,
+    "end": 24.764,
+    "rest": 1.045,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 5,
+    "text": "下の二行は、学習時の損失の重みを変えたモデルです。",
+    "reading": "下の二行は、学習時の損失の重みを変えたモデルです。",
+    "rate": 0.838,
+    "start": 25.759125,
+    "end": 30.119125,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.47
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 6,
+    "text": "こちらでも、判定条件を調整した場合に得点が上がりました。",
+    "reading": "こちらでも、判定条件を調整した場合に得点が上がりました。",
+    "rate": 0.826,
+    "start": 31.079125,
+    "end": 36.016125,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 31,
+    "sentence": 7,
+    "text": "学習による差と、判定条件による差を分けて考える必要があります。",
+    "reading": "学習による差と、判定条件による差を分けて考える必要があります。",
+    "rate": 0.832,
+    "start": 36.856125,
+    "end": 42.326125,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 32,
+    "sentence": 1,
+    "text": "次は、近くにある二本の筋を見分ける実験です。",
+    "reading": "次は、近くにある二本の筋を見分ける実験です。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 4.057,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 32,
+    "sentence": 2,
+    "text": "右端の列をご覧ください。",
+    "reading": "ミギハシの列をご覧ください。",
+    "rate": 0.826,
+    "start": 5.147,
+    "end": 7.187,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 32,
+    "sentence": 3,
+    "text": "四番目のモデルでは、隣り合う画素が同じフィラメントに属するかどうかも学習します。",
+    "reading": "四番目のモデルでは、隣り合う画素が同じフィラメントに属するかどうかも学習します。",
+    "rate": 0.832,
+    "start": 8.277,
+    "end": 14.294,
+    "rest": 1.95,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 32,
+    "sentence": 4,
+    "text": "元の実験は、第四エポックの途中で止まっていました。",
+    "reading": "元の実験は、第四エポックの途中で止まっていました。",
+    "rate": 0.838,
+    "start": 16.194,
+    "end": 20.351,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 32,
+    "sentence": 5,
+    "text": "そこで、第三エポック終了時の重みと最適化の状態を別の場所に復元し、残りの二回を実行しました。",
+    "reading": "そこで、第三エポック終了時の重みと最適化の状態を別の場所に復元し、残りの二回を実行しました。",
+    "rate": 0.826,
+    "start": 21.441,
+    "end": 29.978,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.48
+    ]
+  },
+  {
+    "slide": 32,
+    "sentence": 6,
+    "text": "次の画像では、同じ学習結果を使い、隣の画素とつなぐ方法だけを変えます。",
+    "reading": "次の画像では、同じ学習結果を使い、隣の画素とつなぐ方法だけを変えます。",
+    "rate": 0.832,
+    "start": 31.068,
+    "end": 37.605000000000004,
+    "rest": 2.744,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.5,
+      0.46
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 1,
+    "text": "左の全面画像の下側、黄色い枠を拡大します。",
+    "reading": "左のゼンメンガゾウの下側、黄色い枠を拡大します。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 4.417,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 2,
+    "text": "参照マスクには、左に短い水色の筋、右に長く曲がった桃色の筋があります。",
+    "reading": "参照マスクには、左に短い水色の筋、右に長く曲がった桃色の筋があります。",
+    "rate": 0.832,
+    "start": 5.297,
+    "end": 12.146999999999998,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.44,
+      0.5
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 3,
+    "text": "二本の間の、ごく狭い隙間にご注目ください。",
+    "reading": "二本の間の、ごく狭い隙間にご注目ください。",
+    "rate": 0.838,
+    "start": 13.067,
+    "end": 16.974,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 4,
+    "text": "中央の予測では、前景の画素が続いているため、一つの個体になります。",
+    "reading": "中央の予測では、前景の画素が続いているため、一つの個体になります。",
+    "rate": 0.826,
+    "start": 18.584,
+    "end": 24.451,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.48
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 5,
+    "text": "右端では、結合の強さを使って二本に分けることができました。",
+    "reading": "ミギハシでは、結合の強さを使って二本に分けることができました。",
+    "rate": 0.832,
+    "start": 25.291,
+    "end": 30.178,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 33,
+    "sentence": 6,
+    "text": "どちらも参照との重なりが対応の基準を超えています。",
+    "reading": "どちらも参照とのかさなりが対応の基準を超えています。",
+    "rate": 0.838,
+    "start": 31.058,
+    "end": 34.938,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 33,
+    "sentence": 7,
+    "text": "この処理で、検証画像のうち百九枚の PQ が上がりました。",
+    "reading": "この処理で、検証画像のうち百九枚のピーキューが上がりました。",
+    "rate": 0.826,
+    "start": 35.858,
+    "end": 40.535,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 1,
+    "text": "今度は、太陽面の右上を拡大します。",
+    "reading": "今度は、たいようめんの右上を拡大します。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 3.59,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 2,
+    "text": "中央付近で折れ曲がる細い筋をご覧ください。",
+    "reading": "中央付近で折れ曲がる細い筋をご覧ください。",
+    "rate": 0.838,
+    "start": 4.51,
+    "end": 7.82,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 34,
+    "sentence": 3,
+    "text": "選んだ参照に対して、中央の結果は青一色で、予測との重なりがありません。",
+    "reading": "選んだ参照に対して、中央の結果は青一色で、予測とのかさなりがありません。",
+    "rate": 0.826,
+    "start": 8.78,
+    "end": 15.267,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.42
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 4,
+    "text": "右端では、近い端点を条件付きでつないでから、小さな領域を除きました。",
+    "reading": "ミギハシでは、近い端点を条件付きでつないでから、小さな領域を除きました。",
+    "rate": 0.832,
+    "start": 16.877,
+    "end": 23.144,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.47
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 5,
+    "text": "緑の部分が残り、一本の筋として対応しました。",
+    "reading": "緑の部分が残り、一本の筋として対応しました。",
+    "rate": 0.838,
+    "start": 24.024,
+    "end": 28.091,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 6,
+    "text": "ただし、これは改善の大きい例です。",
+    "reading": "ただし、これは改善の大きい例です。",
+    "rate": 0.826,
+    "start": 29.011,
+    "end": 32.038,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 34,
+    "sentence": 7,
+    "text": "全面の PQ が上がった画像も下がった画像も、それぞれ十二枚でした。",
+    "reading": "全面のピーキューが上がった画像も下がった画像も、それぞれ十二枚でした。",
+    "rate": 0.832,
+    "start": 32.998,
+    "end": 38.318,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 1,
+    "text": "今度は、選別で失った例です。",
+    "reading": "今度は、選別で失った例です。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 2.91,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 2,
+    "text": "左から二番目の水色の領域を見てください。",
+    "reading": "左から二番目の水色の領域を見てください。",
+    "rate": 0.826,
+    "start": 3.87,
+    "end": 7.16,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 35,
+    "sentence": 3,
+    "text": "中央では緑が広がり、予測は参照の形によく合っています。",
+    "reading": "中央では緑が広がり、予測は参照の形によく合っています。",
+    "rate": 0.832,
+    "start": 8.0,
+    "end": 12.997,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 4,
+    "text": "右端は、候補を選別した結果です。",
+    "reading": "ミギハシは、候補を選別した結果です。",
+    "rate": 0.838,
+    "start": 13.877,
+    "end": 16.907,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 5,
+    "text": "青だけになり、予測が消えました。",
+    "reading": "青だけになり、予測が消えました。",
+    "rate": 0.826,
+    "start": 17.827,
+    "end": 20.384,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 6,
+    "text": "この選別器は、形状や周囲との明るさの違いなど、十四個の特徴を使います。",
+    "reading": "この選別器は、形状や周囲との明るさの違いなど、十四個の特徴を使います。",
+    "rate": 0.832,
+    "start": 21.994,
+    "end": 28.658,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 7,
+    "text": "調整用の観測日を、学習としきい値の決定に分けました。",
+    "reading": "調整用のかんそくびを、学習とシキイチの決定に分けました。",
+    "rate": 0.838,
+    "start": 29.498,
+    "end": 34.198,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 35,
+    "sentence": 8,
+    "text": "それでも、実際に対応していた筋を失う場合があることが分かります。",
+    "reading": "それでも、実際に対応していた筋を失う場合があることが分かります。",
+    "rate": 0.826,
+    "start": 35.078,
+    "end": 40.418000000000006,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 1,
+    "text": "左の棒グラフは、上から順に、構造の情報を加えた結果です。",
+    "reading": "左の棒グラフは、上から順に、構造の情報を加えた結果です。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 5.687,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.5
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 2,
+    "text": "中央の二本は同じ重みを使っています。",
+    "reading": "中央の二本は同じ重みを使っています。",
+    "rate": 0.832,
+    "start": 6.527,
+    "end": 9.427,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 36,
+    "sentence": 3,
+    "text": "通常の連結判定から、学習した結合を使う方法に変えると、検証の PQ が約零点零三上がりました。",
+    "reading": "通常の連結判定から、学習した結合を使う方法に変えると、検証のピーキューが約零点零三上がりました。",
+    "rate": 0.838,
+    "start": 10.307,
+    "end": 19.281,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 4,
+    "text": "その下の、端点をつなぐ処理での変化はわずかです。",
+    "reading": "その下の、端点をつなぐ処理での変化はわずかです。",
+    "rate": 0.826,
+    "start": 20.891,
+    "end": 24.828,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 5,
+    "text": "一番下は、候補を選別した結果です。",
+    "reading": "一番下は、候補を選別した結果です。",
+    "rate": 0.832,
+    "start": 25.788,
+    "end": 28.945,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 6,
+    "text": "注釈記録を合計すると、誤検出は千九百三十二件減りましたが、正しく対応した個体も百六件減りました。",
+    "reading": "注釈記録を合計すると、ゴケンシュツは千九百三十二件減りましたが、正しく対応した個体も百六件減りました。",
+    "rate": 0.838,
+    "start": 29.785,
+    "end": 38.849000000000004,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 36,
+    "sentence": 7,
+    "text": "右の表では、選別後の非公開スコアは零点二二で、判定条件を調整した基準モデルと同じです。",
+    "reading": "右の表では、選別後の非公開スコアは零点二二で、判定条件を調整した基準モデルと同じです。",
+    "rate": 0.826,
+    "start": 39.729,
+    "end": 48.169,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.49
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 1,
+    "text": "前半の特徴幅の実験に戻ります。",
+    "reading": "前半の特徴幅の実験に戻ります。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 2.87,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 37,
+    "sentence": 2,
+    "text": "左の棒グラフで、背景に色を付けた二組を比べてください。",
+    "reading": "左の棒グラフで、背景に色を付けた二組を比べてください。",
+    "rate": 0.838,
+    "start": 3.75,
+    "end": 8.440000000000001,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 3,
+    "text": "ここでは、出発点となる候補も、まとめ方も全く同じです。",
+    "reading": "ここでは、出発点となる候補も、まとめ方も全く同じです。",
+    "rate": 0.826,
+    "start": 9.36,
+    "end": 14.459999999999999,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.44,
+      0.44
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 4,
+    "text": "右の組だけで、学習した選別器を使いました。",
+    "reading": "右の組だけで、学習した選別器を使いました。",
+    "rate": 0.832,
+    "start": 15.42,
+    "end": 19.267,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 5,
+    "text": "選別で残ったすべてのマスクが、元の候補と画素単位で一致することも確かめました。",
+    "reading": "選別で残ったすべてのマスクが、元の候補と画素単位で一致することも確かめました。",
+    "rate": 0.838,
+    "start": 20.877,
+    "end": 26.947,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.44
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 6,
+    "text": "どちらの幅でも、検証の PQ は上がりました。",
+    "reading": "どちらの幅でも、検証のピーキューは上がりました。",
+    "rate": 0.826,
+    "start": 27.827,
+    "end": 31.434,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 7,
+    "text": "ただし、正しく対応した個体は、幅が四で八十九件、幅が八で五十七件減っています。",
+    "reading": "ただし、正しく対応した個体は、ハバガヨンで八十キュウケン、ハバガハチで五十七件減っています。",
+    "rate": 0.832,
+    "start": 32.354,
+    "end": 40.217999999999996,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.45,
+      0.44,
+      0.45
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 8,
+    "text": "右の表では、選別前の非公開スコアはともに零点二です。",
+    "reading": "右の表では、選別前の非公開スコアはともに零点二です。",
+    "rate": 0.838,
+    "start": 41.178,
+    "end": 45.94799999999999,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.43
+    ]
+  },
+  {
+    "slide": 37,
+    "sentence": 9,
+    "text": "選別後は、零点二八と零点二七になりました。",
+    "reading": "選別後は、レーテンニハチと零点二七になりました。",
+    "rate": 0.826,
+    "start": 46.788,
+    "end": 51.028,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 1,
+    "text": "右端の非公開スコアをご覧ください。",
+    "reading": "ミギハシの非公開スコアをご覧ください。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 2.86,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 38,
+    "sentence": 2,
+    "text": "一番上は、学習用の画像をすべて使い、五エポックだけ学習した結果です。",
+    "reading": "一番上は、学習用の画像をすべて使い、五エポックだけ学習した結果です。",
+    "rate": 0.826,
+    "start": 3.78,
+    "end": 10.087,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.5,
+      0.46
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 3,
+    "text": "得点は零点二八でした。",
+    "reading": "得点はレーテンニハチでした。",
+    "rate": 0.832,
+    "start": 11.047,
+    "end": 12.947000000000001,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 38,
+    "sentence": 4,
+    "text": "三行目と四行目は、手元に残っていた実験です。",
+    "reading": "三行目と四行目は、手元に残っていた実験です。",
+    "rate": 0.838,
+    "start": 14.557,
+    "end": 18.617,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.49
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 5,
+    "text": "九十三枚で元の評価を再現し、テスト画像も推論しました。",
+    "reading": "きゅうじゅうさんまいで元の評価を再現し、テスト画像も推論しました。",
+    "rate": 0.826,
+    "start": 19.497,
+    "end": 24.614,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 6,
+    "text": "単一のモデルは零点三五、二つのモデルの平均は零点三五です。",
+    "reading": "単一のモデルは零点三五、二つのモデルの平均は零点三五です。",
+    "rate": 0.832,
+    "start": 25.534,
+    "end": 31.391,
+    "rest": 1.01,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 7,
+    "text": "木構造を使う方法も探索しましたが、採用されたのは、画素ごとの確率の平均です。",
+    "reading": "木構造を使う方法も探索しましたが、採用されたのは、画素ごとの確率の平均です。",
+    "rate": 0.838,
+    "start": 32.351,
+    "end": 39.381,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.44
+    ]
+  },
+  {
+    "slide": 38,
+    "sentence": 8,
+    "text": "この二つは、締切前の最高点に並びました。",
+    "reading": "この二つは、締切前の最高点に並びました。",
+    "rate": 0.826,
+    "start": 40.221,
+    "end": 44.001,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 1,
+    "text": "図の点が、処理を加えたときの平均の変化です。",
+    "reading": "図の点が、処理を加えたときの平均の変化です。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 3.98,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.48
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 2,
+    "text": "横線は、観測日を単位に一万回、復元抽出して求めた区間です。",
+    "reading": "横線は、かんそくびを単位に一万回、復元抽出して求めた区間です。",
+    "rate": 0.832,
+    "start": 5.07,
+    "end": 11.034,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.45
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 3,
+    "text": "同じ日に撮影した画像をまとめて扱いました。",
+    "reading": "同じ日に撮影した画像をまとめて扱いました。",
+    "rate": 0.838,
+    "start": 12.124,
+    "end": 15.354000000000001,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 39,
+    "sentence": 4,
+    "text": "上から二番目、端点をつなぐ処理の区間には、ゼロが含まれます。",
+    "reading": "上から二番目、端点をつなぐ処理の区間には、ゼロが含まれます。",
+    "rate": 0.826,
+    "start": 16.964,
+    "end": 22.208,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.46
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 5,
+    "text": "一方、下の二つ、候補を固定した選別の区間は、ともにゼロより右にあります。",
+    "reading": "一方、下の二つ、候補を固定した選別の区間は、ともにゼロより右にあります。",
+    "rate": 0.832,
+    "start": 23.298,
+    "end": 30.134999999999998,
+    "rest": 1.075,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.45,
+      0.46,
+      0.48
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 6,
+    "text": "これらは、学習済みのモデルを固定した場合のばらつきです。",
+    "reading": "これらは、学習済みのモデルを固定した場合のばらつきです。",
+    "rate": 0.838,
+    "start": 31.159541666666666,
+    "end": 35.45954166666667,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.5
+    ]
+  },
+  {
+    "slide": 39,
+    "sentence": 7,
+    "text": "学習をやり直した場合の変化は含んでいません。",
+    "reading": "学習をやり直した場合の変化は含んでいません。",
+    "rate": 0.826,
+    "start": 36.29954166666667,
+    "end": 39.63954166666667,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 40,
+    "sentence": 1,
+    "text": "手元に残っていた途中段階のモデルも、同じテスト画像で確かめました。",
+    "reading": "手元に残っていた途中段階のモデルも、同じテスト画像で確かめました。",
+    "rate": 0.832,
+    "start": 0.17,
+    "end": 5.547,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 2,
+    "text": "青は検証画像での評価、緑は非公開スコアです。",
+    "reading": "青は検証画像での評価、緑は非公開スコアです。",
+    "rate": 0.838,
+    "start": 6.387,
+    "end": 10.547,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.39
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 3,
+    "text": "左側は、学習率や損失の重みを変えた四条件です。",
+    "reading": "左側は、学習率や損失の重みを変えた四条件です。",
+    "rate": 0.826,
+    "start": 11.427,
+    "end": 16.194,
+    "rest": 0.97,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 4,
+    "text": "判定条件をそろえると、損失の重みを変えた条件が、この中で最も高い値を示しました。",
+    "reading": "判定条件をそろえると、損失の重みを変えた条件が、この中で最も高いアタイを示しました。",
+    "rate": 0.832,
+    "start": 17.114,
+    "end": 24.761000000000003,
+    "rest": 1.66,
+    "kind": "paragraph",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.49,
+      0.46
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 5,
+    "text": "右側は、特徴幅を段階的に広げた実験です。",
+    "reading": "右側は、特徴幅を段階的に広げた実験です。",
+    "rate": 0.838,
+    "start": 26.371,
+    "end": 30.618,
+    "rest": 0.89,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 6,
+    "text": "最初の二つは、どちらも幅が一です。",
+    "reading": "最初の二つは、どちらも幅が一です。",
+    "rate": 0.826,
+    "start": 31.458,
+    "end": 34.467999999999996,
+    "rest": 0.93,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.42
+    ]
+  },
+  {
+    "slide": 40,
+    "sentence": 7,
+    "text": "出力層の構成や学習時間、判定条件も変わったため、棒の長さの違いを幅だけで説明することはできません。",
+    "reading": "出力層の構成や学習時間、判定条件も変わったため、棒の長さの違いを幅だけで説明することはできません。",
+    "rate": 0.832,
+    "start": 35.348,
+    "end": 44.582,
+    "rest": 2.5,
+    "kind": "transition",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 41,
+    "sentence": 1,
+    "text": "前景の重なりが良くなっても、一本ずつの対応が改善するとは限りません。",
+    "reading": "前景のかさなりが良くなっても、一本ずつの対応が改善するとは限りません。",
+    "rate": 0.838,
+    "start": 0.17,
+    "end": 6.017,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.45
+    ]
+  },
+  {
+    "slide": 41,
+    "sentence": 2,
+    "text": "隣り合う画素の結合を学習すると、二本の筋を分けられる場合がありました。",
+    "reading": "隣り合う画素の結合を学習すると、二本の筋を分けられる場合がありました。",
+    "rate": 0.826,
+    "start": 7.107,
+    "end": 12.767,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 41,
+    "sentence": 3,
+    "text": "また、同じ候補を使った比較で、選別による誤検出の減少と、正しい検出の減少を、別々に測ることができました。",
+    "reading": "また、同じ候補を使った比較で、選別によるゴケンシュツの減少と、正しい検出の減少を、別々に測ることができました。",
+    "rate": 0.832,
+    "start": 13.857,
+    "end": 24.247999999999998,
+    "rest": 1.95,
+    "kind": "paragraph",
+    "comma_count": 4,
+    "internal_pauses": [
+      0.45,
+      0.47,
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 41,
+    "sentence": 4,
+    "text": "次は、調整に一度も使わない観測日を確保し、筋の大きさや太陽の縁からの距離に分けて、失われる個体を調べます。",
+    "reading": "次は、調整に一度も使わないかんそくびを確保し、筋の大きさやタイヨウノフチカラの距離に分けて、失われる個体を調べます。",
+    "rate": 0.838,
+    "start": 26.148,
+    "end": 36.312,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 3,
+    "internal_pauses": [
+      0.46,
+      0.48,
+      0.46
+    ]
+  },
+  {
+    "slide": 41,
+    "sentence": 5,
+    "text": "学習の初期値を変えた場合にも、同じ傾向が続くかを確かめます。",
+    "reading": "学習の初期アタイを変えた場合にも、同じ傾向が続くかを確かめます。",
+    "rate": 0.826,
+    "start": 37.402,
+    "end": 42.889,
+    "rest": 2.833,
+    "kind": "transition",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 1,
+    "text": "最後に、研究の根拠を示します。",
+    "reading": "最後に、研究の根拠を示します。",
+    "rate": 0.826,
+    "start": 0.17,
+    "end": 3.057,
+    "rest": 1.207,
+    "kind": "figure",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 2,
+    "text": "左には、観測データと分割手法に関する原著を挙げました。",
+    "reading": "左には、観測データと分割手法に関する原著を挙げました。",
+    "rate": 0.832,
+    "start": 4.213791666666666,
+    "end": 8.970791666666667,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 3,
+    "text": "右には、フィルターの参考にした博士論文も示しました。",
+    "reading": "右には、フィルターの参考にしたハクシロンブンも示しました。",
+    "rate": 0.838,
+    "start": 10.060791666666667,
+    "end": 14.307791666666667,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 4,
+    "text": "公開された評価例と、再解析に必要な記録も参照できます。",
+    "reading": "公開された評価例と、再解析に必要な記録も参照できます。",
+    "rate": 0.826,
+    "start": 15.397791666666667,
+    "end": 20.527791666666666,
+    "rest": 1.95,
+    "kind": "paragraph",
+    "comma_count": 1,
+    "internal_pauses": [
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 5,
+    "text": "提出履歴については、同じ予測を何度出したかまで追えるよう、ファイルの照合結果を残しました。",
+    "reading": "提出履歴については、同じ予測を何度出したかまで追えるよう、ファイルの照合結果を残しました。",
+    "rate": 0.832,
+    "start": 22.427791666666668,
+    "end": 29.921791666666667,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.46,
+      0.46
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 6,
+    "text": "また、観測日を単位とする不確かさを計算する手順と、図を作り直すプログラムも添えています。",
+    "reading": "また、かんそくびを単位とする不確かさを計算する手順と、図を作り直すプログラムも添えています。",
+    "rate": 0.838,
+    "start": 31.011791666666667,
+    "end": 38.43879166666667,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 2,
+    "internal_pauses": [
+      0.45,
+      0.51
+    ]
+  },
+  {
+    "slide": 42,
+    "sentence": 7,
+    "text": "以上で発表を終わります。",
+    "reading": "以上で発表を終わります。",
+    "rate": 0.826,
+    "start": 39.52879166666666,
+    "end": 41.24879166666666,
+    "rest": 1.14,
+    "kind": "sentence",
+    "comma_count": 0,
+    "internal_pauses": []
+  },
+  {
+    "slide": 42,
+    "sentence": 8,
+    "text": "ご清聴ありがとうございました。",
+    "reading": "ご清聴ありがとうございました。",
+    "rate": 0.832,
+    "start": 42.338791666666665,
+    "end": 44.418791666666664,
+    "rest": 2.87,
+    "kind": "transition",
+    "comma_count": 0,
+    "internal_pauses": []
+  }
+]

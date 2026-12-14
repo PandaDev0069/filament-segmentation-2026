@@ -1,0 +1,6 @@
+{
+  "hash": "0b398f63155d0e7fb4e28f76d18df1079481adbb9a2e1e8b862cbb461c29e945",
+  "similarity": 0.8462,
+  "reference": "Here is a failure from the same experiment. Look at the small reference and the green region in the middle. Before selection the overlap was about zero point seven seven. The scorer rejected the candidate, leaving only blue on the right. It learned from fourteen measurements using seventy calibration dates. We chose the cutoff on another thirty-five dates. On validation, we removed one thousand nine hundred and thirty-two false detections. We also lost one hundred and six correct matches.",
+  "recognized": " Here is a failure from the same experiment. Look at the small reference and the green region in the middle. Before selection the overlap was about 0.77. The scorer rejected the candidate, leading only blue on the right. It learned from 14 measurements using 70 calibration dates. We chose the cutoff on another 35 dates. On validation, we removed 1,932 false detections. We also lost 106 correct matches."
+}

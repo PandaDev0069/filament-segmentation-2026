@@ -1,0 +1,121 @@
+{
+  "hash": "0f1cfe1c45ce6484e981611e65158a908bb06b0038a6fdc01fcaaeb8da64441c",
+  "timing": {
+    "slide": 29,
+    "title": "締切後の提出で検証した四条件",
+    "characters": 188,
+    "audio_seconds": 43.411,
+    "advance_seconds": 43.5,
+    "cpm": 259.8,
+    "peak": 23768,
+    "rms_dbfs": -25.6,
+    "sha256": "cb76eb005f0f93dc728889c796edea9409d620851951ca3d2dfb125b23f1cad9"
+  },
+  "gain": 1.2324518445968005,
+  "records": [
+    {
+      "slide": 29,
+      "sentence": 1,
+      "text": "ここからは、テスト画像百八十枚での検証です。",
+      "reading": "ここからは、テスト画像ひゃくはちじゅうまいでの検証です。",
+      "rate": 0.838,
+      "start": 0.17,
+      "end": 4.25,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    },
+    {
+      "slide": 29,
+      "sentence": 2,
+      "text": "保存していた重みを読み込み、学習をやり直さずに、四通りの予測を提出しました。",
+      "reading": "保存していた重みを読み込み、学習をやり直さずに、四通りの予測を提出しました。",
+      "rate": 0.826,
+      "start": 5.13,
+      "end": 11.797,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.47
+      ]
+    },
+    {
+      "slide": 29,
+      "sentence": 3,
+      "text": "表の非公開スコアの列をご覧ください。",
+      "reading": "表の非公開スコアの列をご覧ください。",
+      "rate": 0.78,
+      "start": 13.407,
+      "end": 16.347,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 29,
+      "sentence": 4,
+      "text": "幅が四のモデルでは、零点二五から零点二八に上がりました。",
+      "reading": "ハバガヨンのモデルでは、レーテンニゴからレーテンニハチに上がりました。",
+      "rate": 0.786,
+      "start": 18.597,
+      "end": 23.444000000000003,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 29,
+      "sentence": 5,
+      "text": "幅が八の場合も、同じだけ上がっています。",
+      "reading": "ハバガハチの場合も、同じだけ上がっています。",
+      "rate": 0.826,
+      "start": 25.694,
+      "end": 29.051,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 29,
+      "sentence": 6,
+      "text": "どちらも候補の作り方と選び方を合わせた変更です。",
+      "reading": "どちらも候補の作り方と選び方を合わせた変更です。",
+      "rate": 0.832,
+      "start": 29.931,
+      "end": 33.681,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 29,
+      "sentence": 7,
+      "text": "これらは、締め切り後に追加した検証ですので、当時の順位とは区別して扱います。",
+      "reading": "これらは、締め切り後に追加した検証ですので、当時の順位とは区別して扱います。",
+      "rate": 0.838,
+      "start": 34.601,
+      "end": 40.961,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.43,
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

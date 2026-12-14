@@ -1,0 +1,138 @@
+{
+  "hash": "a6c22ae1dcc08ef9874f9080a9f4e3c63650f41e53e81ae08c162f19497b24dc",
+  "timing": {
+    "slide": 6,
+    "title": "三つの予測のうち、二つが対応する",
+    "characters": 182,
+    "audio_seconds": 48.245,
+    "advance_seconds": 48.4,
+    "cpm": 226.3,
+    "peak": 22664,
+    "rms_dbfs": -25.6,
+    "sha256": "439881113fad37362ee449fc10538b72a6966a6f996e7fab5ed8f17c07567538"
+  },
+  "gain": 1.3597478613237282,
+  "records": [
+    {
+      "slide": 6,
+      "sentence": 1,
+      "text": "同じ画像にある、三つの筋を並べました。",
+      "reading": "同じ画像にある、ミッツの筋を並べました。",
+      "rate": 0.801,
+      "start": 0.17,
+      "end": 3.48,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.43
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 2,
+      "text": "左の全面画像の番号と、右の拡大図の番号を見比べてください。",
+      "reading": "左のゼンメンガゾウの番号と、右の拡大図の番号を見比べてください。",
+      "rate": 0.807,
+      "start": 4.4,
+      "end": 10.05,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 3,
+      "text": "一番と二番は、緑が大きく広がり、重なりの割合が半分を超えます。",
+      "reading": "一番と二番は、緑が大きく広がり、かさなりの割合が半分を超えます。",
+      "rate": 0.786,
+      "start": 11.01,
+      "end": 17.337,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 4,
+      "text": "三番が、今見た小さな筋です。",
+      "reading": "サンバンが、今見た小さな筋です。",
+      "rate": 0.801,
+      "start": 19.587,
+      "end": 22.467,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 5,
+      "text": "予測した三つのうち、正しく対応したのは二つです。",
+      "reading": "予測したミッツのうち、正しく対応したのは二つです。",
+      "rate": 0.744,
+      "start": 24.077,
+      "end": 28.374000000000002,
+      "rest": 3.32,
+      "kind": "formula",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 6,
+      "text": "これが適合率の考え方です。",
+      "reading": "これがテキゴウリツの考え方です。",
+      "rate": 0.8130000000000001,
+      "start": 31.644,
+      "end": 33.964,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 6,
+      "sentence": 7,
+      "text": "逆に、注釈の三つを分母にしたものが再現率です。",
+      "reading": "逆に、注釈のミッツを分母にしたものがサイゲンリツです。",
+      "rate": 0.801,
+      "start": 34.924,
+      "end": 39.281,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 6,
+      "sentence": 8,
+      "text": "三番では、一件の誤検出と、一件の見落としを同時に数えます。",
+      "reading": "サンバンでは、イッケンのゴケンシュツと、イッケンの見落としを同時に数えます。",
+      "rate": 0.807,
+      "start": 40.121,
+      "end": 45.795,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

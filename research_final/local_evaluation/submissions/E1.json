@@ -1,0 +1,24 @@
+{
+  "id": "E1",
+  "test_images": 180,
+  "instances": 5382,
+  "predicted_images": 180,
+  "sha256": "06cd2219faaa814ea957c8096b5dd744d1c0ff84674b7fe26450a8799d29d8cf",
+  "overlap_pixels": 0,
+  "checkpoint": "Final\\processed_images\\structure_controlled_full\\models\\E1_mask\\last.pt",
+  "checkpoint_sha256": "e83bbe7af2ca78c96dac7f658e39fe0499b0fcd3c31cdf34c9e200a990120b55",
+  "settings": {
+    "threshold": 0.47,
+    "min_area": 350,
+    "arm": "E1_mask",
+    "decode": "E1_mask"
+  },
+  "parameters": 122366,
+  "epoch": 5,
+  "preprocessing": "normalized_unet_multiview_full",
+  "pq": 0.09986848143949018,
+  "dice": 0.40780817292013605,
+  "total_tp": 791,
+  "total_fp": 7434,
+  "total_fn": 1061
+}

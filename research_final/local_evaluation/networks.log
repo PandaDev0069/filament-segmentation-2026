@@ -1,0 +1,26 @@
+begin U Mon Dec 14 01:24:43 2026
+Already validated, reuse U
+begin TP Mon Dec 14 01:24:43 2026
+Already validated, reuse TP
+begin W4 Mon Dec 14 01:24:43 2026
+W4 validation 145 images
+W4 test 180 images
+{'id': 'W4P', 'test_images': 180, 'instances': 1549, 'predicted_images': 179, 'sha256': '0a8a1a04fa4a79b70169640c35e83e351218c1f39155a89b15c548de81a57a19', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\best_calibrated.pt', 'checkpoint_sha256': '7dbf386ef50d7ccb7ac950d60a7367e3dc9933ce2d93b8410f81fa07ccca5334', 'width': 4, 'signed_head': True, 'epoch': 96, 'parameters': 30777, 'settings': {'threshold': 0.4, 'merge': 20, 'min_area': 350}, 'pq': 0.2996329008640521, 'dice': 0.5880947217081325, 'total_tp': 998, 'total_fp': 1396, 'total_fn': 854}
+{'id': 'W4G', 'test_images': 180, 'instances': 2295, 'predicted_images': 180, 'sha256': 'e0cbaa9cd876159bc0c6822bf1ab40e668e4101d1946b79436025db58c9f7461', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\best_calibrated.pt', 'checkpoint_sha256': '7dbf386ef50d7ccb7ac950d60a7367e3dc9933ce2d93b8410f81fa07ccca5334', 'width': 4, 'signed_head': True, 'epoch': 96, 'parameters': 30777, 'settings': {'threshold': 0.3, 'min_area': 20, 'merge': 20}, 'pq': 0.24845360568299865, 'dice': 0.590137757549718, 'total_tp': 1034, 'total_fp': 2398, 'total_fn': 818}
+begin W8 Mon Dec 14 01:26:08 2026
+W8 validation 145 images
+W8 test 180 images
+{'id': 'W8P', 'test_images': 180, 'instances': 1192, 'predicted_images': 178, 'sha256': 'e80c392359aa45eb587bc34ed783d4335b740bc04a0556faba59b62e78e16f17', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_multiview_full\\checkpoints\\best.pt', 'checkpoint_sha256': '5a5cc3a6b926d9991505019784d9964fe57f39ab9acd7cc070b4927a1cd5e179', 'width': 8, 'signed_head': False, 'epoch': 9, 'parameters': 122321, 'settings': {'threshold': 0.3, 'merge': 20, 'min_area': 600}, 'pq': 0.30635706505715216, 'dice': 0.579599891532696, 'total_tp': 903, 'total_fp': 907, 'total_fn': 949}
+{'id': 'W8G', 'test_images': 180, 'instances': 2341, 'predicted_images': 180, 'sha256': '6e570159deaacb13cf71cf79d5f0d0023eebc7be8b744b38bac3318a2fb59748', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_multiview_full\\checkpoints\\best.pt', 'checkpoint_sha256': '5a5cc3a6b926d9991505019784d9964fe57f39ab9acd7cc070b4927a1cd5e179', 'width': 8, 'signed_head': False, 'epoch': 9, 'parameters': 122321, 'settings': {'threshold': 0.3, 'min_area': 20, 'merge': 20}, 'pq': 0.23568668868368023, 'dice': 0.5813169936849515, 'total_tp': 1020, 'total_fp': 2527, 'total_fn': 832}
+begin A1 Mon Dec 14 01:27:59 2026
+Already validated, reuse A1
+begin A2 Mon Dec 14 01:27:59 2026
+Already validated, reuse A2
+begin A3 Mon Dec 14 01:27:59 2026
+Already validated, reuse A3
+begin TL Mon Dec 14 01:27:59 2026
+Already validated, reuse TL
+begin TM Mon Dec 14 01:27:59 2026
+Already validated, reuse TM
+begin TR Mon Dec 14 01:27:59 2026
+Already validated, reuse TR

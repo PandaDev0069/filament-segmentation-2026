@@ -1,0 +1,41 @@
+verified REPLAY {'PQ': 0.4245030490548496, 'SQ': 0.6735944082534358, 'RQ': 0.6302057200200702, 'TP': 628, 'FP': 286, 'FN': 451, 'sum_IoU': 423.0172883831576}
+verified TREE {'PQ': 0.4344483141939541, 'SQ': 0.667972119442508, 'RQ': 0.650398873768184, 'TP': 693, 'FP': 359, 'FN': 386, 'sum_IoU': 462.9046787736581}
+1 Mon Dec 14 01:24:53 2026
+5 Mon Dec 14 01:25:18 2026
+10 Mon Dec 14 01:25:51 2026
+15 Mon Dec 14 01:26:37 2026
+20 Mon Dec 14 01:27:32 2026
+25 Mon Dec 14 01:28:12 2026
+30 Mon Dec 14 01:28:48 2026
+35 Mon Dec 14 01:29:25 2026
+40 Mon Dec 14 01:29:55 2026
+45 Mon Dec 14 01:30:24 2026
+50 Mon Dec 14 01:30:54 2026
+55 Mon Dec 14 01:31:28 2026
+60 Mon Dec 14 01:32:03 2026
+65 Mon Dec 14 01:32:29 2026
+70 Mon Dec 14 01:32:56 2026
+75 Mon Dec 14 01:33:24 2026
+80 Mon Dec 14 01:33:55 2026
+85 Mon Dec 14 01:34:30 2026
+90 Mon Dec 14 01:35:13 2026
+95 Mon Dec 14 01:35:52 2026
+100 Mon Dec 14 01:36:28 2026
+105 Mon Dec 14 01:37:03 2026
+110 Mon Dec 14 01:37:38 2026
+115 Mon Dec 14 01:38:09 2026
+120 Mon Dec 14 01:38:40 2026
+125 Mon Dec 14 01:39:09 2026
+130 Mon Dec 14 01:39:43 2026
+135 Mon Dec 14 01:40:28 2026
+140 Mon Dec 14 01:41:03 2026
+145 Mon Dec 14 01:41:30 2026
+150 Mon Dec 14 01:41:56 2026
+155 Mon Dec 14 01:42:21 2026
+160 Mon Dec 14 01:42:47 2026
+165 Mon Dec 14 01:43:14 2026
+170 Mon Dec 14 01:43:39 2026
+175 Mon Dec 14 01:44:04 2026
+180 Mon Dec 14 01:44:35 2026
+{'id': 'REPLAY', 'test_images': 180, 'instances': 1150, 'predicted_images': 177, 'sha256': '597dfcf24941e7185f39c863715dafb4f7534cd8b3dd9e36fe37d9a646f33475', 'overlap_pixels': 0, 'pooled_pq': 0.4245030490548496, 'report_views': 153, 'settings': {'set': 'v1_dense_0.35', 'quality': True, 'cutoff': 0.25, 'min_area': 40}, 'classifier': '1b1d141d1f46c2653fda553a6dde346d94728713e80549ec561ac97a5cd243a6', 'source': 'Best\\analysis_2026_11_08\\saved_prediction_benchmark', 'member_1': 'c98896df53e6053805884a5895fc8c6a72dd6d0666de2a3a7d5429f677a7c737'}
+{'id': 'TREE', 'test_images': 180, 'instances': 1338, 'predicted_images': 179, 'sha256': '5109a2b05a750466e7e850dafc1ab7a6ff45b8f5181513f7fb3aa32c71ec1e20', 'overlap_pixels': 0, 'pooled_pq': 0.4344483141939541, 'report_views': 153, 'settings': {'set': 'avg_dense_0.25', 'quality': True, 'cutoff': 0.15, 'min_area': 200}, 'classifier': 'd2bffdac1e5c5db3c90fae58c7932634588b912643ef0098035ec4da04ecf87a', 'source': 'Best\\analysis_2026_11_08\\component_tree_benchmark', 'member_1': 'c98896df53e6053805884a5895fc8c6a72dd6d0666de2a3a7d5429f677a7c737', 'member_0': '0b247330f2e28cd25dbd146a872e77cb0c191e01ff8ecbcd5f5b5991e930e3d0'}

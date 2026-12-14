@@ -1,0 +1,19 @@
+{
+  "id": "REPLAY",
+  "test_images": 180,
+  "instances": 1150,
+  "predicted_images": 177,
+  "sha256": "597dfcf24941e7185f39c863715dafb4f7534cd8b3dd9e36fe37d9a646f33475",
+  "overlap_pixels": 0,
+  "pooled_pq": 0.4245030490548496,
+  "report_views": 153,
+  "settings": {
+    "set": "v1_dense_0.35",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 40
+  },
+  "classifier": "1b1d141d1f46c2653fda553a6dde346d94728713e80549ec561ac97a5cd243a6",
+  "source": "Best\\analysis_2026_11_08\\saved_prediction_benchmark",
+  "member_1": "c98896df53e6053805884a5895fc8c6a72dd6d0666de2a3a7d5429f677a7c737"
+}

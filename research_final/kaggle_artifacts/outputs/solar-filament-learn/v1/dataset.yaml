@@ -1,0 +1,5 @@
+path: /kaggle/working/yolo_sam_full_1793588802/yolo_detect
+train: images/train
+val: images/val
+names:
+  0: filament

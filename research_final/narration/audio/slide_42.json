@@ -1,0 +1,136 @@
+{
+  "hash": "cdd8b04d88b33e15ec63280b017d378ed630c3453fb9259e7cae239c5d16e3d8",
+  "timing": {
+    "slide": 42,
+    "title": "参考文献と再現用資料",
+    "characters": 211,
+    "audio_seconds": 47.23879,
+    "advance_seconds": 47.4,
+    "cpm": 268.0,
+    "peak": 28083,
+    "rms_dbfs": -25.6,
+    "sha256": "dd26398e40a0b0ad0783f843385aaf11207ed1bba16899f4f48ebc2c98d8fee7"
+  },
+  "gain": 1.1217174906214018,
+  "records": [
+    {
+      "slide": 42,
+      "sentence": 1,
+      "text": "最後に、研究の根拠を示します。",
+      "reading": "最後に、研究の根拠を示します。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 3.057,
+      "rest": 1.207,
+      "kind": "figure",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 2,
+      "text": "左には、観測データと分割手法に関する原著を挙げました。",
+      "reading": "左には、観測データと分割手法に関する原著を挙げました。",
+      "rate": 0.832,
+      "start": 4.213791666666666,
+      "end": 8.970791666666667,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 3,
+      "text": "右には、フィルターの参考にした博士論文も示しました。",
+      "reading": "右には、フィルターの参考にしたハクシロンブンも示しました。",
+      "rate": 0.838,
+      "start": 10.060791666666667,
+      "end": 14.307791666666667,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 4,
+      "text": "公開された評価例と、再解析に必要な記録も参照できます。",
+      "reading": "公開された評価例と、再解析に必要な記録も参照できます。",
+      "rate": 0.826,
+      "start": 15.397791666666667,
+      "end": 20.527791666666666,
+      "rest": 1.95,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 5,
+      "text": "提出履歴については、同じ予測を何度出したかまで追えるよう、ファイルの照合結果を残しました。",
+      "reading": "提出履歴については、同じ予測を何度出したかまで追えるよう、ファイルの照合結果を残しました。",
+      "rate": 0.832,
+      "start": 22.427791666666668,
+      "end": 29.921791666666667,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 6,
+      "text": "また、観測日を単位とする不確かさを計算する手順と、図を作り直すプログラムも添えています。",
+      "reading": "また、かんそくびを単位とする不確かさを計算する手順と、図を作り直すプログラムも添えています。",
+      "rate": 0.838,
+      "start": 31.011791666666667,
+      "end": 38.43879166666667,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.51
+      ]
+    },
+    {
+      "slide": 42,
+      "sentence": 7,
+      "text": "以上で発表を終わります。",
+      "reading": "以上で発表を終わります。",
+      "rate": 0.826,
+      "start": 39.52879166666666,
+      "end": 41.24879166666666,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 42,
+      "sentence": 8,
+      "text": "ご清聴ありがとうございました。",
+      "reading": "ご清聴ありがとうございました。",
+      "rate": 0.832,
+      "start": 42.338791666666665,
+      "end": 44.418791666666664,
+      "rest": 2.87,
+      "kind": "transition",
+      "comma_count": 0,
+      "internal_pauses": []
+    }
+  ],
+  "final": true
+}

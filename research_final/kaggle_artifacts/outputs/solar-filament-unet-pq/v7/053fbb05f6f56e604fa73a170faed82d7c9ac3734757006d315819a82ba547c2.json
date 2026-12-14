@@ -1,0 +1,22 @@
+{
+  "image_stem": "20170708164010Mh",
+  "source_hash": "68e48fe70f75f159c7eb50114d4a502520547df3705349cefad6452dace36618",
+  "rows": [
+    {
+      "filament_id": "20170708164010Mh_1",
+      "segmentation_rle": "hhR_31jo18K3M2O2J6N1010O101O4L2N2N0100O01O10O1O001O02N3M2N2M`VW?"
+    },
+    {
+      "filament_id": "20170708164010Mh_2",
+      "segmentation_rle": "\\Voj05ko12O1O1N3N1O0O1000O100O1O100O10O010O100O2O1O2O0O0010O10O01M2O2M3LfhnR3"
+    },
+    {
+      "filament_id": "20170708164010Mh_3",
+      "segmentation_rle": "l]_a11no12O00000O100000000001O1OTbf]2"
+    },
+    {
+      "filament_id": "20170708164010Mh_4",
+      "segmentation_rle": "[dem24Qo1MhQN6Vn1MeQN8Xn1IdQN;\\n1F`QN?]n1BaQN`0^n1B]QNd0`n1?0O003M1N3[OUQNOon1LXQNNln1Oe0LT\\ZQ1"
+    }
+  ]
+}

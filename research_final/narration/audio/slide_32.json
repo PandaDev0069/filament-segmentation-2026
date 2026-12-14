@@ -1,0 +1,108 @@
+{
+  "hash": "fef5605aa750aafd4d5ab6135090fb315795dcf9d13c26cebc770e6c53cff38d",
+  "timing": {
+    "slide": 32,
+    "title": "中断した学習を再開し、画素間の結合を調べる",
+    "characters": 180,
+    "audio_seconds": 40.2985,
+    "advance_seconds": 40.4,
+    "cpm": 268.0,
+    "peak": 27419,
+    "rms_dbfs": -25.6,
+    "sha256": "070c1d3638b3cd22874939044de638cd4537c6befb9bd233d6b56452378ed1ef"
+  },
+  "gain": 1.1927330173775672,
+  "records": [
+    {
+      "slide": 32,
+      "sentence": 1,
+      "text": "次は、近くにある二本の筋を見分ける実験です。",
+      "reading": "次は、近くにある二本の筋を見分ける実験です。",
+      "rate": 0.838,
+      "start": 0.17,
+      "end": 4.057,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 32,
+      "sentence": 2,
+      "text": "右端の列をご覧ください。",
+      "reading": "ミギハシの列をご覧ください。",
+      "rate": 0.826,
+      "start": 5.147,
+      "end": 7.187,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 32,
+      "sentence": 3,
+      "text": "四番目のモデルでは、隣り合う画素が同じフィラメントに属するかどうかも学習します。",
+      "reading": "四番目のモデルでは、隣り合う画素が同じフィラメントに属するかどうかも学習します。",
+      "rate": 0.832,
+      "start": 8.277,
+      "end": 14.294,
+      "rest": 1.95,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 32,
+      "sentence": 4,
+      "text": "元の実験は、第四エポックの途中で止まっていました。",
+      "reading": "元の実験は、第四エポックの途中で止まっていました。",
+      "rate": 0.838,
+      "start": 16.194,
+      "end": 20.351,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 32,
+      "sentence": 5,
+      "text": "そこで、第三エポック終了時の重みと最適化の状態を別の場所に復元し、残りの二回を実行しました。",
+      "reading": "そこで、第三エポック終了時の重みと最適化の状態を別の場所に復元し、残りの二回を実行しました。",
+      "rate": 0.826,
+      "start": 21.441,
+      "end": 29.978,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.48
+      ]
+    },
+    {
+      "slide": 32,
+      "sentence": 6,
+      "text": "次の画像では、同じ学習結果を使い、隣の画素とつなぐ方法だけを変えます。",
+      "reading": "次の画像では、同じ学習結果を使い、隣の画素とつなぐ方法だけを変えます。",
+      "rate": 0.832,
+      "start": 31.068,
+      "end": 37.605000000000004,
+      "rest": 2.744,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.5,
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

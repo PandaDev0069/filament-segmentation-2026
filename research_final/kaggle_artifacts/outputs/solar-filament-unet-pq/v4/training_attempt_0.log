@@ -1,0 +1,18 @@
+GPU probe: {'batch_size': 1, 'fits': True, 'allocated_bytes': 99149312, 'reserved_bytes': 3999268864, 'peak_allocated_bytes': 4873871360, 'peak_reserved_bytes': 6004146176, 'free_bytes': 11398807552, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 19.38419230599993, 'optimizer_state_allocated': True}
+GPU probe: {'batch_size': 1, 'fits': True, 'allocated_bytes': 99149312, 'reserved_bytes': 3999268864, 'peak_allocated_bytes': 4873871360, 'peak_reserved_bytes': 6004146176, 'free_bytes': 11398807552, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 19.472737958999915, 'optimizer_state_allocated': True}
+GPU probe: {'batch_size': 2, 'fits': True, 'allocated_bytes': 165340672, 'reserved_bytes': 7623147520, 'peak_allocated_bytes': 9732445696, 'peak_reserved_bytes': 11909726208, 'free_bytes': 7774928896, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 23.511454679000053, 'optimizer_state_allocated': True}
+GPU probe: {'batch_size': 2, 'fits': True, 'allocated_bytes': 165340672, 'reserved_bytes': 7623147520, 'peak_allocated_bytes': 9732445696, 'peak_reserved_bytes': 11909726208, 'free_bytes': 7774928896, 'total_bytes': 15636037632, 'ddp_margin_bytes': 402653184, 'seconds': 23.615535293999983, 'optimizer_state_allocated': True}
+GPU probe: {'batch_size': 4, 'fits': False, 'oom': True, 'peak_allocated_bytes': 14369104896}
+GPU probe: {'batch_size': 4, 'fits': False, 'oom': True, 'peak_allocated_bytes': 14369104896}
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [16, 1, 3, 3], strides() = [9, 9, 3, 1]
+bucket_view.sizes() = [16, 1, 3, 3], strides() = [9, 1, 3, 1] (Triggered internally at /pytorch/torch/csrc/distributed/c10d/reducer.cpp:332.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [16, 1, 3, 3], strides() = [9, 9, 3, 1]
+bucket_view.sizes() = [16, 1, 3, 3], strides() = [9, 1, 3, 1] (Triggered internally at /pytorch/torch/csrc/distributed/c10d/reducer.cpp:332.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Training native batch 20/254
+Training native batch 40/254
+Training native batch 60/254
+Training native batch 80/254

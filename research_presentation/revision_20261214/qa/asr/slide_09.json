@@ -1,0 +1,6 @@
+{
+  "hash": "fb74653ca7022eb8af1c180178e1fc04db3356b3f16724c76cf8b96d3ec7e7a7",
+  "similarity": 0.9136,
+  "reference": "Read across each row. The detector series reports on seventy-two images and the hybrid series on ninety-three. Each pools match counts before calculating its score. The local series gives equal weight to each of one hundred and forty-five images. We separated the training and validation observations by date. For the structure study we also reserved one hundred and fifteen development images for calibration. A larger number in one row cannot by itself establish a better architecture across rows. The samples and the calculation both change.",
+  "recognized": " Read across each row. The detector series reports on 72 images and the hybrid series on 93. Each pool's match counts before calculating its score. The local series gives equal weight to each of 145 images. We separated the training and validation, observations by date. For the structure study we also reserved 115 development images for calibration. A larger number in one row cannot by itself establish a better architecture across rows. The samples and the calculation both change."
+}

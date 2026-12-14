@@ -1,0 +1,6 @@
+{
+  "hash": "acef1369132ee5fd6255fae8528757bfd23d0aa41dff5790aa22656d65056117",
+  "similarity": 1.0,
+  "reference": "The timeline begins with a baseline submission and full-resolution detection. The tiled experiments then raised the question of how to evaluate a complete solar image. By November, combining two segmentation networks had made it practical to test alternative rules on saved probability maps. The final group of experiments used compact networks on full disks. This gave us a way to test the effects of thresholds, grouping and structure supervision without starting a large detector run for every change.",
+  "recognized": " The timeline begins with a baseline submission and full resolution detection. The tiled experiments then raised the question of how to evaluate a complete solar image. By November, combining two segmentation networks had made it practical to test alternative rules on saved probability maps. The final group of experiments used compact networks on full disks. This gave us a way to test the effects of thresholds, grouping and structure supervision without starting a large detector run for every change."
+}

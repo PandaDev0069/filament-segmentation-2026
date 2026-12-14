@@ -1,0 +1,24 @@
+{
+  "id": "E3",
+  "test_images": 180,
+  "instances": 4858,
+  "predicted_images": 180,
+  "sha256": "8aa28941a0b814873d5a547dc1ad430f609339a3d436fcd3b2d8482d61c20308",
+  "overlap_pixels": 0,
+  "checkpoint": "Final\\processed_images\\structure_controlled_full\\models\\E3_connectivity\\last.pt",
+  "checkpoint_sha256": "66205a320f30c3332459dc2a51f455b0d6a9d9086e34520b192f923f7fbec70b",
+  "settings": {
+    "threshold": 0.47,
+    "min_area": 350,
+    "arm": "E3_connectivity",
+    "decode": "E3_connectivity"
+  },
+  "parameters": 122366,
+  "epoch": 5,
+  "preprocessing": "normalized_unet_multiview_full",
+  "pq": 0.08916841084007582,
+  "dice": 0.41967290083658104,
+  "total_tp": 675,
+  "total_fp": 6453,
+  "total_fn": 1177
+}

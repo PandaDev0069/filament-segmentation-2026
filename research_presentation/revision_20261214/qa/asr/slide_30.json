@@ -1,0 +1,6 @@
+{
+  "hash": "fe64e47a6ec2c00e2170c0f2b9d4daaaf48147787d259fabd8de7c82c86a48a7",
+  "similarity": 0.9189,
+  "reference": "Read the private scores in the last column. The short five-epoch run used the full training partition. It scored zero point two eight. We also reproduced two experiments on saved report maps, then ran their models on the complete test set. The single member scored zero point three five and the dense average scored zero point three five. The search that considered component trees selected a dense average, so this score belongs to that choice. Both tie the original private high. The single member uses half as many dense tile evaluations as the pair.",
+  "recognized": " Read the private scores in the last column. The short five epoch run used the full training partition. It scored 0.28. We also reproduced two experiments on saved report maps, then ran their models on the complete test set. A single member scored 0.35 and the dense, average scored 0.35. The search that considered component trees selected a dense average, so the score belongs to that choice. Both tie the original private high. The single member uses half as many dense tile evaluations as the pair."
+}

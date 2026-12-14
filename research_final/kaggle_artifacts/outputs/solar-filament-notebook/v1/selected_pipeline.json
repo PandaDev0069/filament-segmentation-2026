@@ -1,0 +1,25 @@
+{
+  "recipe": {
+    "set": "hybrid_adaptive",
+    "quality": true,
+    "cutoff": 0.15,
+    "min_area": 50
+  },
+  "calibration": {
+    "set": "hybrid_adaptive",
+    "quality": true,
+    "cutoff": 0.15,
+    "min_area": 50,
+    "PQ": 0.01117156762235393,
+    "SQ": 0.6293316427259381,
+    "RQ": 0.01775147928994083,
+    "TP": 9,
+    "FP": 6,
+    "FN": 990,
+    "sum_IoU": 5.663984784533443,
+    "physical_predictions": 11
+  },
+  "score_type": "selection score with date-crossfitted quality scores, not independent validation",
+  "final_quality_fit": "all calibration dates; report untouched",
+  "prediction_folder": "/kaggle/working/kaggle_native_hybrid_v1_8d27489d35/predictions/568dbd37a8167937/calibration"
+}

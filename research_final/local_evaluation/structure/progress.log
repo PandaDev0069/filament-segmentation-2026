@@ -1,0 +1,96 @@
+2026-12-14 01:06:44 Verified normalized pixels and prepared structural targets 50/707
+2026-12-14 01:06:44 Verified normalized pixels and prepared structural targets 100/707
+2026-12-14 01:06:44 Verified normalized pixels and prepared structural targets 150/707
+2026-12-14 01:06:44 Verified normalized pixels and prepared structural targets 200/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 250/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 300/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 350/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 400/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 450/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 500/707
+2026-12-14 01:06:45 Verified normalized pixels and prepared structural targets 550/707
+2026-12-14 01:06:46 Verified normalized pixels and prepared structural targets 600/707
+2026-12-14 01:06:46 Verified normalized pixels and prepared structural targets 650/707
+2026-12-14 01:06:46 Verified normalized pixels and prepared structural targets 700/707
+2026-12-14 01:06:46 Verified normalized pixels and prepared structural targets 707/707
+2026-12-14 01:06:49 E4_affinity: 447 native images/epoch, 5 fixed epochs, start=3
+2026-12-14 01:07:08 E4_affinity epoch 4/5 step 50/447 loss=0.9531
+2026-12-14 01:07:24 E4_affinity epoch 4/5 step 100/447 loss=0.9403
+2026-12-14 01:07:41 E4_affinity epoch 4/5 step 150/447 loss=0.9360
+2026-12-14 01:08:01 E4_affinity epoch 4/5 step 200/447 loss=0.9284
+2026-12-14 01:08:21 E4_affinity epoch 4/5 step 250/447 loss=0.9179
+2026-12-14 01:08:41 E4_affinity epoch 4/5 step 300/447 loss=0.9092
+2026-12-14 01:09:03 E4_affinity epoch 4/5 step 350/447 loss=0.8977
+2026-12-14 01:09:25 E4_affinity epoch 4/5 step 400/447 loss=0.8894
+2026-12-14 01:09:43 E4_affinity epoch 4/5 step 447/447 loss=0.8775
+2026-12-14 01:09:43 E4_affinity epoch 4 complete (174.5s)
+2026-12-14 01:10:03 E4_affinity epoch 5/5 step 50/447 loss=0.7900
+2026-12-14 01:10:23 E4_affinity epoch 5/5 step 100/447 loss=0.7898
+2026-12-14 01:10:46 E4_affinity epoch 5/5 step 150/447 loss=0.7746
+2026-12-14 01:11:10 E4_affinity epoch 5/5 step 200/447 loss=0.7632
+2026-12-14 01:11:33 E4_affinity epoch 5/5 step 250/447 loss=0.7571
+2026-12-14 01:11:53 E4_affinity epoch 5/5 step 300/447 loss=0.7492
+2026-12-14 01:12:12 E4_affinity epoch 5/5 step 350/447 loss=0.7387
+2026-12-14 01:12:30 E4_affinity epoch 5/5 step 400/447 loss=0.7288
+2026-12-14 01:12:46 E4_affinity epoch 5/5 step 447/447 loss=0.7254
+2026-12-14 01:12:46 E4_affinity epoch 5 complete (182.8s)
+2026-12-14 01:12:53 E4_affinity predictions dispatched 25/260 (bounded CPU encoding queue)
+2026-12-14 01:12:59 E4_affinity predictions dispatched 50/260 (bounded CPU encoding queue)
+2026-12-14 01:13:06 E4_affinity predictions dispatched 75/260 (bounded CPU encoding queue)
+2026-12-14 01:13:12 E4_affinity predictions dispatched 100/260 (bounded CPU encoding queue)
+2026-12-14 01:13:18 E4_affinity predictions dispatched 125/260 (bounded CPU encoding queue)
+2026-12-14 01:13:24 E4_affinity predictions dispatched 150/260 (bounded CPU encoding queue)
+2026-12-14 01:13:30 E4_affinity predictions dispatched 175/260 (bounded CPU encoding queue)
+2026-12-14 01:13:37 E4_affinity predictions dispatched 200/260 (bounded CPU encoding queue)
+2026-12-14 01:13:43 E4_affinity predictions dispatched 225/260 (bounded CPU encoding queue)
+2026-12-14 01:13:49 E4_affinity predictions dispatched 250/260 (bounded CPU encoding queue)
+2026-12-14 01:13:52 E4_affinity predictions dispatched 260/260 (bounded CPU encoding queue)
+2026-12-14 01:14:02 E4_affinity scored 25/260 images
+2026-12-14 01:14:09 E4_affinity scored 50/260 images
+2026-12-14 01:14:16 E4_affinity scored 75/260 images
+2026-12-14 01:14:21 E4_affinity scored 100/260 images
+2026-12-14 01:14:25 E4_affinity scored 125/260 images
+2026-12-14 01:14:33 E4_affinity scored 150/260 images
+2026-12-14 01:14:39 E4_affinity scored 175/260 images
+2026-12-14 01:14:48 E4_affinity scored 200/260 images
+2026-12-14 01:14:55 E4_affinity scored 225/260 images
+2026-12-14 01:14:59 E4_affinity scored 250/260 images
+2026-12-14 01:15:01 E4_affinity scored 260/260 images
+2026-12-14 01:15:08 E4_connected_component_control scored 25/260 images
+2026-12-14 01:15:15 E4_connected_component_control scored 50/260 images
+2026-12-14 01:15:22 E4_connected_component_control scored 75/260 images
+2026-12-14 01:15:26 E4_connected_component_control scored 100/260 images
+2026-12-14 01:15:29 E4_connected_component_control scored 125/260 images
+2026-12-14 01:15:37 E4_connected_component_control scored 150/260 images
+2026-12-14 01:15:43 E4_connected_component_control scored 175/260 images
+2026-12-14 01:15:50 E4_connected_component_control scored 200/260 images
+2026-12-14 01:15:56 E4_connected_component_control scored 225/260 images
+2026-12-14 01:16:00 E4_connected_component_control scored 250/260 images
+2026-12-14 01:16:01 E4_connected_component_control scored 260/260 images
+2026-12-14 01:16:11 E5_reconnection scored 25/260 images
+2026-12-14 01:16:20 E5_reconnection scored 50/260 images
+2026-12-14 01:16:29 E5_reconnection scored 75/260 images
+2026-12-14 01:16:36 E5_reconnection scored 100/260 images
+2026-12-14 01:16:42 E5_reconnection scored 125/260 images
+2026-12-14 01:16:52 E5_reconnection scored 150/260 images
+2026-12-14 01:16:59 E5_reconnection scored 175/260 images
+2026-12-14 01:17:08 E5_reconnection scored 200/260 images
+2026-12-14 01:17:16 E5_reconnection scored 225/260 images
+2026-12-14 01:17:20 E5_reconnection scored 250/260 images
+2026-12-14 01:17:22 E5_reconnection scored 260/260 images
+2026-12-14 01:17:57 Candidate calibration features 25/115
+2026-12-14 01:18:35 Candidate calibration features 50/115
+2026-12-14 01:19:11 Candidate calibration features 75/115
+2026-12-14 01:19:45 Candidate calibration features 100/115
+2026-12-14 01:19:56 Candidate calibration features 115/115
+2026-12-14 01:23:14 E6_candidate_scoring scored 25/260 images
+2026-12-14 01:23:24 E6_candidate_scoring scored 50/260 images
+2026-12-14 01:23:34 E6_candidate_scoring scored 75/260 images
+2026-12-14 01:23:41 E6_candidate_scoring scored 100/260 images
+2026-12-14 01:23:47 E6_candidate_scoring scored 125/260 images
+2026-12-14 01:23:57 E6_candidate_scoring scored 150/260 images
+2026-12-14 01:24:05 E6_candidate_scoring scored 175/260 images
+2026-12-14 01:24:16 E6_candidate_scoring scored 200/260 images
+2026-12-14 01:24:25 E6_candidate_scoring scored 225/260 images
+2026-12-14 01:24:31 E6_candidate_scoring scored 250/260 images
+2026-12-14 01:24:34 E6_candidate_scoring scored 260/260 images

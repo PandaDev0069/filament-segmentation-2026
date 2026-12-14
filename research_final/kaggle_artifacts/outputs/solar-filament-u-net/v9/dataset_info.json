@@ -1,0 +1,12 @@
+{
+  "tile_size": 512,
+  "image_mode": "L",
+  "mask_values": {
+    "background": 0,
+    "filament": 255
+  },
+  "train_images": 1013,
+  "validation_images": 141,
+  "train_tiles": 16208,
+  "validation_tiles": 2256
+}

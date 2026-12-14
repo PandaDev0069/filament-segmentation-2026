@@ -1,0 +1,20 @@
+{
+  "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/last.pt",
+  "settings": {
+    "mask_thr": 0.5,
+    "conf": 0.3,
+    "nms_iou": 0.7,
+    "box_pad": 0.0,
+    "min_area": 20
+  },
+  "metrics": {
+    "iou_sum": 401.08147033938604,
+    "tp": 629,
+    "fp": 487,
+    "fn": 952,
+    "split_gt": 118,
+    "merged_pred": 57,
+    "pq": 0.2974278608375128
+  },
+  "seconds": 65.05265789200007
+}

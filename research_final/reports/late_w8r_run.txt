@@ -1,0 +1,14 @@
+              pq        sq        rq  instance_precision  instance_recall  pixel_dice  instance_tp  instance_fp  instance_fn
+method                                                                                                                      
+W8R     0.275926  0.607953  0.421769            0.392339         0.511952    0.580652          946         1528          906
+4 preparation checks passed
+prepared 30
+prepared 60
+prepared 90
+prepared 120
+prepared 150
+prepared 180
+0 probability maps reused, 180 to predict
+  100/180 images (9s)
+  180/180 images (16s)
+{'id': 'W8R', 'test_images': 180, 'predicted_images': 179, 'instances': 1632, 'overlap_pixels': 0, 'sha256': '077b6edcf90c53c20fb9046264931258663a4da2d6bd033ad746a04c9b679fb6', 'checkpoint': '5a5cc3a6b926d9991505019784d9964fe57f39ab9acd7cc070b4927a1cd5e179', 'classifier': '', 'settings': {'threshold': 0.55, 'merge': 0, 'min_area': 350}}

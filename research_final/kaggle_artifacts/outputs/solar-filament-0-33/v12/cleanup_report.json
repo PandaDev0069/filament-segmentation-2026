@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "removed_prediction_bytes": 9879557,
+  "removed_input_cache_bytes": 8323553536,
+  "removed_generated_dataset": "/kaggle/working/solar_multi_channel_dual_t4_cached_9f45cd3ad7/yolo_filament_dataset",
+  "removed_training_batch_previews": [
+    "train_batch0.jpg",
+    "train_batch2.jpg",
+    "train_batch1.jpg",
+    "val_batch2_labels.jpg",
+    "val_batch0_pred.jpg",
+    "val_batch1_pred.jpg",
+    "val_batch1_labels.jpg",
+    "val_batch0_labels.jpg",
+    "val_batch2_pred.jpg",
+    "labels.jpg"
+  ],
+  "preserved_weights": "/kaggle/working/solar_multi_channel_dual_t4_cached_9f45cd3ad7/yolo_runs/yolo11s_full_resolution/weights/last.pt",
+  "preserved_submission": "a_submission.csv"
+}

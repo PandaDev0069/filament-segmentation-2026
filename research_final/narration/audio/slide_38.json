@@ -1,0 +1,136 @@
+{
+  "hash": "4a67ac10a4c2839f7e016a5434e3c086d9680c09803751a49586fe87fa62e99f",
+  "timing": {
+    "slide": 38,
+    "title": "複合モデルをテスト画像で再検証する",
+    "characters": 198,
+    "audio_seconds": 46.451,
+    "advance_seconds": 46.6,
+    "cpm": 255.8,
+    "peak": 24306,
+    "rms_dbfs": -25.6,
+    "sha256": "dc335371c22d0f5dabd5cd0e260707efee49e268da2686f11033ec97ae7b7296"
+  },
+  "gain": 1.238923531342304,
+  "records": [
+    {
+      "slide": 38,
+      "sentence": 1,
+      "text": "右端の非公開スコアをご覧ください。",
+      "reading": "ミギハシの非公開スコアをご覧ください。",
+      "rate": 0.838,
+      "start": 0.17,
+      "end": 2.86,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 38,
+      "sentence": 2,
+      "text": "一番上は、学習用の画像をすべて使い、五エポックだけ学習した結果です。",
+      "reading": "一番上は、学習用の画像をすべて使い、五エポックだけ学習した結果です。",
+      "rate": 0.826,
+      "start": 3.78,
+      "end": 10.087,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.5,
+        0.46
+      ]
+    },
+    {
+      "slide": 38,
+      "sentence": 3,
+      "text": "得点は零点二八でした。",
+      "reading": "得点はレーテンニハチでした。",
+      "rate": 0.832,
+      "start": 11.047,
+      "end": 12.947000000000001,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 38,
+      "sentence": 4,
+      "text": "三行目と四行目は、手元に残っていた実験です。",
+      "reading": "三行目と四行目は、手元に残っていた実験です。",
+      "rate": 0.838,
+      "start": 14.557,
+      "end": 18.617,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    },
+    {
+      "slide": 38,
+      "sentence": 5,
+      "text": "九十三枚で元の評価を再現し、テスト画像も推論しました。",
+      "reading": "きゅうじゅうさんまいで元の評価を再現し、テスト画像も推論しました。",
+      "rate": 0.826,
+      "start": 19.497,
+      "end": 24.614,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 38,
+      "sentence": 6,
+      "text": "単一のモデルは零点三五、二つのモデルの平均は零点三五です。",
+      "reading": "単一のモデルは零点三五、二つのモデルの平均は零点三五です。",
+      "rate": 0.832,
+      "start": 25.534,
+      "end": 31.391,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 38,
+      "sentence": 7,
+      "text": "木構造を使う方法も探索しましたが、採用されたのは、画素ごとの確率の平均です。",
+      "reading": "木構造を使う方法も探索しましたが、採用されたのは、画素ごとの確率の平均です。",
+      "rate": 0.838,
+      "start": 32.351,
+      "end": 39.381,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.44
+      ]
+    },
+    {
+      "slide": 38,
+      "sentence": 8,
+      "text": "この二つは、締切前の最高点に並びました。",
+      "reading": "この二つは、締切前の最高点に並びました。",
+      "rate": 0.826,
+      "start": 40.221,
+      "end": 44.001,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.42
+      ]
+    }
+  ],
+  "final": true
+}

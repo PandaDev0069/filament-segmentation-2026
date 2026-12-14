@@ -1,0 +1,6 @@
+{
+  "hash": "a0cb4dbfc3f0196ee69ece21d8240124d4fb1756c0d9bc7fff6348a5c2f62851",
+  "similarity": 0.9571,
+  "reference": "Look just below the middle of the magnified crop. There is a short filament on the left and a longer curved one on the right. Connected components treat the narrow bridge as evidence for a single object. The learned rule can refuse a connection between adjacent foreground pixels. In the last panel the two colors return. Both overlaps now exceed one half. Across all validation images this decoder improved the score on one hundred and nine and reduced it on twenty-nine.",
+  "recognized": " Look just below the middle of the magnified crop. There is a short filament on the left and a longer curved one on the right. Connected components treat the narrow bridge as evidence for a single object. The learned rule can refuse a connection between adjacent foreground pixels. In the last panel the two colors return. Both overlaps now exceed one half. Across all validation images this decoder improved the score on 109 and reduced it on 29."
+}

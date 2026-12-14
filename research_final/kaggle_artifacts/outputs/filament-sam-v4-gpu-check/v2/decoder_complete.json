@@ -1,0 +1,6 @@
+{
+  "epochs": 1,
+  "best_validation_loss": 0.344248466193676,
+  "checkpoint_sha256": "a1207ff80f4a6f14c55dc3430d6c33e944e593e12ee3bc108728e4dc9fbe1732",
+  "seconds": 1.8664958477020264
+}

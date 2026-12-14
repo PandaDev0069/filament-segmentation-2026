@@ -1,0 +1,6 @@
+{
+  "hash": "4f8a7cbf94fcc71a2ecf5d741b3102a7622db828c62eebe7f50f31e086872615",
+  "similarity": 0.9312,
+  "reference": "In the submission history, the crosses along the bottom mark files that received no score. We decoded the masks from all thirty-two original files. Each of the five rejected files assigned some pixels to more than one instance. One useful detector run, version nine, had a local report but no matching original submission. We recovered its output, verified that its masks were disjoint, and submitted that file after the deadline. It scored zero point three four publicly and zero point three two privately. We keep that test separate from the original record.",
+  "recognized": " In the submission history, the crosses along the bottom mark files that received no score. We decoded the masks from all 32 original files. Each of the five rejected files assigned some pixels to more than one instance. One useful detector run, version 9, had a local report but no matching original submission. We recovered its output, verified that its masks were disjoint, and submitted that file after the deadline. It scored 0.34 publicly and 0.32 privately. We keep the test separate from the original record."
+}

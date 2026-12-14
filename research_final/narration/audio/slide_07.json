@@ -1,0 +1,127 @@
+{
+  "hash": "1a8086b1b25c56f939eac5f17f8b4669b753d10013e8e32cb3708f5d4f541f76",
+  "timing": {
+    "slide": 7,
+    "title": "形の一致度と認識の成否を合わせて測る",
+    "characters": 189,
+    "audio_seconds": 52.373,
+    "advance_seconds": 52.5,
+    "cpm": 216.5,
+    "peak": 28169,
+    "rms_dbfs": -25.6,
+    "sha256": "70a2a6e798f98b7285c5330a7be39ff42087e90942c36e2bdf80ea6eba6d460c"
+  },
+  "gain": 1.0959898385048086,
+  "records": [
+    {
+      "slide": 7,
+      "sentence": 1,
+      "text": "左の二つは、対応できた筋の重なり具合です。",
+      "reading": "左の二つは、対応できた筋のかさなり具合です。",
+      "rate": 0.807,
+      "start": 0.17,
+      "end": 4.077,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 2,
+      "text": "この平均を、形の一致度を表す、SQ と呼びます。",
+      "reading": "この平均を、形のイッチドを表す、エスキューと呼びます。",
+      "rate": 0.744,
+      "start": 5.037,
+      "end": 10.301,
+      "rest": 3.32,
+      "kind": "formula",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 3,
+      "text": "対応しなかった小さな筋は、この平均には入りません。",
+      "reading": "対応しなかった小さな筋は、この平均には入りません。",
+      "rate": 0.774,
+      "start": 13.571,
+      "end": 18.038,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 4,
+      "text": "そこで、何本を正しく認識できたかも考えます。",
+      "reading": "そこで、何本を正しく認識できたかも考えます。",
+      "rate": 0.807,
+      "start": 20.288,
+      "end": 24.268,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 5,
+      "text": "正しく対応した数を、予測数と参照数の平均で割った値が、RQ です。",
+      "reading": "正しく対応した数を、予測数と参照数の平均で割ったアタイが、アールキューです。",
+      "rate": 0.744,
+      "start": 25.188,
+      "end": 32.504999999999995,
+      "rest": 3.32,
+      "kind": "formula",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.49,
+        0.46
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 6,
+      "text": "最後に、SQ と RQ を掛けると、個体分割の総合指標である PQ が求まります。",
+      "reading": "最後に、エスキューとアールキューを掛けると、こたいぶんかつの総合指標であるピーキューが求まります。",
+      "rate": 0.801,
+      "start": 35.775,
+      "end": 43.248999999999995,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 7,
+      "sentence": 7,
+      "text": "以降も、必ず一対一の対応かどうかを確認して、結果を読みます。",
+      "reading": "以降も、必ずイッタイイチの対応かどうかを確認して、結果を読みます。",
+      "rate": 0.807,
+      "start": 44.089,
+      "end": 49.923,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

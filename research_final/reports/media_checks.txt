@@ -1,0 +1,11 @@
+PPTX 32 images 110 ASR min, avg 0.8571 0.949096875
+PDF and Word pass
+Sentences 215 comma gaps 257 0.36 0.51
+figure 2 1.187 1.874
+finding 32 2.25 2.84
+formula 4 3.27 3.27
+paragraph 18 1.61 1.9
+sentence 127 0.84 1.09
+transition 32 2.45 2.82
+characters 6057 s 1412.7 cpm 216.5 268.0
+synthesis rate 0.744 0.838

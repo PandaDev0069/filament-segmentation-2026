@@ -1,0 +1,6 @@
+{
+  "hash": "447ceb06757605a27996b643a7b30d5ae9c94314d2c23903cb5497caaed12018",
+  "similarity": 0.938,
+  "reference": "Here the two colors in the reference indicate two distinct objects. The middle prediction keeps them separate. In the last panel one identity covers both. Take a moment to compare the upper and lower structures. Neither now reaches the overlap required for a match with the combined prediction. Across the full disk, pixel Dice improved while panoptic quality fell. A small separation can matter more for the object count than the error in foreground area suggests.",
+  "recognized": " Here the two colors and the reference indicate two distinct objects. The middle prediction keeps them separate. In the last panel one identity covers both. Take a moment to compare the upper and lower structures. Neither now reaches the overlap required for a match with a combined prediction. Across the full disk, pixel dice improved while panoptic quality fell. A small separation can matter more for the object count than the error in foreground area suggests. Thanks for watching, and I'll see you in the next video."
+}

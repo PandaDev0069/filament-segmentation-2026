@@ -1,0 +1,58 @@
+{
+  "data_root": "",
+  "output_root": "/kaggle/working",
+  "run_name": "yolo_native",
+  "gpu_ids": [
+    0,
+    1
+  ],
+  "cpu_workers": 4,
+  "vram_budget_gib": 13.0,
+  "seed": 42,
+  "val_fraction": 0.2,
+  "weights": "yolo26s-seg.pt",
+  "epochs": 150,
+  "patience": 20,
+  "batch_per_gpu": 3,
+  "nominal_batch": 64,
+  "lr0": 0.001,
+  "amp": true,
+  "fliplr": 0.5,
+  "flipud": 0.5,
+  "brightness": 0.3,
+  "merge": {
+    "min_area": 1,
+    "connectivity": 8
+  },
+  "prediction_min_area": 1,
+  "preprocessing": {
+    "clahe_clip": 2.0,
+    "clahe_grid": [
+      8,
+      8
+    ],
+    "percentiles": [
+      1.0,
+      99.0
+    ],
+    "gamma": 0.8
+  },
+  "confidences": [
+    0.15,
+    0.25,
+    0.35,
+    0.45,
+    0.55
+  ],
+  "max_det": 100,
+  "smoke_sources": 8,
+  "plots": true,
+  "resume": false,
+  "mode": "full",
+  "variants": [
+    "raw",
+    "clahe",
+    "percentile",
+    "gamma"
+  ]
+}

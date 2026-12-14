@@ -1,0 +1,123 @@
+{
+  "hash": "4bcfc839a04a3575fc9b2594792f1a63d31ff3dd5f90d29a936770d3efc01be7",
+  "timing": {
+    "slide": 33,
+    "title": "隣り合う二本を分けられた例",
+    "characters": 191,
+    "audio_seconds": 42.985,
+    "advance_seconds": 43.1,
+    "cpm": 266.6,
+    "peak": 24787,
+    "rms_dbfs": -25.6,
+    "sha256": "d5fe6e6fa643093387a94f97de659bc294d1cb484d00eff17ef0f2aa3b1222f7"
+  },
+  "gain": 1.2516059513448548,
+  "records": [
+    {
+      "slide": 33,
+      "sentence": 1,
+      "text": "左の全面画像の下側、黄色い枠を拡大します。",
+      "reading": "左のゼンメンガゾウの下側、黄色い枠を拡大します。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 4.417,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 33,
+      "sentence": 2,
+      "text": "参照マスクには、左に短い水色の筋、右に長く曲がった桃色の筋があります。",
+      "reading": "参照マスクには、左に短い水色の筋、右に長く曲がった桃色の筋があります。",
+      "rate": 0.832,
+      "start": 5.297,
+      "end": 12.146999999999998,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.44,
+        0.5
+      ]
+    },
+    {
+      "slide": 33,
+      "sentence": 3,
+      "text": "二本の間の、ごく狭い隙間にご注目ください。",
+      "reading": "二本の間の、ごく狭い隙間にご注目ください。",
+      "rate": 0.838,
+      "start": 13.067,
+      "end": 16.974,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 33,
+      "sentence": 4,
+      "text": "中央の予測では、前景の画素が続いているため、一つの個体になります。",
+      "reading": "中央の予測では、前景の画素が続いているため、一つの個体になります。",
+      "rate": 0.826,
+      "start": 18.584,
+      "end": 24.451,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.48
+      ]
+    },
+    {
+      "slide": 33,
+      "sentence": 5,
+      "text": "右端では、結合の強さを使って二本に分けることができました。",
+      "reading": "ミギハシでは、結合の強さを使って二本に分けることができました。",
+      "rate": 0.832,
+      "start": 25.291,
+      "end": 30.178,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 33,
+      "sentence": 6,
+      "text": "どちらも参照との重なりが対応の基準を超えています。",
+      "reading": "どちらも参照とのかさなりが対応の基準を超えています。",
+      "rate": 0.838,
+      "start": 31.058,
+      "end": 34.938,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 33,
+      "sentence": 7,
+      "text": "この処理で、検証画像のうち百九枚の PQ が上がりました。",
+      "reading": "この処理で、検証画像のうち百九枚のピーキューが上がりました。",
+      "rate": 0.826,
+      "start": 35.858,
+      "end": 40.535,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

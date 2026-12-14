@@ -1,0 +1,11 @@
+{
+  "id": "Y9",
+  "test_images": 180,
+  "instances": 1084,
+  "predicted_images": 161,
+  "sha256": "33aee80514e7ea645a595b72af77d776097cadd1e07fe86026e985c21cf73cbb",
+  "overlap_pixels": 0,
+  "source": "research_final\\kaggle_artifacts\\outputs\\solar-filament-0-33\\v9",
+  "pooled_pq": 0.4425696554629769,
+  "report_views": 122
+}

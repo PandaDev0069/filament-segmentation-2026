@@ -1,0 +1,1251 @@
+{
+  "model_config": {
+    "base_channels": 16,
+    "depth": 7,
+    "max_channels": 256,
+    "checkpoint_blocks": true,
+    "in_channels": 1,
+    "out_channels": 1
+  },
+  "image_size": 2048,
+  "physical_gpus": [
+    {
+      "rank": 0,
+      "local_rank": 0,
+      "name": "Tesla T4",
+      "total_vram_gib": 14.56219482421875,
+      "visible_devices": "0,1"
+    },
+    {
+      "rank": 1,
+      "local_rank": 1,
+      "name": "Tesla T4",
+      "total_vram_gib": 14.56219482421875,
+      "visible_devices": "0,1"
+    }
+  ],
+  "world_size": 2,
+  "total_training_workers": 4,
+  "validation_workers": 0,
+  "channels_last": true,
+  "amp": true,
+  "per_gpu_batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "memory_fraction": 0.85,
+  "probe_reports": [
+    {
+      "rank": 0,
+      "trials": [
+        {
+          "batch_size": 1,
+          "fits": true,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 4128117248,
+          "peak_reserved_bytes": 4586471424,
+          "free_after_bytes": 10813702144,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 10813702144,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 1.1353436139999928,
+          "images_per_second": 0.8807906149899799,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 2,
+          "fits": true,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 8099992064,
+          "peak_reserved_bytes": 8910798848,
+          "free_after_bytes": 6489374720,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 6489374720,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 2.174817423999997,
+          "images_per_second": 0.9196174253200221,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 3,
+          "fits": false,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 12067541504,
+          "peak_reserved_bytes": 13528727552,
+          "free_after_bytes": 1871446016,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 1871446016,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 3.030346762000022,
+          "images_per_second": 0.9899857130607742,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 4,
+          "fits": false,
+          "out_of_memory": true,
+          "error": "CUDA out of memory in unwrapped probe",
+          "peak_allocated_bytes": 13784947200,
+          "peak_reserved_bytes": 15292432384
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "trials": [
+        {
+          "batch_size": 1,
+          "fits": true,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 4128117248,
+          "peak_reserved_bytes": 4586471424,
+          "free_after_bytes": 10813702144,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 10813702144,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 1.1402636354999913,
+          "images_per_second": 0.8769901704017006,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 2,
+          "fits": true,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 8099074560,
+          "peak_reserved_bytes": 9179234304,
+          "free_after_bytes": 6220939264,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 6220939264,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 2.181430017999986,
+          "images_per_second": 0.9168297784009006,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 3,
+          "fits": false,
+          "out_of_memory": false,
+          "peak_allocated_bytes": 12067541504,
+          "peak_reserved_bytes": 13528727552,
+          "free_after_bytes": 1871446016,
+          "total_bytes": 15636037632,
+          "available_headroom_bytes": 1871446016,
+          "ddp_margin_bytes": 402653184,
+          "step_seconds": 3.0570892295000363,
+          "images_per_second": 0.9813256253860235,
+          "optimizer_state_allocated": true
+        },
+        {
+          "batch_size": 4,
+          "fits": false,
+          "out_of_memory": true,
+          "error": "CUDA out of memory in unwrapped probe",
+          "peak_allocated_bytes": 13784947200,
+          "peak_reserved_bytes": 15292432384
+        }
+      ]
+    }
+  ],
+  "epoch_memory": [
+    {
+      "epoch": 1,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.5910725593566895,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.5909504890441895,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 5,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 7,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 9,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 10,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 11,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 12,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 13,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 14,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 15,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 16,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 17,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 18,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 19,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 20,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 21,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 22,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 23,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 24,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 25,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 26,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 27,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 28,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 29,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 30,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 31,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 32,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 33,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 34,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 35,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 36,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 37,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 38,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 39,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 40,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 41,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 42,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 43,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 44,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 45,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 46,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 47,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 48,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 49,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 50,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 51,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 52,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 53,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 54,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 55,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 56,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 57,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    },
+    {
+      "epoch": 58,
+      "per_rank": [
+        {
+          "rank": 0,
+          "peak_allocated_gib": 7.591073036193848,
+          "peak_reserved_gib": 8.443359375,
+          "free_gib": 5.899169921875,
+          "total_gib": 14.56219482421875
+        },
+        {
+          "rank": 1,
+          "peak_allocated_gib": 7.590127944946289,
+          "peak_reserved_gib": 8.193359375,
+          "free_gib": 6.149169921875,
+          "total_gib": 14.56219482421875
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "hash": "5acde01dfbd08d1351e6384b9827938c05253ee33f6682a75cc810ddf2e9ee76",
+  "similarity": 1.0,
+  "reference": "This is a test observation. The green masks come directly from three submission files, decoded at the original resolution. Look for the curved structure at the same position in each crop. The detector and the hybrid system agree on part of it. The compact network has no corresponding prediction here. We chose a region of disagreement. Since the test annotations are unavailable, we cannot assign an error to any of these three systems at this location.",
+  "recognized": " This is a test observation. The green masks come directly from three submission files decoded at the original resolution. Look for the curved structure at the same position in each crop. The detector and the hybrid system agree on part of it. The compact network has no corresponding prediction here. We chose a region of disagreement. Since the test annotations are unavailable, we cannot assign an error to any of these three systems at this location."
+}

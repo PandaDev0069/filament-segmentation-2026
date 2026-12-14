@@ -1,0 +1,2 @@
+render research_presentation_ja 0 []
+render research_presentation_narrated_ja 0 []

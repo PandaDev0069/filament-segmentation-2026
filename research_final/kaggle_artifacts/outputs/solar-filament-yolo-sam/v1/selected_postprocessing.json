@@ -1,0 +1,25 @@
+{
+  "provenance": {
+    "pipeline": "native-yolo-sam-kaggle-v2",
+    "run": "69ffef9dcc66e57328ea18a35d3d0f6f7e729db85471ec47a8710753443240d4",
+    "mode": "full",
+    "native_size": 2048,
+    "yolo_sha256": "d5ab2045784addea4eba3f2b9745be4f54cfcf6e65415b594299ddfd61535b5d",
+    "sam_sha256": "f6182172b1fadf0e27e67fc39652db68aa37bf9852c8849402be5f9d01908e45",
+    "sam_base_sha256": "3c1e81ca9b037dd39d70a014ddb9a813d6c4c4e12555420db7eaff31689bd4e3",
+    "predict": {
+      "proposal_conf": 0.05,
+      "box_iou": 0.7,
+      "max_det": 100
+    },
+    "box_pad": 8
+  },
+  "prediction_key": "7cb039921d4cbce5a9e36680777ccf7f616ec275fa95dff750b4c163639d948f",
+  "parameters": {
+    "det_conf": 0.25,
+    "mask_threshold": 0.6,
+    "mask_nms_iou": 0.8,
+    "min_area": 1
+  },
+  "validation_pq": 0.41663860515187673
+}

@@ -1,0 +1,25 @@
+{
+  "id": "TL",
+  "test_images": 180,
+  "instances": 3506,
+  "predicted_images": 179,
+  "sha256": "e511b2671c024d60b29148909b574291c9f21225c457c3a43c025a277ea74abe",
+  "overlap_pixels": 0,
+  "preprocessing": "normalized_unet_full",
+  "checkpoint": "Final\\processed_images\\normalized_unet_tuned_full\\trials\\low_lr\\best.pt",
+  "checkpoint_sha256": "9c0b25016ac75cd2dc33c8f9e97e9fa471d2adc690c73bec6d695a32eab4bc81",
+  "width": 8,
+  "signed_head": false,
+  "epoch": 2,
+  "parameters": 122321,
+  "settings": {
+    "threshold": 0.5,
+    "min_area": 0,
+    "merge": 0
+  },
+  "pq": 0.17796136061608636,
+  "dice": 0.5760678278459507,
+  "total_tp": 992,
+  "total_fp": 4265,
+  "total_fn": 860
+}

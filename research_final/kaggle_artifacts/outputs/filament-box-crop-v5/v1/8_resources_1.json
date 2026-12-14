@@ -1,0 +1,17 @@
+{
+  "rank": 1,
+  "world_size": 2,
+  "gpu": "Tesla T4",
+  "model": {
+    "encoder": "tu-tf_efficientnetv2_s",
+    "batch": 8
+  },
+  "batch_per_gpu": 8,
+  "measured_forward_backward_seconds": 0.7930507659912109,
+  "steps": 200,
+  "loader_workers": 2,
+  "train_records": 5447,
+  "validation_records": 128,
+  "trainable_parameters": 20712299,
+  "precision": "float32"
+}

@@ -1,0 +1,6 @@
+{
+  "hash": "2d25da52406ee80532cd823b8dfe6469594a99253eedf4c53b02b5aecc858d90",
+  "similarity": 0.9474,
+  "reference": "The magnified observation uses a fixed display window to make this faint structure easier to see. Compare the two panels on the right. The neural prediction follows the broad lower part more closely. The local overlap increases from about zero point six eight to zero point seven two. The larger gain in the full-image Dice score also reflects fewer false detections elsewhere on the disk. This image had the largest increase in full-image Dice, so it illustrates a mechanism rather than a typical result.",
+  "recognized": " The magnified observation uses a fixed display window to make this faint structure easier to see. Compare the two panels on the right. The neural prediction follows the broad lower part more closely. The local overlap increases from about 0.68 to 0.72. The larger gain in the full image dice score also reflects fewer false detections elsewhere on the disc. This image had the largest increase in full-image dice, so it illustrates a mechanism rather than a typical result."
+}

@@ -1,0 +1,5 @@
+path: '/kaggle/working/preprocessing_clahe_union/yolo_filament_dataset'
+train: images/train
+val: images/val
+names:
+  0: filament

@@ -1,0 +1,5 @@
+path: '/kaggle/working/yolo_filament_dataset_polygon_direct'
+train: images/train
+val: images/val
+names:
+  0: filament

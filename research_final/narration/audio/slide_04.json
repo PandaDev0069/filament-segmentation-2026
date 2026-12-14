@@ -1,0 +1,120 @@
+{
+  "hash": "1faa7167072c7edf6a2124ba8b1a1479d8fa0c5b6bfafebbb90c4a926fb46164",
+  "timing": {
+    "slide": 4,
+    "title": "同じ小さな筋を二人はどう描いたか",
+    "characters": 184,
+    "audio_seconds": 41.974,
+    "advance_seconds": 42.1,
+    "cpm": 263.0,
+    "peak": 26655,
+    "rms_dbfs": -25.6,
+    "sha256": "09df0e8e5d3e54f1128bc825e0fea521ae7167fafa6437f85aebd7099cac511a"
+  },
+  "gain": 1.195992237931171,
+  "records": [
+    {
+      "slide": 4,
+      "sentence": 1,
+      "text": "今度は、円盤の中心より少し右下です。",
+      "reading": "今度は、円盤の中心より少し右下です。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 3.78,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    },
+    {
+      "slide": 4,
+      "sentence": 2,
+      "text": "黄色い枠の中にある短い筋を、同じ倍率で拡大しました。",
+      "reading": "黄色い枠の中にある短い筋を、同じ倍率で拡大しました。",
+      "rate": 0.838,
+      "start": 4.62,
+      "end": 9.45,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.49
+      ]
+    },
+    {
+      "slide": 4,
+      "sentence": 3,
+      "text": "左の拡大図は元の画像です。",
+      "reading": "左の拡大図は元の画像です。",
+      "rate": 0.774,
+      "start": 10.33,
+      "end": 12.870000000000001,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 4,
+      "sentence": 4,
+      "text": "隣り合う二つの水色の領域を見比べてください。",
+      "reading": "隣り合う二つの水色の領域を見比べてください。",
+      "rate": 0.832,
+      "start": 15.12,
+      "end": 18.619999999999997,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 4,
+      "sentence": 5,
+      "text": "二人とも同じ場所に印を付けていますが、塗った面積にはかなりの差があります。",
+      "reading": "二人とも同じ場所に印を付けていますが、塗った面積にはかなりの差があります。",
+      "rate": 0.838,
+      "start": 20.23,
+      "end": 25.85,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 4,
+      "sentence": 6,
+      "text": "特に小さな筋では、輪郭が数画素ずれただけでも、重なりの割合が大きく変わります。",
+      "reading": "特に小さな筋では、輪郭が数画素ずれただけでも、かさなりの割合が大きく変わります。",
+      "rate": 0.826,
+      "start": 26.69,
+      "end": 33.584,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 4,
+      "sentence": 7,
+      "text": "ここからの計算では、まず面積の小さいほうの注釈を使います。",
+      "reading": "ここからの計算では、まず面積の小さいほうの注釈を使います。",
+      "rate": 0.832,
+      "start": 34.464,
+      "end": 39.524,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.44
+      ]
+    }
+  ],
+  "final": true
+}

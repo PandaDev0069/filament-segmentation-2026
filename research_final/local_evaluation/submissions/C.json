@@ -1,0 +1,17 @@
+{
+  "id": "C",
+  "test_images": 180,
+  "instances": 3857,
+  "predicted_images": 180,
+  "sha256": "a4f738d9f290c66c0da6a5140a7bd5d2ab14b9d1927747e6a81181afbd72e98c",
+  "overlap_pixels": 0,
+  "preprocessing": "normalized_unet_full",
+  "checkpoint": "",
+  "checkpoint_sha256": "",
+  "settings": {},
+  "pq": 0.12472063413094733,
+  "dice": 0.4829045948032576,
+  "total_tp": 689,
+  "total_fp": 4926,
+  "total_fn": 1163
+}

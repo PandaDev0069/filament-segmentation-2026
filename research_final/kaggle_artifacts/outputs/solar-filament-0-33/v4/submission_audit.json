@@ -1,0 +1,24 @@
+{
+  "test_images_processed": 180,
+  "zero_prediction_images": 5,
+  "submitted_filaments": 1664,
+  "decoded_every_rle": true,
+  "exact_columns": true,
+  "unique_ids": true,
+  "sha256": "6666bcd3c9e25ef724d77d924984531cd6158621f85021f3aec28d80af335b52",
+  "inference_seconds": 138.55179934700004,
+  "csv": "submission.csv",
+  "pipeline": {
+    "checkpoint": "/kaggle/working/preprocessing_raw_union_v2_e8c279f91d/yolo_runs/yolo26s_full_resolution/weights/best.pt",
+    "weights_sha256": "e097d98ee1ca8468c9bd6363664eb0537ca26898490a977a6b748a25d2c12d5d",
+    "postprocessing": {
+      "confidence": 0.2,
+      "min_area": 0,
+      "mode": "instances",
+      "clip_to_disk": false
+    },
+    "calibration_PQ": 0.42778643197704724,
+    "run_fingerprint": "e8c279f91d2cb3e737a09f5ac09549444febd8dd433592cc359e0b9a771b462c"
+  },
+  "submission_format": "original_0_36"
+}

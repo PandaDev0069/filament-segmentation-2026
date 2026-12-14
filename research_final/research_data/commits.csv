@@ -1,0 +1,131 @@
+﻿repository,commit,author_date,subject,head_ancestor
+.,5d5774f06e1ce8773349d6e33293c35f953fd3dc,2026-09-29T23:39:56+09:00,initial commit,True
+.,43c1738cecc7ac2355fecae356c7a7e97f7deb72,2026-10-01T01:12:11+09:00,commit,True
+.,b63b6e4a93c7e666985a04253341dbbfb0f46c70,2026-10-03T13:19:34+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - baseline checkpoint,False
+.,9808f5d909dfaf6127f4a270deea3e78e7951d5a,2026-10-03T13:19:53+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 1 start,False
+.,38bee4f50d888d6d82796c52603627934443bbb4,2026-10-03T13:19:54+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 1,False
+.,9975cec236670104fb3b8923d43fe4553b94684e,2026-10-03T13:23:37+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 2 start,False
+.,a811396b76e6900cdbdb77b71baf16668234e9c0,2026-10-03T13:23:38+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 2,False
+.,0f25b788e8729d2ff575fe66098b5fda61f70afc,2026-10-03T13:28:01+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 3 start,False
+.,2a05a055744a9fae0a58efbbca933813fff813bf,2026-10-03T13:28:01+09:00,Agent host session e4dba530-1bae-424a-967a-d95a2eece283 - turn 3,False
+.,affec690c7ef24ea4d9e7d2ba4e96cb47d939c6a,2026-10-03T13:31:05+09:00,Agent host session 2d360529-6d43-4505-ad14-bbfefe159df0 - baseline checkpoint,False
+.,5ce495a3be6b4616f6aec3d9f05138f7c8ffc1fa,2026-10-03T13:32:08+09:00,Agent host session 2d360529-6d43-4505-ad14-bbfefe159df0 - turn 1 start,False
+.,99d4e7a7970d1c9d121c86cf9e3eb82cf0e2938f,2026-10-03T13:32:08+09:00,Agent host session 2d360529-6d43-4505-ad14-bbfefe159df0 - turn 1,False
+.,7c030091a69198354e4f448798551f5bf7e1e2c4,2026-10-03T13:37:54+09:00,Agent host session 2d360529-6d43-4505-ad14-bbfefe159df0 - turn 2 start,False
+.,39918df814897d5ef63f391bbed8c8c0e6fb5ddb,2026-10-03T13:37:55+09:00,Agent host session 2d360529-6d43-4505-ad14-bbfefe159df0 - turn 2,False
+.,5a720716f43ba67cab64b0ffe87476b29772bf6e,2026-10-03T13:43:02+09:00,Refactor code structure for improved readability and maintainability,True
+.,fc17bdf0073860e55c4114fb5616a89d4c63276f,2026-10-04T01:19:36+09:00,Agent host session f7ddbbcb-96af-40d8-a1a1-0dd780671dfb - baseline checkpoint,False
+.,f6714ba6ad935e44d6d6da6032869b46909656ce,2026-10-04T01:28:02+09:00,Agent host session f7ddbbcb-96af-40d8-a1a1-0dd780671dfb - turn 1 start,False
+.,f3f2b7dfcc879153d0005a7e380fbdf95792354b,2026-10-04T01:28:03+09:00,Agent host session f7ddbbcb-96af-40d8-a1a1-0dd780671dfb - turn 1,False
+.,519a7d03d76cfbd8264a3f0272c1d6bfd07416d7,2026-10-12T11:38:41+09:00,commit,True
+.,cfd588e19f8d5854d09e5a5cfac5d31e119e4998,2026-10-12T12:45:04+09:00,commig,True
+.,adc774bed8e0949221034b20ac5bf4eb5c588bff,2026-10-12T13:40:54+09:00,commit,True
+.,aeba8615b2188659008f2ee14692980eda94313b,2026-10-12T13:50:45+09:00,commit,True
+.,258355565db8d0b3600969f7769b57f5bc6b2459,2026-10-12T13:59:00+09:00,commit,True
+.,88b19318fa7d73e059ffa8d66dd4c1241973c1b0,2026-10-14T14:40:06+09:00,Refactor code structure for improved readability and maintainability,True
+.,2ccc67099618f2e788ff451317d581a1432ff9c6,2026-10-14T15:46:09+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - baseline checkpoint,False
+.,a842f3a048634bbb09821230909e713dce7fd6b3,2026-10-14T15:46:51+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 1 start,False
+.,5792242c7d9d1fb0aa2cf38df70732ee5155de91,2026-10-14T15:46:51+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 1,False
+.,b3ac2d68ddba821479fa934f339f0eb2a44f9566,2026-10-14T15:47:55+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 2 start,False
+.,d5c9af8973dd3bdb8503127deabe59f1e8b2172a,2026-10-14T15:47:55+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 2,False
+.,6c3a1576b0fce97a544195cf1e70e03b9c952de6,2026-10-14T15:49:09+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 3 start,False
+.,e003b4f0e5ca6ce75c0c91d5922db24fba4fa50e,2026-10-14T15:49:09+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 3,False
+.,9d959104f8fdc25f583876a2246f161b8a05792f,2026-10-14T15:54:47+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 4 start,False
+.,cf545cde86a7392f35cf5826c800176c3104eb0b,2026-10-14T15:54:47+09:00,Agent host session 28f38e8e-0dd2-4a65-9041-67d09f1c1750 - turn 4,False
+.,2473e811e652c0455fc5a23c1a157883c6d8da87,2026-10-14T18:30:04+09:00,Agent host session a54f52c1-67fb-41dc-a727-27ca6d976c9f - baseline checkpoint,False
+.,754b6cd4dc1fa6ec2f3b19c3a9a82407ea7851b2,2026-10-14T18:30:55+09:00,Agent host session a54f52c1-67fb-41dc-a727-27ca6d976c9f - turn 1 start,False
+.,934520de6cd6d1d9e3e55dad9179a8fcb8d68a7e,2026-10-14T18:30:55+09:00,Agent host session a54f52c1-67fb-41dc-a727-27ca6d976c9f - turn 1,False
+.,22b7dd75057b62ea7576041ec2a53868f516a4be,2026-10-15T11:31:09+09:00,Agent host session 7049bef4-7d95-4b41-93b9-9ec717be22cc - baseline checkpoint,False
+.,ac77dbe315ddc19d5b26305e85d3d0a8db692950,2026-10-15T11:32:06+09:00,Agent host session 4a3445e4-254b-4a3f-ae94-f0890a3410ef - baseline checkpoint,False
+.,1f72e184577b561c8ad8f499d379284875dd0d46,2026-10-19T10:57:25+09:00,Add comprehensive tests for full image segmentation and DDP training,True
+.,b9c882a10b44674748a265be382e54babfffe9d4,2026-10-28T12:09:41+09:00,commit,True
+.,4c575ca7f1c8fb2bb3ece5239b0a32548d2ac7a6,2026-11-02T12:42:01+09:00,Add new PDF and PPTX files to the Explanation directory,True
+.,07ddbcbe2b7c85e318ecdc0f6983e585a8dff37a,2026-11-02T13:42:17+09:00,Add validation checks for YOLO and Kaggle CPU environments,True
+.,273af169b5d7996d86612a75699e51544a1843ba,2026-11-02T13:45:56+09:00,Enhance logging and validation features in YOLO-SAM pipeline,True
+.,62ac8e8eda955cf102589c8f71664553909047cd,2026-11-02T19:14:13+09:00,Refactor code structure for improved readability and maintainability,True
+.,514b9171e49748e03f83f925a6bef345e79c9674,2026-11-02T19:34:33+09:00,Enhance native 2048 training and validation for dual-GPU setup,True
+.,64ad8a331377e93bbb17a412a2914a4fa64cda5b,2026-11-03T00:23:08+09:00,Implement code changes to enhance functionality and improve performance,True
+.,467c49911ae6cce03767d2d761968199d567fddc,2026-11-03T12:42:37+09:00,Refactor code structure for improved readability and maintainability,True
+.,4bb4e98659fc9350ddaa5ceb01c1497224a7639f,2026-11-03T19:25:51+09:00,"Add training history, diagnostics plotting, and audit verification scripts",True
+.,5f80c46fdb74520a8d63e430d128f6f2f4e8427d,2026-11-03T23:50:38+09:00,Add tests for Kaggle notebook and PQ50 pipeline functionality,True
+.,571d65d45c941f94b64acc54348da09d18e34099,2026-11-04T14:21:49+09:00,Add YOLOv11 model weights file,True
+.,50894d77a8b2f9d49b6e0c741791b7135e598c45,2026-11-04T14:22:10+09:00,Agent host session 9f38bc1c-0eb6-46a2-9eb8-91551895f96e - baseline checkpoint,False
+.,508ddd10a93465b51bd6010a1510dba00b9f6350,2026-11-08T21:18:39+09:00,Agent host session 0894c612-4323-4761-97d2-56eb28e0e577 - baseline checkpoint,False
+.,dc254e49d74fe9036f32fbb6b1413eba1da89d47,2026-11-08T21:19:28+09:00,Agent host session 0894c612-4323-4761-97d2-56eb28e0e577 - turn 1 start,False
+.,a767f1ccc598ab8c97b065ce453f040c422827ca,2026-11-08T21:19:29+09:00,Agent host session 0894c612-4323-4761-97d2-56eb28e0e577 - turn 1,False
+.,8e530545db4cc82877c670097720f485d82414b3,2026-11-09T11:07:07+09:00,Refactor code structure for improved readability and maintainability,True
+.,682de0cc2cfd25d2d59b5dc05a5b735abc142074,2026-11-09T13:28:40+09:00,Add unit tests for box cropping and SAM refiner functionalities,True
+.,dec7d1de8545d77405f957e70d0907f03d7cec3b,2026-11-09T17:13:55+09:00,Agent host session 55c76995-b446-47c2-9d78-5c20af84a39d - baseline checkpoint,False
+.,7b35b73c15b897cf17504bba603635c4d08999d6,2026-11-09T18:17:54+09:00,Add Filter Lab application with GUI and batch processing support,True
+.,3dab7942036405595cdc6c6c846df47a17c9000c,2026-11-09T18:33:42+09:00,Agent host session 8ef9fcaa-22b3-49b5-80ee-1030b37c1ade - baseline checkpoint,False
+.,0c17fcadc945006faa0c06e27097ff4d5461cafb,2026-11-09T18:35:27+09:00,Agent host session 8ef9fcaa-22b3-49b5-80ee-1030b37c1ade - turn 1 start,False
+.,4d6ee4e28ee9681f6631262c199662fba2ef7580,2026-11-09T18:35:27+09:00,Agent host session 8ef9fcaa-22b3-49b5-80ee-1030b37c1ade - turn 1,False
+.,1bd7d40a41a85db47e2d5281cf43e412d053fe2a,2026-11-09T18:43:31+09:00,Agent host session 8ef9fcaa-22b3-49b5-80ee-1030b37c1ade - turn 2 start,False
+.,b620beda3f19b982d402020f08e03979ec328f0c,2026-11-09T18:43:32+09:00,Agent host session 8ef9fcaa-22b3-49b5-80ee-1030b37c1ade - turn 2,False
+.,dc83b36dca022344036a4eec9e5471efa34d6937,2026-11-09T19:24:59+09:00,Agent host session 9606b8c7-aeb8-42cf-a967-0785aeb1bb5f - baseline checkpoint,False
+.,aa0a22d3345c08d96dfc0042181165858204f52c,2026-11-09T19:25:51+09:00,Agent host session 9606b8c7-aeb8-42cf-a967-0785aeb1bb5f - turn 1 start,False
+.,a6bff9dcc61e7db30e442d8b3358f838d1a6106d,2026-11-09T19:25:51+09:00,Agent host session 9606b8c7-aeb8-42cf-a967-0785aeb1bb5f - turn 1,False
+.,d73e8d46e740d7902ff65bdcb8bcf77ace89d4c4,2026-11-09T19:28:03+09:00,Agent host session 9606b8c7-aeb8-42cf-a967-0785aeb1bb5f - turn 2 start,False
+.,7c245efee13494cd4c3790c05b853f9dc6c79c92,2026-11-09T19:28:04+09:00,Agent host session 9606b8c7-aeb8-42cf-a967-0785aeb1bb5f - turn 2,False
+.,21d4073e8133ef1db0e5e1e21415ecf6d9459937,2026-11-09T19:31:27+09:00,Update .gitignore to exclude /論文 directory,True
+.,5f0df4b06eeca7146b94def23c0e6ee33f795638,2026-11-11T12:11:20+09:00,Agent host session 5c390753-2c78-417a-88df-9ab95a247e65 - baseline checkpoint,False
+.,a6816cb074bf1561d42b150ace64740bcf80b48f,2026-11-12T13:58:53+09:00,Add integration tests for solar filament training notebook,True
+.,eaff4454734ed8fcafd5fb8efa2ec93250bdc5b1,2026-11-16T14:28:24+09:00,Agent host session 72c49bb8-4623-4f12-addc-6e01a4300336 - baseline checkpoint,False
+.,16394e194b51d2af7380d9654e2a07266c0d8944,2026-11-25T16:04:42+09:00,Agent host session fc6a6904-8948-4a49-9ec0-05b576fe72f0 - baseline checkpoint,False
+.,51d4ec333394199f5da6e7d2b9159bfdfd91950d,2026-11-25T16:06:23+09:00,Agent host session fc6a6904-8948-4a49-9ec0-05b576fe72f0 - turn 1 start,False
+.,2a15f57139adbf2c49aeb914573fde8adda26b42,2026-11-25T16:06:25+09:00,Agent host session fc6a6904-8948-4a49-9ec0-05b576fe72f0 - turn 1,False
+.,b8f0fd9f206ec572d46b3da1d1a073a106d4b57d,2026-11-26T11:18:40+09:00,Add comprehensive tests for segmentation and evaluation functions,True
+custom-Unet,1fff1f5a558265694ed5c4858b80e13ac200395b,2026-10-19T13:59:13+09:00,inital commit,True
+custom-Unet,e44e78649b72e60a707e616e49621feb3a1ebb8b,2026-10-28T12:09:55+09:00,commit,True
+custom-Unet,38f4ebb60082f7a58162bb573f1ad37bc3c10f79,2026-10-29T11:32:24+09:00,Add validation results for parallel CPU and GPU tests,True
+custom-Unet,c507e79e4dabfd234a3e5010b2a164ca0ca859a3,2026-10-29T14:56:00+09:00,Refactor code structure for improved readability and maintainability,True
+custom-Unet,7205aeb0f4606de7239d675091180b55ad46c4bb,2026-10-29T14:56:12+09:00,commit,True
+custom-Unet,2c5937a60413c2b2987d558aeb168cba1c0ad3da,2026-10-29T16:16:22+09:00,Refactor code structure for improved readability and maintainability,True
+custom-Unet,afc3b9ac785de46e294bc402514417af0b8b60f3,2026-11-02T12:42:07+09:00,Implement feature X to enhance user experience and optimize performance,True
+Filters,2a9167e9c37ea708d45637ae4ac1e2211343ae04,2026-11-11T11:11:17+09:00,Add median filter implementation and connected components test,True
+Filters,d482d921745183f5f97bea66a3853c8a6961a30b,2026-11-11T11:15:55+09:00,Refactor output directory structure and add new filtered images for median filter experiments,True
+Filters,58ad6dd969db349562011beaa279c4e3dd5937bc,2026-11-11T11:34:15+09:00,Add bilateral filter implementation and output images for experiments,True
+Filters,7e94bfe2275c76837070202a4be0c023b2265334,2026-11-11T11:52:07+09:00,Add CLAHE filter implementation and output images for experiments,True
+Filters,9da3df8ba166eecc5bb637aa20f7a884a8e15194,2026-11-11T14:27:40+09:00,Add filtered images from median filter experiments and remove connected components test,True
+Filters,eda159ff0050ee19f718798c666b61786acf5e0f,2026-11-26T11:18:21+09:00,Implement modular image processing pipeline with reusable algorithms,True
+UNet-PyTorch,559ab9c9a22d31179a2cc08563273d767a3e248a,2023-07-23T20:24:18+03:00,initialize,True
+UNet-PyTorch,daf8e5002f001807b468413101186f9e9b84d694,2023-07-23T20:27:13+03:00,try,True
+UNet-PyTorch,1961e5f850cb277827b2458666a67618784e9156,2023-07-23T20:32:13+03:00,try,True
+UNet-PyTorch,1fb427a3a2d70f1763dd44a1f56892bd47ff54d7,2023-07-23T20:32:49+03:00,try,True
+UNet-PyTorch,89a65d50b6ce25508301d1ec16729326ec2c7532,2023-07-23T20:34:33+03:00,try,True
+UNet-PyTorch,8abc381123ef2eb075b21a8fcbea94c4c7b02997,2023-07-23T20:37:05+03:00,try,True
+UNet-PyTorch,ef20347033d8baf8b7c1b7d438021c22d73e3054,2023-07-25T14:59:15+03:00,add readme,True
+UNet-PyTorch,37916697b1f7872a3bc235770a8aad27707ff98a,2023-07-25T15:01:27+03:00,add readme,True
+UNet-PyTorch,38b9067fb2e8ca733df09e4e7e6df1911bb9bffe,2023-07-25T15:06:00+03:00,add readme,True
+UNet-PyTorch,ea05538ea9c43b86c566d0b2c6986d9620d6af50,2023-07-25T15:09:45+03:00,update readme,True
+UNet-PyTorch,40e676a0cb1faa618f5b3bb982489c0f232eda94,2023-07-25T15:15:23+03:00,update readme,True
+UNet-PyTorch,91a3208dd38fb9e5ad2232a3c5821638a73b623c,2023-07-25T15:16:55+03:00,update readme,True
+UNet-PyTorch,9c048490aba29ed6878dff19c048f004db04ca07,2023-07-25T15:17:28+03:00,update readme,True
+UNet-PyTorch,228134548c5dc73573261135e6482d0c84758aae,2023-07-25T15:20:27+03:00,update readme,True
+UNet-PyTorch,49b34214bde001b064c18774b99730c09bfcd6d8,2023-07-25T15:21:15+03:00,update reamde,True
+UNet-PyTorch,7d5e1ed8797f777c36a48fd9b8b95661140cb065,2023-07-25T15:24:30+03:00,update readme,True
+UNet-PyTorch,cc7bdc7130a0acdbf8de7f63afb2ba9ebe0035a7,2023-07-25T16:10:17+03:00,update readme,True
+UNet-PyTorch,bdc6838553117ba3abe041b0b4eb4ebf0055048b,2023-07-25T16:15:22+03:00,update readme,True
+UNet-PyTorch,04c3b87631547ea6337fe89c87333fc4514129b3,2023-07-29T14:47:41+03:00,correct loss division,True
+UNet-PyTorch,ec862b7ddfb4da165c249c87b9aaf176d02b6a6e,2023-07-30T19:46:27+03:00,try,True
+UNet-PyTorch,267c6eafcce2d3013702d27562bd91de40a79d62,2023-07-30T22:45:34+03:00,add pre-trained model,True
+UNet-PyTorch,a19558e6e59fcccb0f9305435fd6b4b022375ec4,2023-10-05T10:59:18+03:00,update thumbnail,True
+UNet-PyTorch,47e915338fbf7dc1ff997fe2941d40cceb243e82,2023-10-05T10:59:58+03:00,update thumbnail,True
+UNet-PyTorch,e05e5c4f011c699889e1d8af672bde6212f7b8a7,2023-10-05T11:00:58+03:00,update thumbnail,True
+UNet-PyTorch,e29611f0a848d76e8a9de0e3a0e1f226a20612c2,2023-10-05T11:02:28+03:00,update thumbnail,True
+UNet-PyTorch,43ed4502f2009cb23526857602d9bb8c6f6ffdbd,2023-10-05T11:03:59+03:00,rast,True
+UNet-PyTorch,d03bde59414e05917a913aa44fa00bc6afb2d684,2023-10-05T11:04:25+03:00,rast,True
+UNet-PyTorch,755a381ed4ff4f47fa92317f60c16168d33df348,2023-10-05T11:05:09+03:00,rst,True
+UNet-PyTorch,d114c8d8d800d12e566257023ab5a679164445b8,2023-10-05T11:06:26+03:00,rst,True
+UNet-PyTorch,33ac6d305aba2d13963fb14425ff9bf3cb1b5484,2023-10-05T11:09:42+03:00,update readme,True
+UNet-PyTorch,64143bc783f76d6ba0cecf4fdb312cf8fea52149,2023-10-05T11:11:53+03:00,ras,True
+UNet-PyTorch,99aa36aadd4bd6c50ee3ccb0e3a0e2fed1387b03,2023-10-05T11:14:23+03:00,readme,True
+UNet-PyTorch,8091b84be4207a71d8b8b4d6d414561047e5f876,2023-10-05T11:15:16+03:00,readme,True
+UNet-PyTorch,08d219bb2f68186fd82b915ba34a221bb2375fe2,2023-10-05T11:22:39+03:00,update readme,True
+UNet-PyTorch,c7a3c91112fcc41eb0d49c888d0a5f167d20b202,2023-10-05T11:36:15+03:00,update readme,True
+UNet-PyTorch,c81e1331a5ffe2e21748f3a5a2319576ebe13693,2023-10-05T11:40:34+03:00,update readme,True
+UNet-PyTorch,2942670fd4a9fc70ef8aa4d88863b765f9a958d8,2023-10-05T13:18:45+03:00,update title,True
+UNet-PyTorch,5e2a84f6ae967687b59d7202b14cacb7e0cc475b,2024-12-22T17:39:46+01:00,update readme,True
+UNet-PyTorch,5e9c6965310b7f73ccc2efd5d9aa4e40d2b16fc5,2025-01-04T00:37:21+01:00,update readme,True
+UNet-PyTorch,2b930b7557ffb44ac42e2fdd141458954839cf60,2025-08-13T20:37:23+02:00,add license,True
+UNet-PyTorch,ae62970f2c78d4a8ec03a20f99903dae273b5f8c,2026-10-28T12:10:00+09:00,commit,True

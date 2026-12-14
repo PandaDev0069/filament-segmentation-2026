@@ -1,0 +1,22 @@
+{
+  "recipe": {
+    "family": "prior"
+  },
+  "refiner_best": {
+    "family": "fusion",
+    "variant": "m1",
+    "threshold": 0.35,
+    "cutoff": 0.3,
+    "min_area": 40,
+    "PQ": 0.44605572531932286,
+    "SQ": 0.682329223482046,
+    "RQ": 0.6537250786988458,
+    "TP": 623,
+    "FP": 284,
+    "FN": 376,
+    "sum_IoU": 425.0911062293147
+  },
+  "prior_calibration_PQ": 0.4427086838960571,
+  "minimum_gain": 0.01,
+  "report_used": false
+}

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/kaggle/working/preprocessing_raw_union_v2_e8c279f91d/yolo_runs/yolo26s_full_resolution/weights/best.pt",
+  "weights_sha256": "e097d98ee1ca8468c9bd6363664eb0537ca26898490a977a6b748a25d2c12d5d",
+  "postprocessing": {
+    "confidence": 0.2,
+    "min_area": 0,
+    "mode": "instances",
+    "clip_to_disk": false
+  },
+  "calibration_PQ": 0.42778643197704724,
+  "run_fingerprint": "e8c279f91d2cb3e737a09f5ac09549444febd8dd433592cc359e0b9a771b462c"
+}

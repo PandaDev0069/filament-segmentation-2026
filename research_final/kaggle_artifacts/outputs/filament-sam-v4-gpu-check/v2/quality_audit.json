@@ -1,0 +1,33 @@
+{
+  "features": [
+    "log_area",
+    "mean_probability",
+    "max_probability",
+    "q90_probability",
+    "probability_std",
+    "boundary_probability",
+    "fill",
+    "aspect",
+    "width_max",
+    "width_mean",
+    "gray_inside",
+    "local_contrast",
+    "radius",
+    "detector_confidence",
+    "tta_support",
+    "is_detection",
+    "box_fill",
+    "perimeter_ratio",
+    "sam_quality",
+    "sam_mask_probability",
+    "seed_coverage",
+    "is_refined"
+  ],
+  "folds": 3,
+  "group": "calibration date",
+  "rows": 23,
+  "dates": 3,
+  "report_used": false,
+  "target": "Expected credited IoU over original annotation views",
+  "crossfit_mae": 0.37740474939346313
+}

@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "crop_size": 640,
+  "grid_stride": 480,
+  "target_crop_stride": 480,
+  "validation_fraction": 0.2,
+  "minimum_visible_mask_area": 8,
+  "negative_safety_margin": 16,
+  "exclude_any_annotated_filament_from_negatives": true,
+  "negative_fraction_target": 0.25,
+  "max_negative_crops_per_view": 8,
+  "max_grid_crops_per_view": 8,
+  "polygon_simplify_epsilon_pixels": 0.25
+}

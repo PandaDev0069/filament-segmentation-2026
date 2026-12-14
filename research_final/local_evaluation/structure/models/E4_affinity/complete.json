@@ -1,0 +1,8 @@
+{
+  "signature": "ae89f930e1f64475623e819bad3ec1a66d5290b3e8df20de0cfa07798bc445e2",
+  "arm": "E4_affinity",
+  "initial_hash": "696df76ca005805f43f2ae69d873a81d16c4f5f97fc514bb0e878be261870ffe",
+  "epochs": 5,
+  "checkpoint_sha256": "8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd",
+  "checkpoint_policy": "fixed final epoch; evaluation labels never used for selection"
+}

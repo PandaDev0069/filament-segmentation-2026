@@ -1,0 +1,4 @@
+Submission ref: 59815212
+Timed out after 180s waiting for submission 59815212 to finish scoring.
+Submission ref: 59815212
+Check status with: kaggle competitions submission 59815212

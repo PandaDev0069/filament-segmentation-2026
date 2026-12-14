@@ -1,0 +1,42 @@
+{
+  "PQ": 0.4323003759045915,
+  "SQ": 0.6739194232125066,
+  "RQ": 0.6414719045251119,
+  "TP": 645,
+  "FP": 287,
+  "FN": 434,
+  "sum_IoU": 434.6780279720668,
+  "physical_images": 93,
+  "fingerprint": "d7e1902f4a7c9cd244f438b8fe6f238fc669daec919224191e1843a945c0cabe",
+  "recipe": {
+    "set": "dense_0.35",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 180
+  },
+  "selected_dense_members": [
+    0,
+    1
+  ],
+  "cohorts": {
+    "disk_fit": {
+      "PQ": 0.4269849927583202,
+      "SQ": 0.6741868306710319,
+      "RQ": 0.6333333333333333,
+      "TP": 608,
+      "FP": 285,
+      "FN": 419,
+      "sum_IoU": 409.9055930479874
+    },
+    "fallback_normalized": {
+      "PQ": 0.5444491192105351,
+      "SQ": 0.6695252682183607,
+      "RQ": 0.8131868131868132,
+      "TP": 37,
+      "FP": 2,
+      "FN": 15,
+      "sum_IoU": 24.772434924079345
+    }
+  },
+  "note": "Independent report; frozen recipe and calibration-fitted quality model. Before all-data refit."
+}

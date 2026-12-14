@@ -1,0 +1,6 @@
+{
+  "hash": "a438ce6f1bfdfe8dbc8fc72edb33e9089dfbfe94e44f1b8b4f363e804d71fa4a",
+  "similarity": 0.9679,
+  "reference": "Look at the bright region in the probability map. Near its center, the response weakens. After thresholding at one half, that weak link becomes a gap. The colors in the last panel denote two different connected components. The expert identified a single filament here. The better of the two individual overlaps is only zero point four six nine. It misses the matching threshold. This is a concrete reason for measuring instance quality alongside the foreground score.",
+  "recognized": " Look at the bright region in the probability map. Near its center, the response weakens. After thresholding at one half, that weak link becomes a gap. The colors in the last panel denote two different connected components. The expert identified a single filament here. The better of the two individual overlaps is only 0.469. It misses the matching threshold. This is a concrete reason for measuring instance quality alongside the foreground score."
+}

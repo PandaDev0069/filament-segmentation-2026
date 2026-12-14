@@ -1,0 +1,6 @@
+Manifest checks 616 rows, 509 files. 89 sources. 81 sessions.
+Potential secret matches by filename []
+Delta extrema 20220104043050Uh.jpeg 20200105073250Uh.jpeg
+Verified paired detector views 122
+{'seed': 20261213, 'samples': 10000, 'days': 79, 'images': 93, 'records': 153, 'comparison': 'H3 - H2, pooled PQ', 'delta': 0.011997512651564235, 'lower': np.float64(0.002532200499284102), 'upper': np.float64(0.0213085736145107)}
+Compared 94 scores. Late files disjoint. Archive checks passed.

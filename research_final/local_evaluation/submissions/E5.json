@@ -1,0 +1,24 @@
+{
+  "id": "E5",
+  "test_images": 180,
+  "instances": 2613,
+  "predicted_images": 179,
+  "sha256": "93f2630758bfc4518b0ac3e0a8518cdd98881bd1bea0019bcfe51e8a901ae8f5",
+  "overlap_pixels": 0,
+  "checkpoint": "research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt",
+  "checkpoint_sha256": "8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd",
+  "settings": {
+    "threshold": 0.47,
+    "min_area": 350,
+    "arm": "E4_affinity",
+    "decode": "E5_reconnection"
+  },
+  "parameters": 122366,
+  "epoch": 5,
+  "preprocessing": "normalized_unet_multiview_full",
+  "pq": 0.19005532454682547,
+  "dice": 0.5300306288690603,
+  "total_tp": 909,
+  "total_fp": 3056,
+  "total_fn": 943
+}

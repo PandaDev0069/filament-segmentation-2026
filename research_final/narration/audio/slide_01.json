@@ -1,0 +1,122 @@
+{
+  "hash": "bc3d6bb0cce5d968b4b64520d429cb7bd2abd5eb790aea822a4e2ae81c614fe3",
+  "timing": {
+    "slide": 1,
+    "title": "太陽フィラメントの個体分割",
+    "characters": 195,
+    "audio_seconds": 43.65671,
+    "advance_seconds": 43.8,
+    "cpm": 268.0,
+    "peak": 28913,
+    "rms_dbfs": -25.6,
+    "sha256": "190c1fb56f6f3678d91d6ce2b27f0f17072e30156f1b551098ee6b33375a90b0"
+  },
+  "records": [
+    {
+      "slide": 1,
+      "sentence": 1,
+      "text": "太陽の表面に、細長い暗い筋が何本も見えています。",
+      "reading": "太陽の表面に、細長い暗い筋が何本も見えています。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 4.68,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.47
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 2,
+      "text": "この一本一本を、画像からどこまで正確に取り出せるでしょうか。",
+      "reading": "この一本一本を、画像からどこまで正確に取り出せるでしょうか。",
+      "rate": 0.838,
+      "start": 5.77,
+      "end": 10.579999999999998,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.47
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 3,
+      "text": "今回は、太陽フィラメントの個体分割についてお話しします。",
+      "reading": "今回は、太陽フィラメントのこたいぶんかつについてお話しします。",
+      "rate": 0.774,
+      "start": 11.67,
+      "end": 16.576999999999998,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 4,
+      "text": "出発点は、ある小さな疑問でした。",
+      "reading": "出発点は、ある小さな疑問でした。",
+      "rate": 0.832,
+      "start": 18.827,
+      "end": 21.797,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 5,
+      "text": "予測した領域と専門家の印がよく重なっても、本数まで正しく捉えたと言えるのでしょうか。",
+      "reading": "予測した領域と専門家の印がよく重なっても、本数まで正しく捉えたと言えるのでしょうか。",
+      "rate": 0.838,
+      "start": 22.887,
+      "end": 29.744,
+      "rest": 0.999,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 6,
+      "text": "そこで、同じ画像の予測を二通りの指標で測り直しました。",
+      "reading": "そこで、同じ画像の予測を二通りの指標で測り直しました。",
+      "rate": 0.826,
+      "start": 30.692708333333332,
+      "end": 35.299708333333335,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 1,
+      "sentence": 7,
+      "text": "まず、どのような観測画像と注釈を扱ったかをご覧ください。",
+      "reading": "まず、どのような観測画像と注釈を扱ったかをご覧ください。",
+      "rate": 0.832,
+      "start": 36.21970833333334,
+      "end": 41.20670833333334,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

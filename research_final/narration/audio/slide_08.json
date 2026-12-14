@@ -1,0 +1,110 @@
+{
+  "hash": "44dca4b472ed6c001afea8024aeb014f0c7c6e4ca5cbd4cf38609a44bf04ba4d",
+  "timing": {
+    "slide": 8,
+    "title": "評価対象は実験系列ごとに異なる",
+    "characters": 201,
+    "audio_seconds": 45.635,
+    "advance_seconds": 45.8,
+    "cpm": 264.3,
+    "peak": 29494,
+    "rms_dbfs": -25.6,
+    "sha256": "f42da0507fd72a0407614878869868f1b68ff375be33363782b72fa34f1efbd2"
+  },
+  "gain": 1.0,
+  "records": [
+    {
+      "slide": 8,
+      "sentence": 1,
+      "text": "研究の流れを、観測画像の分け方から整理します。",
+      "reading": "研究の流れを、観測画像の分け方から整理します。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 4.3069999999999995,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 8,
+      "sentence": 2,
+      "text": "初期には、検出器で位置を絞る方法や、小さな画像に切り分けて学ぶ方法を試しました。",
+      "reading": "初期には、検出器で位置を絞る方法や、小さな画像に切り分けて学ぶ方法を試しました。",
+      "rate": 0.838,
+      "start": 5.147,
+      "end": 12.283999999999999,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 8,
+      "sentence": 3,
+      "text": "次に、複数の分割器を組み合わせ、候補の良し悪しを判定するようになりました。",
+      "reading": "次に、複数の分割器を組み合わせ、候補の良し悪しを判定するようになりました。",
+      "rate": 0.826,
+      "start": 13.164,
+      "end": 19.591,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.47
+      ]
+    },
+    {
+      "slide": 8,
+      "sentence": 4,
+      "text": "最後の系列では、太陽全面を一度に扱います。",
+      "reading": "最後の系列では、太陽全面を一度に扱います。",
+      "rate": 0.78,
+      "start": 21.201,
+      "end": 25.608,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 8,
+      "sentence": 5,
+      "text": "学習と検証に同じ観測日が入らないようにして、百四十五枚を検証に回しました。",
+      "reading": "学習と検証にオナジカンソクビが入らないようにして、ひゃくよんじゅうごまいを検証に回しました。",
+      "rate": 0.838,
+      "start": 27.858,
+      "end": 34.788,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    },
+    {
+      "slide": 8,
+      "sentence": 6,
+      "text": "表の各段で対象も平均の取り方も違うため、ここからは同じ実験系列の中で比較していきます。",
+      "reading": "表の各段で対象も平均の取り方も違うため、ここからは同じ実験系列の中で比較していきます。",
+      "rate": 0.826,
+      "start": 35.628,
+      "end": 43.185,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

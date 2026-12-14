@@ -1,0 +1,6 @@
+{
+  "hash": "d67ea663ca07d69919ef2bc5929604e610359d7e85247b6c682464df672f2c9b",
+  "similarity": 0.9163,
+  "reference": "The reference in cyan makes a sharp turn. In the middle it appears in blue because no predicted pixels cover it after the area filter. On the right the endpoint rule links compatible fragments before that filter is applied. The combined object survives, with an overlap of about zero point six four. This is a selected success. The rule improved twelve images, harmed another twelve, and left the score unchanged on the remaining one hundred and twenty-one.",
+  "recognized": " The reference in cyan makes a sharp turn. In the middle it appears in blue because no predicted pixels cover it after the area filter. On the right the endpoint rule links compatible fragments before that filter is applied. The combined object survives with an overlap of about 0.64. This is a selected success. The rule improved 12 images, harmed another 12, and left the score unchanged on the remaining 121. you"
+}

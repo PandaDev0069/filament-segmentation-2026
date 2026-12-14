@@ -1,0 +1,6 @@
+{
+  "hash": "aa7ef3fda0032811ee555a480cf8208192024f4a060e79e885f5208d0d5c0a7a",
+  "similarity": 0.9179,
+  "reference": "Start with the first pair of rows. The network is exactly the same. We raise the probability threshold and discard components smaller than three hundred and fifty pixels. This removes over three thousand false detections across the annotation records, at a cost of thirty-two correct matches. Now look at the second pair. A different loss puts less weight on positive pixels. Its calibrated version reaches about zero point two eight on validation. The development set was used to tune both decisions, so we also ran each version on the official test images.",
+  "recognized": " Start with the first pair of rows. The network is exactly the same. We raise the probability threshold and discard components smaller than 350 pixels. This removes over 3,000 false detections across the annotation records, at a cost of 32 correct matches. Now look at the second pair. A different loss puts less weight on positive pixels. Its calibrated version reaches about 0.28 on validation. The development set was used to tune both decisions, so we also ran each version on the official test images."
+}

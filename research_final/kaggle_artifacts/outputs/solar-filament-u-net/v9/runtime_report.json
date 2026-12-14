@@ -1,0 +1,14 @@
+{
+  "channels_last": true,
+  "layout_trials": [
+    {
+      "channels_last": false,
+      "forward_backward_ms": 1194.3748979999782
+    },
+    {
+      "channels_last": true,
+      "forward_backward_ms": 958.2651199999646
+    }
+  ],
+  "world_size": 2
+}

@@ -1,0 +1,6 @@
+{
+  "hash": "b385bbf9187ddfdd0b1351449e41dbabb05150ab78f4dae8b7c0cbca79620c9f",
+  "similarity": 0.988,
+  "reference": "Return to the dark structure near the upper left limb. The panels show how it changes as we process the observation. A median filter suppresses small fluctuations. A radial profile and a cubic surface correct systematic brightness variation. Local histogram equalization and normalization then make the structure stand out from its surroundings. We traced the disk and intensity correction ideas to chapter two of Yuan's dissertation. The project added its own contrast processing. Repeating this pipeline reproduced the stored input pixel for pixel.",
+  "recognized": " Return to the dark structure near the upper left limb. The panels show how it changes as we process the observation. A median filter suppresses small fluctuations. A radial profile and a cubic surface correct systematic brightness variation. Local histogram equalization and normalization then make the structure stand out from its surroundings. We trace the disc and intensity correction ideas to chapter 2 of Ewan's dissertation. The project added its own contrast processing. Repeating this pipeline reproduced the stored input pixel for pixel."
+}

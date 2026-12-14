@@ -1,0 +1,20 @@
+{
+  "id": "TREE",
+  "test_images": 180,
+  "instances": 1338,
+  "predicted_images": 179,
+  "sha256": "5109a2b05a750466e7e850dafc1ab7a6ff45b8f5181513f7fb3aa32c71ec1e20",
+  "overlap_pixels": 0,
+  "pooled_pq": 0.4344483141939541,
+  "report_views": 153,
+  "settings": {
+    "set": "avg_dense_0.25",
+    "quality": true,
+    "cutoff": 0.15,
+    "min_area": 200
+  },
+  "classifier": "d2bffdac1e5c5db3c90fae58c7932634588b912643ef0098035ec4da04ecf87a",
+  "source": "Best\\analysis_2026_11_08\\component_tree_benchmark",
+  "member_1": "c98896df53e6053805884a5895fc8c6a72dd6d0666de2a3a7d5429f677a7c737",
+  "member_0": "0b247330f2e28cd25dbd146a872e77cb0c191e01ff8ecbcd5f5b5991e930e3d0"
+}

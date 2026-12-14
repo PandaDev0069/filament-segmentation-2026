@@ -1,0 +1,284 @@
+{
+  "records": [
+    {
+      "stem": "20110215083814Th",
+      "part": "validation",
+      "roi": [
+        1294,
+        296,
+        1646,
+        648
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "V^Vi24jo14M24L1O00O1O1O2N2OO01O1O0O101O00010O001O1O0O01O2O01OMO3103M1O0001O1O1O1O2OO0101O2NO1HdPNK[o14hPNMVo12lPNMSo14mPNKTo15mPNISo19lPNFTo1<kPNDTo1<9N100002N1O25I01M2100O1O1O1O001OO2O0O11O0000010000000001O00O2N00EImPN7So1JlPN6To1LkPN3Wo1LhPN4Yo1MfPN2\\o1NcPN2]o192O4K0O1O100O1O1O0001O010O0010O01OO1000010O03M00O13M1O001O10O00001M200000001O001O01O01N100O10000O10000O101NW`km0"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "\\]jf21lo17L3\\PNHYo1;dPNG[o1`00O01O01O10000O10000O100O001001N0100O1O1O1OM4N1000010O01O1O010O010O0100O11O013MO2NO0100O0010O01O00001O0000001O01O0FgPNLZo14900101N2N1O100O1O1O101N1O2N2O000000000O10DjPNLWo14jPNJWo15jPNJWo15kPNHWo18jPNEXo1:8O10O00010O01O01FGkPN9Ro1MkPN5Ro1OlPN2Ro1OmPN2Ro1?O00000010O0000001O01O01O1O6K1N01000O10O10O1O10O04L2N2N1O2O0O100O00010O01O00010O0010O0001O0O200O1O1O00101N2N2N1O1O100O1O00GhPNJXo17iPNEZo1:61O01O001O0101O00O01O1O100O1O1OEePN1[o1NhPNOZo1OiPNN^_im0"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "[]be22lo13N2N2N1O2O1N101O0010O3N0O100001N100O1O1O00000010000000O001O0100O000000100O0000010O001O01O1O000001O1O1O0010O1O000010O01000O1O2N3N2N0M2M3O1000O1KPQNZOPo1e0601N2O1N4M2N3N2N01N2N2N2OO01O0010O1000O2O0O100O2O0O1000EhPNMWo12kPNNUo11lPNOSo11nPNNRo13oPNKRo14oPNKQo16PQNFSo19:10O0010O01000O10O10AGUQN:in1JTQN7kn1KSQN6ln1LRQN4nn1OPQN1Po1OoPN1So1NmPN2To1MkPN4Vo1:2O1N100O100O100O010O100O1O100O00100O01000O0001O0001O10O100O11N100O100O1O01O001O10000O1O1O1O1O1O10000O1O1O0001O0O2N1K6N2O00001O1O00001O0000001O100O1O2NP`gm0"
+        }
+      ],
+      "nviews": 3,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110215083814Th.png"
+    },
+    {
+      "stem": "20110123174914Mh",
+      "part": "validation",
+      "roi": [
+        1546,
+        674,
+        1866,
+        994
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "TijX35fo1;G7K2M4I6N:F4USNdNjj1T2_TNRN[k1R2bTNVNUk1n1hTNZNoj1l1[TN]M8j0Xk1W2eTNjMUk1_2eTNdMXk1d3@\\K`UNg4[j1^K[UNl4aj1<L3N200010O000010N1000000O1000QMgVN`MSO\\1Vj1Q1VWNnNjh1R1VWNbNVi1]1lVNQNei1n1^VN`MQj1`2h1N2O001M3L4N101WOZRNVOhm1h0^RNPOfm1m0bRNjNbm1T1f0_OZQNFhn18]QNAgn1?YQN^Ojn1b0:0000G:JoXcc0"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110123174914Mh.png"
+    },
+    {
+      "stem": "20110128174814Mh",
+      "part": "validation",
+      "roi": [
+        512,
+        1324,
+        704,
+        1516
+      ],
+      "rles": [
+        null,
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "d\\YT18do15N2O1N2O1N2O000000001O00000^O@cQN`0^n1C_QN=an1F\\QN:dn1a0002N3M3M3M1OO1O1O1O1010OO1J6O1O0001O0N2O2M3F:L5L3N2N2N100010O010000O2O4L002ORdTh2"
+        },
+        null
+      ],
+      "nviews": 3,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110128174814Mh.png"
+    },
+    {
+      "stem": "20110123174914Mh",
+      "part": "validation",
+      "roi": [
+        1065,
+        518,
+        1257,
+        710
+      ],
+      "rles": [
+        null
+      ],
+      "nviews": 1,
+      "positive": false,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110123174914Mh.png"
+    },
+    {
+      "stem": "20110119082634Lh",
+      "part": "train",
+      "roi": [
+        712,
+        699,
+        936,
+        923
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "djn`14lo12N3K4M3bPNESo1d02N3LO002O1J600OL7M1ONDQQNLnn16SQNHmn17=2N2OM30O3N1OO2OL50O2N1OL4N2001O00000O10N2O10000001O_OBbQN>^n1E^QN:dn1KVQN4kn1`00HVQN\\Okn1c0WQN\\Ohn1d0A[OWRNc0jm1_OURNa0km1@dQNN9`0Un1BaQN15>[n1A`QN32;an1B^QNj0bn1WO\\QNi0en1820O2N2MZO`QNOTn1;nQNEPn1<QRNCom17mQNZO4=Rn16lQN[O47Wn1`0nQN@Rn1b0lQN_ORn1b0nQN_OPn11jQNO60Pn1OURNHK7Rn10bRN0`m1N`RN3am1K_RN5cm1J\\RN6fm1G[RN8gn110O0O[WoY2"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110119082634Lh.png"
+    },
+    {
+      "stem": "20110119082634Lh",
+      "part": "train",
+      "roi": [
+        1180,
+        1244,
+        1372,
+        1436
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "VYQ^23mo12M3N7H2O000O100000000O100000000000O10001O0001O01O0001nPN_Odn1`0ZQNDdn1=YQNGen19WQNLhn1f010O1O005L3L1O1O01O1O1O1O002N1O1O2N2N2M4L3L5J6ITf`^1"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110119082634Lh.png"
+    },
+    {
+      "stem": "20110109104734Ch",
+      "part": "train",
+      "roi": [
+        1404,
+        594,
+        1596,
+        786
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "TePm22mo12KNZPN4co17N8H01O0O04M3M1O002O11NO1O@oPN2Po1MSQN3kn1LUQN6in1JXQN8fn1G[QN:bn1G_QN9`n1GbQNLOK`n17o0JV[]Q1"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110109104734Ch.png"
+    },
+    {
+      "stem": "20110114105034Ch",
+      "part": "train",
+      "roi": [
+        1008,
+        224,
+        1504,
+        720
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "V\\bU22mo12O00010O00001O0010O0001O000XPNMdo1700000000001O0000O2N1O00100O010000O100001]PNKYo1?O00O1L4N2003M1O00O5K1FaPN3fo12N2N3MF`PN6^o1JcPN6\\o1JePN5\\o1JePN5[o1JgPN5bo1O2N100O100000O2O200O01OWPNKfo180O0000000O11OKYPN16O[o12bPN0_o1O`PN2`o1N_PN2co141O2OO010O1N2O1O100000O1N10100O01O001O1000G^PN4co1J]PN7fo10000000O2M2O1O10000012N8H0O1000O00104L3M4OM4L2N2OO3MO1002NO2O0O3M10O000001O00WPNOc1OXl13SRN2a1NZl1:YRNHo0Nhl1;XRNIm0Mll1;URNHo0Lol1=PRNFP1NSm1a0lRN_OXm1>`RN@\\O3Vn1:_RNCZO3Zn1:ZRNDZO3^n19VRNKPn11nQN0Wn1LhQN3]n1JbQN5`n1K^QN6cn1J\\QN5en1LZQN3hn1MWQN2kn1NTQN1mn1ORQN1Qo1NnPN1To1NlPN2To1NlPN2Uo1NjPN2Vo1NjPN2Vo1NjPN1Wo1OhPN2Yo1MgPN3Yo1NfPN2Zo1NfPN2Zo1NePN2]o1N`PN4`o1L_PN5ao15O1O00O10010O00100O010O00100000000000O1001O01OF`PN4bo1I`PN5go1O1O05L0010NbPNLTo10jPN2Vo1NiPN4Wo1LhPN4Xo1LhPN3Yo1McPNOO2`o1OaPNO11^o10`PN010_o10`PN020]o10aPN020^o1O`PN120^o10`PN001`o192O1N101N2O1N21O11N1O01O00000000000001N10N01000001000O100000O1O0001O0O001O0N2O2O01O103L11O1O1O1[PNK]o15cPNL\\o1OaPN22O]o1ObPN8do100O1O4MO000YPNKco15\\PNNbo13]PNMco1710O0100H\\PN3fo1L[PN3io100OVPN1eo16O01Nn^cX1"
+        },
+        null
+      ],
+      "nviews": 2,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110114105034Ch.png"
+    },
+    {
+      "stem": "20110109104734Ch",
+      "part": "train",
+      "roi": [
+        864,
+        280,
+        1184,
+        600
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "S^Xj12lo16K2N2N2O1O001O0000O10O01O1O001O1O0100000O1000000O1000000000000000000000000001O00000000000O100O1O100O1O1O10O010O1O1O010O1O10O100O0010000O101O0O10000O2O000O10001N1000O010O1O1O010O1N2N200000O01000000O0100O0010O100O100O100O1000O1000000O1010O00101C^PN8eo10000000000000000010O000000010O000000010O0000001O2N001O0O10000000001O0000000O2N1O2N1O2O0O2O000000O1O1N1O2J6O1O1O1O1N1M4N2NnbWj1"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110109104734Ch.png"
+    },
+    {
+      "stem": "20110114105034Ch",
+      "part": "train",
+      "roi": [
+        1114,
+        328,
+        1306,
+        520
+      ],
+      "rles": [
+        null,
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "X]`Z23lo13M2N2O0O1O1O10O1O1O1N2O100000000000000000000000000000000000001N2N2NlbYc1"
+        }
+      ],
+      "nviews": 2,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110114105034Ch.png"
+    },
+    {
+      "stem": "20110114105034Ch",
+      "part": "train",
+      "roi": [
+        1041,
+        299,
+        1233,
+        491
+      ],
+      "rles": [
+        null,
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "W\\^U23lo12M201O0000010O0001O0001O001O001O02OO00001O00000000000O1O1N200O10O100000000001O1O0001O0O1O101N2N101L4NicYg1"
+        }
+      ],
+      "nviews": 2,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110114105034Ch.png"
+    },
+    {
+      "stem": "20110109104734Ch",
+      "part": "train",
+      "roi": [
+        1102,
+        576,
+        1294,
+        768
+      ],
+      "rles": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "counts": "hddY22no1001O1O1O001O1O2N1O2O1N10O1O0001O0000000O10000O010000000000001N100001O01OO2N2LX[kc1"
+        }
+      ],
+      "nviews": 1,
+      "positive": true,
+      "image": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110109104734Ch.png"
+    }
+  ],
+  "count": 12,
+  "max_views": 3,
+  "directory": "/kaggle/working/filament_sam_refiner_v4_c95989ff39/bank"
+}

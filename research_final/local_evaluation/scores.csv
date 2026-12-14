@@ -1,0 +1,27 @@
+﻿ref,fileName,date,description,status,publicScore,privateScore
+59819358,TREE.csv,2026-12-13 16:44:58.030000,Local audit 20261214 | TREE | H2 ensemble selected recipe | 5109a2b05a75,SubmissionStatus.COMPLETE,0.36,0.35
+59819349,REPLAY.csv,2026-12-13 16:44:48.943000,Local audit 20261214 | REPLAY | H2 member 1 selected recipe | 597dfcf24941,SubmissionStatus.COMPLETE,0.36,0.35
+59819279,H5.csv,2026-12-13 16:43:14.370000,Local audit 20261214 | H5 | Full five epoch hybrid FP32 | effbca1bdb7f,SubmissionStatus.COMPLETE,0.29,0.28
+59818658,E6.csv,2026-12-13 16:29:33.677000,Local audit 20261214 | E6 | scorer | 8b112a10fbbb,SubmissionStatus.COMPLETE,0.22,0.22
+59818619,W8G.csv,2026-12-13 16:28:39.637000,Local audit 20261214 | W8G | Width 8 fixed candidates without selector | 6e570159deaa,SubmissionStatus.COMPLETE,0.21,0.20
+59818606,W8P.csv,2026-12-13 16:28:29.613000,Local audit 20261214 | W8P | Width 8 tuned postprocessing | e80c392359aa,SubmissionStatus.COMPLETE,0.27,0.26
+59818596,W4G.csv,2026-12-13 16:28:18.920000,Local audit 20261214 | W4G | Width 4 fixed candidates without selector | e0cbaa9cd876,SubmissionStatus.COMPLETE,0.21,0.20
+59818586,W4P.csv,2026-12-13 16:28:09.300000,Local audit 20261214 | W4P | Width 4 tuned postprocessing | 0a8a1a04fa4a,SubmissionStatus.COMPLETE,0.26,0.25
+59818458,A3.csv,2026-12-13 16:25:20.180000,Local audit 20261214 | A3 | Width 2 signed head | 3d31bb76299f,SubmissionStatus.COMPLETE,0.21,0.20
+59818452,A2.csv,2026-12-13 16:25:10.517000,Local audit 20261214 | A2 | Width 1 signed head | e491d37d682d,SubmissionStatus.COMPLETE,0.19,0.19
+59818445,A1.csv,2026-12-13 16:25:01.477000,Local audit 20261214 | A1 | Width 1 stage 1 | 192a21beef3e,SubmissionStatus.COMPLETE,0.12,0.11
+59818350,TR.csv,2026-12-13 16:22:54.350000,Local audit 20261214 | TR | Regularized | 4fff8bda3b89,SubmissionStatus.COMPLETE,0.14,0.14
+59818344,TM.csv,2026-12-13 16:22:45.707000,Local audit 20261214 | TM | Medium LR | 7996cefc3015,SubmissionStatus.COMPLETE,0.12,0.12
+59818302,TL.csv,2026-12-13 16:21:37.167000,Local audit 20261214 | TL | Low LR | e511b2671c02,SubmissionStatus.COMPLETE,0.14,0.14
+59818291,TC.csv,2026-12-13 16:21:27.553000,Local audit 20261214 | TC | Precision loss calibrated | d67cd1f607b3,SubmissionStatus.COMPLETE,0.23,0.23
+59818288,TP.csv,2026-12-13 16:21:18.127000,Local audit 20261214 | TP | Precision loss raw | f0fc28606d38,SubmissionStatus.COMPLETE,0.15,0.15
+59818235,UC.csv,2026-12-13 16:20:00.667000,Local audit 20261214 | UC | U-Net calibrated | 66967d42e014,SubmissionStatus.COMPLETE,0.22,0.22
+59818225,U.csv,2026-12-13 16:19:51.597000,Local audit 20261214 | U | Original U-Net | 5eced740e6d3,SubmissionStatus.COMPLETE,0.13,0.13
+59818184,E5.csv,2026-12-13 16:18:52.927000,Local audit 20261214 | E5 | reconnection | 93f2630758bf,SubmissionStatus.COMPLETE,0.17,0.17
+59818181,E4.csv,2026-12-13 16:18:43.700000,Local audit 20261214 | E4 | affinity | f62ebbcc5a59,SubmissionStatus.COMPLETE,0.17,0.17
+59818174,E4CC.csv,2026-12-13 16:18:34.087000,Local audit 20261214 | E4CC | affinity CC control | 2e0064dc846a,SubmissionStatus.COMPLETE,0.13,0.13
+59818120,E3.csv,2026-12-13 16:17:15.647000,Local audit 20261214 | E3 | connectivity | 8aa28941a0b8,SubmissionStatus.COMPLETE,0.07,0.07
+59818117,E2.csv,2026-12-13 16:17:05.740000,Local audit 20261214 | E2 | spine | ae76f01cc7db,SubmissionStatus.COMPLETE,0.11,0.11
+59818077,E1.csv,2026-12-13 16:16:07.007000,Local audit 20261214 | E1 | mask | 06cd2219faaa,SubmissionStatus.COMPLETE,0.08,0.07
+59817933,C.csv,2026-12-13 16:12:22.653000,Local audit 20261214 | C | Classical candidates | a4f738d9f290,SubmissionStatus.COMPLETE,0.10,0.10
+59817890,Y9.csv,2026-12-13 16:11:21.590000,Local audit 20261214 | Y9 | Recovered YOLO26s v9 | 33aee80514e7,SubmissionStatus.COMPLETE,0.34,0.32

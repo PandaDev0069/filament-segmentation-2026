@@ -1,0 +1,25 @@
+{
+  "id": "A3",
+  "test_images": 180,
+  "instances": 1822,
+  "predicted_images": 179,
+  "sha256": "3d31bb76299f99f98d4f601d8dd7f433a21cefe35683603748678590316edb31",
+  "overlap_pixels": 0,
+  "preprocessing": "normalized_unet_multiview_full",
+  "checkpoint": "Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\stage3_best_calibrated.pt",
+  "checkpoint_sha256": "5e6a47aecc2f2426b43bda9495f77da920439e1392e167257a8f012b2651ca1d",
+  "width": 2,
+  "signed_head": true,
+  "epoch": 81,
+  "parameters": 7793,
+  "settings": {
+    "threshold": 0.175,
+    "min_area": 350,
+    "merge": 0
+  },
+  "pq": 0.25207671639055773,
+  "dice": 0.5698343054541444,
+  "total_tp": 906,
+  "total_fp": 1854,
+  "total_fn": 946
+}

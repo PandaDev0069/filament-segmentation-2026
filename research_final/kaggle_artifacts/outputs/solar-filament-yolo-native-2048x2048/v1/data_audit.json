@@ -1,0 +1,24 @@
+{
+  "native_shape": [
+    2048,
+    2048
+  ],
+  "source_images": 707,
+  "annotator_records": 1154,
+  "multi_annotator_sources": 296,
+  "pixel_identical_groups": 0,
+  "dataset_key": "4734503b42beb2d5f88e2bd697f9d5d7185df2db9ab74a25d1a80c64a1db8c27",
+  "active_sources": {
+    "train": 566,
+    "val": 141
+  },
+  "active_instances": {
+    "train": 4524,
+    "val": 1054
+  },
+  "merge_policy": {
+    "min_area": 1,
+    "connectivity": 8
+  },
+  "validation_policy": "original annotator records; averaged per source"
+}

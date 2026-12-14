@@ -1,0 +1,6 @@
+{
+  "hash": "dacede900ace3f267b7e929de1bc4ec41cd1e60ec28e380432b98c974e4ecea6",
+  "similarity": 0.9914,
+  "reference": "Look at the curved dark lines on this image of the Sun. A person can follow a line across a faint gap, yet a segmentation algorithm may count the two ends separately. A second difficulty is deciding when two nearby lines belong to different objects. I will show how we tested those decisions on real images, from the first contrast filters through our latest experiments with learned connections. The warm color on this opening image is for display. Our models use the original intensity measurements.",
+  "recognized": " Look at the curved dark lines on the simij of the sun. A person can follow a line across a faint gap, yet a segmentation algorithm may count the two ends separately. A second difficulty is deciding when two nearby lines belong to different objects. I will show how we tested those decisions on real images from the first contrast filters through our latest experiments with learned connections. The warm color on this opening image is for display. Our models use the original intensity measurements."
+}

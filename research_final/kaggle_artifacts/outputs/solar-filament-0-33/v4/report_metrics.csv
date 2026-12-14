@@ -1,0 +1,2 @@
+config_idx,confidence,min_area,mode,clip_to_disk,PQ,SQ,RQ,TP,FP,FN,mean_Dice,mean_IoU,annotator_records,one_to_many,many_to_one
+0,0.2,0,instances,False,0.41291289434526607,0.6561261465885676,0.6293193717277487,601,445,263,0.6216646211174237,0.4713151986190351,122,61,0

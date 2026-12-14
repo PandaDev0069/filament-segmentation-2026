@@ -1,0 +1,16 @@
+4 preparation checks passed
+prepared 30
+prepared 60
+prepared 90
+prepared 120
+prepared 150
+prepared 180
+0 probability maps reused, 180 to predict
+  100/180 images (5s)
+  180/180 images (8s)
+{'id': 'W4F', 'test_images': 180, 'predicted_images': 177, 'instances': 1137, 'overlap_pixels': 0, 'sha256': 'c9fc3ae80abbc49544a7aad60ee9f0e15dc0303d6363affead624ccc42e2b550', 'checkpoint': '7dbf386ef50d7ccb7ac950d60a7367e3dc9933ce2d93b8410f81fa07ccca5334', 'classifier': 'c50b70fc304e539401d40f11153d7ad1e5ef4f9aee61b2dc3b2de0b9c5d95d0d', 'settings': {'threshold': 0.3, 'merge': 20, 'min_area': 20, 'keep_cutoff': 0.26}}
+{'id': 'W4R', 'test_images': 180, 'predicted_images': 179, 'instances': 1652, 'overlap_pixels': 0, 'sha256': 'ea41d94f028d9f1ecb3f715181499032bf673d0c978ef31f0cab8df453009768', 'checkpoint': '7dbf386ef50d7ccb7ac950d60a7367e3dc9933ce2d93b8410f81fa07ccca5334', 'classifier': '', 'settings': {'threshold': 0.6, 'merge': 0, 'min_area': 350}}
+0 probability maps reused, 180 to predict
+  100/180 images (9s)
+  180/180 images (15s)
+{'id': 'W8F', 'test_images': 180, 'predicted_images': 178, 'instances': 1119, 'overlap_pixels': 0, 'sha256': 'd8c4a8fa9f43577a1cbbb1d89526f9679ba3b893fe63dd7f2ec2bbc39d22521a', 'checkpoint': '5a5cc3a6b926d9991505019784d9964fe57f39ab9acd7cc070b4927a1cd5e179', 'classifier': '47d8a6706b5eab27eb5f1e354ddff49c919f44cdf195e0f48b91ab5081648098', 'settings': {'threshold': 0.3, 'merge': 20, 'min_area': 20, 'keep_cutoff': 0.24}}

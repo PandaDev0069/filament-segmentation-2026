@@ -1,0 +1,8 @@
+{
+  "seconds": 19965.400552988052,
+  "budget_seconds": 28800.0,
+  "prior_full_run_seconds": 14816.277888,
+  "official_public_score": "not measured",
+  "image_trained_box_crops": true,
+  "model_members": 2
+}

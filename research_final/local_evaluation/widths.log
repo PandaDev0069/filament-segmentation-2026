@@ -1,0 +1,12 @@
+begin A1 Mon Dec 14 01:23:06 2026
+A1 validation 145 images
+A1 test 180 images
+{'id': 'A1', 'test_images': 180, 'instances': 2824, 'predicted_images': 180, 'sha256': '192a21beef3edd0cc7816107ddf4cf0ddc9ba526fd403dcbd93aa5c35470e494', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\stage1_best_calibrated.pt', 'checkpoint_sha256': '63418e08b7346724dfc811c7f0bdcb68f6951535157d076a7aa0b7dd1713e1c9', 'width': 1, 'signed_head': False, 'epoch': 56, 'parameters': 1998, 'settings': {'threshold': 0.31, 'min_area': 350, 'merge': 0}, 'pq': 0.1350993558894843, 'dice': 0.4662930882447964, 'total_tp': 683, 'total_fp': 3462, 'total_fn': 1169}
+begin A2 Mon Dec 14 01:23:50 2026
+A2 validation 145 images
+A2 test 180 images
+{'id': 'A2', 'test_images': 180, 'instances': 1962, 'predicted_images': 179, 'sha256': 'e491d37d682d767bafe432e19026939e587dedf00d7a8f2fb23ea693371357b7', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\stage2_best_calibrated.pt', 'checkpoint_sha256': 'f62753bf36415563c7f47cd05ee093194c073e90ffce926338d9d4af3002a99b', 'width': 1, 'signed_head': True, 'epoch': 71, 'parameters': 1998, 'settings': {'threshold': 0.6, 'min_area': 350, 'merge': 0}, 'pq': 0.22112631843334096, 'dice': 0.5435145852965301, 'total_tp': 820, 'total_fp': 2117, 'total_fn': 1032}
+begin A3 Mon Dec 14 01:24:17 2026
+A3 validation 145 images
+A3 test 180 images
+{'id': 'A3', 'test_images': 180, 'instances': 1822, 'predicted_images': 179, 'sha256': '3d31bb76299f99f98d4f601d8dd7f433a21cefe35683603748678590316edb31', 'overlap_pixels': 0, 'preprocessing': 'normalized_unet_multiview_full', 'checkpoint': 'Final\\processed_images\\normalized_unet_width_ablation\\width_1\\checkpoints\\stage3_best_calibrated.pt', 'checkpoint_sha256': '5e6a47aecc2f2426b43bda9495f77da920439e1392e167257a8f012b2651ca1d', 'width': 2, 'signed_head': True, 'epoch': 81, 'parameters': 7793, 'settings': {'threshold': 0.175, 'min_area': 350, 'merge': 0}, 'pq': 0.25207671639055773, 'dice': 0.5698343054541444, 'total_tp': 906, 'total_fp': 1854, 'total_fn': 946}

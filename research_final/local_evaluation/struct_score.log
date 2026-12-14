@@ -1,0 +1,8 @@
+begin E6 Mon Dec 14 01:28:14 2026
+['E6'] 30
+['E6'] 60
+['E6'] 90
+['E6'] 120
+['E6'] 150
+['E6'] 180
+{'id': 'E6', 'test_images': 180, 'instances': 1338, 'predicted_images': 179, 'sha256': '8b112a10fbbb56806468b26c01582e62ddaf2ed1cc3d3a787eb7914eb528da1b', 'overlap_pixels': 0, 'checkpoint': 'research_final\\local_evaluation\\structure\\models\\E4_affinity\\last.pt', 'checkpoint_sha256': '8f039b04e8a4fd6eb1d62b4d9dc4862a3d6a7a2c1f06ace28d04a10c9d8320fd', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E4_affinity', 'decode': 'E6_candidate_scoring'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'classifier': 'a9cf917fc55b0826fd44ac190e8fce86f4fa67bb812e476c0a2297f365784480', 'cutoff': 0.15, 'pq': 0.2502093644365858, 'dice': 0.5641956749542355, 'total_tp': 803, 'total_fp': 1124, 'total_fn': 1049}

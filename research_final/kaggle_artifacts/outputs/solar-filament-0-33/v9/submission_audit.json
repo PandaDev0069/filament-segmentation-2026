@@ -1,0 +1,75 @@
+{
+  "test_images_processed": 180,
+  "zero_prediction_images": 19,
+  "submitted_filaments": 1084,
+  "decoded_every_rle": true,
+  "exact_columns": true,
+  "unique_ids": true,
+  "non_overlapping_masks": true,
+  "overlap_pixels": 0,
+  "sha256": "33aee80514e7ea645a595b72af77d776097cadd1e07fe86026e985c21cf73cbb",
+  "inference_seconds": 230.91973139000038,
+  "csv": "submission.csv",
+  "pipeline": {
+    "checkpoint": "/kaggle/working/preprocessing_solar_union_v3_d0770d7ed8/yolo_runs/yolo26s_full_resolution/weights/best.pt",
+    "weights_sha256": "9c12a8991919ca0fa50c06c55b05326c2f222e57df0b7e00c56c0636596c9893",
+    "postprocessing": {
+      "confidence": 0.2,
+      "clip_to_disk": false,
+      "mode": "hysteresis",
+      "t_lo": 0.5,
+      "t_hi": 0.9,
+      "min_meanp": 0.75,
+      "min_area": 200
+    },
+    "inference": {
+      "tta_views": 8,
+      "confidences": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "decoder": "native_sigmoid_chunked_v1",
+      "image_size": 2048,
+      "preprocessing_method": "solar",
+      "preprocessing": {
+        "clahe_clip": 1.2,
+        "clahe_grid": [
+          16,
+          16
+        ],
+        "clahe_strength": 0.25,
+        "radial_strength": 0.65,
+        "radial_gain_limits": [
+          0.8,
+          1.25
+        ],
+        "percentiles": [
+          0.5,
+          99.5
+        ],
+        "gamma": 0.9,
+        "disk_margin": 1.02,
+        "disk_stats_radius": 0.95,
+        "normalized_mean": 128.0,
+        "normalized_std": 32.0,
+        "morphology_strength": 0.25,
+        "salience_size": 1024,
+        "blackhat_kernels": [
+          9,
+          19,
+          33
+        ]
+      },
+      "predict_nms_iou": 0.7,
+      "max_det": 100
+    },
+    "mask_postprocessing_version": "solar_d4_hysteresis_nonoverlap_v3",
+    "calibration_PQ": 0.43533934788086426,
+    "run_fingerprint": "d0770d7ed8b8d055efc5ed6bf63d748f0b16fc320959f4b2f497518b406aa406"
+  },
+  "submission_format": "original_0_36"
+}

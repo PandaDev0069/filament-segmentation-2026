@@ -1,0 +1,21 @@
+reproduced 20150825082034Lh 0.0 0.0
+verified classical mask 0.04566185995936395 183470 23226
+5 err-W4F TP FP FN 264 307 3
+6 err-W4F TP FP FN 3401 317 841
+6 err-W4F TP FP FN 1192 540 57
+6 err-W4F TP FP FN 264 307 3
+instances 16 ids-U [2083, 2113]
+18 err-C TP FP FN 537 131 123
+18 err-U TP FP FN 545 102 115
+19 err-C TP FP FN 278 20 326
+19 err-U TP FP FN 0 0 604
+20 err-U TP FP FN 798 385 319
+instances 22 ids-W4R [1828, 1717]
+instances 22 ids-W4F [3718]
+24 err-W4R TP FP FN 0 3175 0
+24 err-W4F TP FP FN 0 0 0
+instances 25 ids-G [2005, 1428]
+instances 25 ids-W4R [2133, 2100]
+instances 25 ids-W4F [4432]
+26 err-W4R TP FP FN 1513 306 3133
+26 err-W4F TP FP FN 0 0 4646

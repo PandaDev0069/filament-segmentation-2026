@@ -1,0 +1,6 @@
+{
+  "hash": "57966e324f64d2d1c2a0005a59329d5c41b585926ac8ec3d9ed263aa3fba8bf6",
+  "similarity": 0.9953,
+  "reference": "Follow the contracting path from left to right. At each of the three pooling steps, spatial resolution falls and the number of feature channels increases. The expanding path uses bilinear interpolation. Each dashed line brings fine details from an earlier layer into the corresponding decoder block. The crop on the left is a real network input, and the one on the right shows the predicted foreground probability at the same position. This output has only one channel. Instance identities still have to be assigned.",
+  "recognized": " Follow the contracting path from left to right. At each of the three pulling steps, spatial resolution falls and the number of feature channels increases. The expanding path uses bilinear interpolation. Each dashed line brings fine details from an earlier layer into the corresponding decoder block. The crop on the left is a real network input, and the one on the right shows the predicted foreground probability at the same position. This output has only one channel. Instance identities still have to be assigned."
+}

@@ -1,0 +1,62 @@
+{
+  "mode": "full",
+  "data_root": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026",
+  "output_root": "/kaggle/working",
+  "run_name": "kaggle_native_hybrid_v2_fp32",
+  "gpu_ids": [
+    0,
+    1
+  ],
+  "cpu_workers": 4,
+  "seed": 20261103,
+  "refit_full": false,
+  "calibration_fraction": 0.12,
+  "report_fraction": 0.12,
+  "minimum_free_gib": 2.0,
+  "dense_models": [
+    {
+      "encoder": "resnet34",
+      "crop": 512
+    },
+    {
+      "encoder": "tu-tf_efficientnetv2_s",
+      "crop": 768
+    }
+  ],
+  "pretrained": true,
+  "dense_epochs": 32,
+  "dense_steps": 288,
+  "dense_batch_per_gpu": 2,
+  "dense_lr": 0.0003,
+  "encoder_lr_scale": 0.1,
+  "weight_decay": 0.0001,
+  "accumulation": 3,
+  "ema_decay": 0.995,
+  "dense_precision": "float32",
+  "minimum_report_pq": 0.1,
+  "training_plots": true,
+  "pq_every": 2,
+  "tile_size": 1024,
+  "tile_overlap": 256,
+  "inference_batch": 2,
+  "tta": 4,
+  "detector_weights": "yolo11m.pt",
+  "detector_size": 2048,
+  "detector_epochs": 45,
+  "detector_batch_per_gpu": 1,
+  "detector_lr": 0.001,
+  "detector_conf": 0.07,
+  "max_det": 100,
+  "max_dense_candidates": 512,
+  "quality_folds": 5,
+  "pixel_thresholds": [
+    0.35,
+    0.5,
+    0.65
+  ],
+  "smoke_sources": 3,
+  "run": "/kaggle/working/kaggle_native_hybrid_v2_fp32_d7e1902f4a",
+  "fingerprint": "d7e1902f4a7c9cd244f438b8fe6f238fc669daec919224191e1843a945c0cabe",
+  "annotation_sha": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+  "runtime_sha": "c2cfb9ae7fa4cf4a2b5492a7cbd6c41a329d8094e381852d62f0c2de729e5fc2"
+}

@@ -1,0 +1,6 @@
+{
+  "hash": "55cddf12c547326abe0ef2433493f8078a9f67e2161422d54e96c20ddb7753fc",
+  "similarity": 0.9784,
+  "reference": "Each dot is a change in average panoptic quality. For each of ten thousand resamples we drew dates with replacement, kept all images from each date together, and compared the two methods on exactly those images. Look at the second line. Its interval includes zero. The two bottom comparisons isolate candidate selection and both intervals are positive. These intervals describe variation across observed dates for fixed models. They do not capture uncertainty from retraining or repeated model selection.",
+  "recognized": " Each dot is a change in average panoptic quality. For each of 10,000 re-samples we drew dates with replacement, kept to all images from each date together, and compared the two methods on exactly those images. Look at the second line. Its interval includes zero. The two bottom comparisons isolate candidate selection and both intervals are positive. These intervals describe variation across observed dates for fixed models. They do not capture uncertainty from retraining or repeated model selection."
+}

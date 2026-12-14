@@ -1,0 +1,6 @@
+{
+  "hash": "87b8a3ba3cf26f849076fdfc8010f5b180884c6a4dd2dcec21dc12c701f8b411",
+  "similarity": 0.9385,
+  "reference": "The competition edition of MAGFiLO contains seven hundred and seven labeled observations. Each image has two thousand and forty-eight pixels along each side. An expert annotates individual structures, and different experts can annotate the same observation. On the right you can see why the count of annotation records exceeds the number of images. We score each available annotation separately. We then average within the observation, so that three people labeling the same image do not give it three times the influence.",
+  "recognized": " The competition edition of MAGFiLO contains 707 labeled observations. Each image has 2048 pixels along each side. An expert annotates individual structures and different experts can annotate the same observation. On the right you can see why the count of annotation records exceeds the number of images. We score each available annotation separately. We then average within the observation so that three people labeling the same image do not give it three times the influence."
+}

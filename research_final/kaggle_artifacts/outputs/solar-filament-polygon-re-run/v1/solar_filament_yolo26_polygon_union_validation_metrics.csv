@@ -1,0 +1,16 @@
+Metric,Value
+Panoptic Quality (PQ),0.42076277939250906
+Segmentation Quality (SQ),0.6474198670248401
+Recognition Quality (RQ),0.6307870558159314
+Mean Dice,0.6545041812391117
+Mean IoU,0.5015919304961238
+Mean Precision,0.6936429820518185
+Mean Recall,0.6914419608165709
+True Positives,1065.0
+False Positives,445.0
+False Negatives,752.0
+Predicted Instances,1510.0
+Ground-Truth Instances,1817.0
+One-to-Many (Fragmentation),0.0
+Many-to-One (Over-Merging),1.0
+Selected Confidence,0.25

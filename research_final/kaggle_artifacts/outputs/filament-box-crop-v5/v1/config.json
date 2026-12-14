@@ -1,0 +1,58 @@
+{
+  "mode": "full",
+  "input_root": "/kaggle/input",
+  "output_root": "/kaggle/working",
+  "gpu_ids": [
+    0,
+    1
+  ],
+  "cpu_workers": 4,
+  "seed": 20261109,
+  "session_started": 1794196835.2104788,
+  "model_version": "box-crop-v5",
+  "total_hours": 8.0,
+  "train_hours": 5.5,
+  "epochs": 120,
+  "steps": 200,
+  "crop_size": 512,
+  "validation_every": 5,
+  "validation_records": 256,
+  "max_proposals": 48,
+  "proposal_thresholds": [
+    0.15,
+    0.35
+  ],
+  "mask_thresholds": [
+    0.35,
+    0.5,
+    0.65
+  ],
+  "inference_batch": 8,
+  "tta": 4,
+  "models": [
+    {
+      "encoder": "resnet34",
+      "batch": 16
+    },
+    {
+      "encoder": "tu-tf_efficientnetv2_s",
+      "batch": 8
+    }
+  ],
+  "lr": 0.0002,
+  "encoder_lr": 4e-05,
+  "ema_decay": 0.995,
+  "weight_decay": 0.01,
+  "minimum_calibration_gain": 0.01,
+  "quality_folds": 5,
+  "minimum_seed_area": 40,
+  "roi_context": 1.7,
+  "minimum_roi": 192,
+  "maximum_roi": 1536,
+  "smoke_sources": 3,
+  "prior_fingerprint": "90b4b0b58b0caf5353dc319ca37d87d92998e19010a8cf5a2325cbbc38f31668",
+  "prior_root": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b",
+  "annotation_sha": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+  "fingerprint": "4aaa3e2fa41261633b2c7ca9a66c139e47639700f2437b6a834ba9d39fc49d04",
+  "run": "/kaggle/working/filament_box_crop_v5_4aaa3e2fa4"
+}

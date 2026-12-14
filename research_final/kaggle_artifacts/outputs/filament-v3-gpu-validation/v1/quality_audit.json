@@ -1,0 +1,30 @@
+{
+  "features": [
+    "log_area",
+    "mean_probability",
+    "max_probability",
+    "q90_probability",
+    "probability_std",
+    "boundary_probability",
+    "fill",
+    "aspect",
+    "width_max",
+    "width_mean",
+    "gray_inside",
+    "local_contrast",
+    "radius",
+    "detector_confidence",
+    "tta_support",
+    "is_detection",
+    "box_fill",
+    "perimeter_ratio"
+  ],
+  "training_partition": "calibration only",
+  "crossfit_group": "physical date",
+  "folds": 3,
+  "candidate_rows": 384,
+  "dates": 3,
+  "target": "mean official credited IoU per annotation view",
+  "crossfit_mae": 0.0,
+  "report_used": false
+}

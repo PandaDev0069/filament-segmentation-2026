@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-10-12T05:24:50.068841+00:00",
+  "source_preprocessing_signature": "4a4ca28b1782de9bcfe46193d8f3ca140c356523f52c2c2b88f5f726f3368297",
+  "source_dataset_root": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026",
+  "annotation_path": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/MAGFiLO_1.0_Annotations_kaggle2026_train.json",
+  "physical_images": 707,
+  "annotation_views": 1154,
+  "filament_instances": 8199,
+  "split_identifier": "0332b03372d07268",
+  "crop_count": 21713,
+  "strategy_counts": {
+    "filament_centered": 8218,
+    "grid_context": 7847,
+    "negative": 5648
+  },
+  "polygon_holes_filled": 5099,
+  "polygon_small_components_dropped": 0,
+  "polygon_invalid_components": 0,
+  "crop_size": 640
+}

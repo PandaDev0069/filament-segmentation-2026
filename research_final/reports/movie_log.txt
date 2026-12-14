@@ -1,0 +1,2 @@
+Encoded 1412.7 44718544
+Decoded 14127 frames. Max RGB MAE 2.4921 min audio correlation 0.99953

@@ -1,0 +1,123 @@
+{
+  "hash": "5d39f2db68abc218b261de038e99f877c08db00afff4656084cd19b6e7ed9888",
+  "timing": {
+    "slide": 34,
+    "title": "細い断片をつなぐとどうなるか",
+    "characters": 178,
+    "audio_seconds": 40.768,
+    "advance_seconds": 40.9,
+    "cpm": 262.0,
+    "peak": 26691,
+    "rms_dbfs": -25.6,
+    "sha256": "bf584fee3d6920690451fa4e9b12c721101e3c4042b63ae5261dfb95e74e5bbf"
+  },
+  "gain": 1.1119293078055965,
+  "records": [
+    {
+      "slide": 34,
+      "sentence": 1,
+      "text": "今度は、太陽面の右上を拡大します。",
+      "reading": "今度は、たいようめんの右上を拡大します。",
+      "rate": 0.832,
+      "start": 0.17,
+      "end": 3.59,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.48
+      ]
+    },
+    {
+      "slide": 34,
+      "sentence": 2,
+      "text": "中央付近で折れ曲がる細い筋をご覧ください。",
+      "reading": "中央付近で折れ曲がる細い筋をご覧ください。",
+      "rate": 0.838,
+      "start": 4.51,
+      "end": 7.82,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 34,
+      "sentence": 3,
+      "text": "選んだ参照に対して、中央の結果は青一色で、予測との重なりがありません。",
+      "reading": "選んだ参照に対して、中央の結果は青一色で、予測とのかさなりがありません。",
+      "rate": 0.826,
+      "start": 8.78,
+      "end": 15.267,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.42
+      ]
+    },
+    {
+      "slide": 34,
+      "sentence": 4,
+      "text": "右端では、近い端点を条件付きでつないでから、小さな領域を除きました。",
+      "reading": "ミギハシでは、近い端点を条件付きでつないでから、小さな領域を除きました。",
+      "rate": 0.832,
+      "start": 16.877,
+      "end": 23.144,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.47
+      ]
+    },
+    {
+      "slide": 34,
+      "sentence": 5,
+      "text": "緑の部分が残り、一本の筋として対応しました。",
+      "reading": "緑の部分が残り、一本の筋として対応しました。",
+      "rate": 0.838,
+      "start": 24.024,
+      "end": 28.091,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 34,
+      "sentence": 6,
+      "text": "ただし、これは改善の大きい例です。",
+      "reading": "ただし、これは改善の大きい例です。",
+      "rate": 0.826,
+      "start": 29.011,
+      "end": 32.038,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 34,
+      "sentence": 7,
+      "text": "全面の PQ が上がった画像も下がった画像も、それぞれ十二枚でした。",
+      "reading": "全面のピーキューが上がった画像も下がった画像も、それぞれ十二枚でした。",
+      "rate": 0.832,
+      "start": 32.998,
+      "end": 38.318,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.43
+      ]
+    }
+  ],
+  "final": true
+}

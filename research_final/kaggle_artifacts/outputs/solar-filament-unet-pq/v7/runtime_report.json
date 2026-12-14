@@ -1,0 +1,93 @@
+{
+  "hardware": [
+    {
+      "rank": 0,
+      "name": "Tesla T4",
+      "cpu_workers": 2,
+      "vram_gib": 14.56219482421875
+    },
+    {
+      "rank": 1,
+      "name": "Tesla T4",
+      "cpu_workers": 2,
+      "vram_gib": 14.56219482421875
+    }
+  ],
+  "probes": [
+    {
+      "width": 16,
+      "ranks": [
+        [
+          {
+            "batch_size": 1,
+            "fits": true,
+            "allocated_bytes": 99149312,
+            "reserved_bytes": 3862953984,
+            "peak_allocated_bytes": 4873871360,
+            "peak_reserved_bytes": 6004146176,
+            "free_bytes": 11535122432,
+            "total_bytes": 15636037632,
+            "ddp_margin_bytes": 402653184,
+            "seconds": 19.769767454000203,
+            "optimizer_state_allocated": true
+          },
+          {
+            "batch_size": 2,
+            "fits": true,
+            "allocated_bytes": 166258176,
+            "reserved_bytes": 8023703552,
+            "peak_allocated_bytes": 9732445696,
+            "peak_reserved_bytes": 11909726208,
+            "free_bytes": 7374372864,
+            "total_bytes": 15636037632,
+            "ddp_margin_bytes": 402653184,
+            "seconds": 21.439762917000053,
+            "optimizer_state_allocated": true
+          }
+        ],
+        [
+          {
+            "batch_size": 1,
+            "fits": true,
+            "allocated_bytes": 99149312,
+            "reserved_bytes": 3862953984,
+            "peak_allocated_bytes": 4873871360,
+            "peak_reserved_bytes": 6004146176,
+            "free_bytes": 11535122432,
+            "total_bytes": 15636037632,
+            "ddp_margin_bytes": 402653184,
+            "seconds": 19.769907826999997,
+            "optimizer_state_allocated": true
+          },
+          {
+            "batch_size": 2,
+            "fits": true,
+            "allocated_bytes": 166258176,
+            "reserved_bytes": 8023703552,
+            "peak_allocated_bytes": 9732445696,
+            "peak_reserved_bytes": 11909726208,
+            "free_bytes": 7374372864,
+            "total_bytes": 15636037632,
+            "ddp_margin_bytes": 402653184,
+            "seconds": 21.595772189999934,
+            "optimizer_state_allocated": true
+          }
+        ]
+      ]
+    }
+  ],
+  "world_size": 2,
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "package_versions": {
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "scikit-image": "0.25.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.0",
+    "pillow": "12.3.0",
+    "pycocotools": "2.0.11",
+    "opencv-python": "4.14.0.94",
+    "opencv-python-headless": "4.14.0.94"
+  }
+}

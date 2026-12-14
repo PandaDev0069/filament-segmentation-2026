@@ -1,0 +1,6 @@
+{
+  "hash": "aebc4e0c780b0266399d0397aefb3030255de57e08a2a98ad1ffe155fd53fe01",
+  "similarity": 1.0,
+  "reference": "The central result is that an improved foreground mask can still give a worse inventory of solar filaments. Learned connections can separate close objects, and selection removes many false detections. The cost is visible in small real filaments that disappear. For a new study I would reserve unseen dates before tuning and report the tradeoff separately by size and distance from the limb. I would repeat training with several seeds to learn which differences survive a change in initialization.",
+  "recognized": " The central result is that an improved foreground mask can still give a worse inventory of solar filaments. Learned connections can separate close objects and selection removes many false detections. The cost is visible in small real filaments that disappear. For a new study I would reserve unseen dates before tuning and report the trade-off separately by size and distance from the limb. I would repeat training with several seeds to learn which differences survive a change in initialization."
+}

@@ -1,0 +1,6 @@
+{
+  "hash": "fe11d8a6d638038cf7213bcea5b61f7b73f265097861b7535d2c984238439922",
+  "similarity": 0.991,
+  "reference": "Our next experiment asks whether the network can learn which neighboring pixels belong to the same filament. The first three training runs added a centerline target and then a connectivity loss. The fourth also supervised neighboring pixel pairs. We restored the saved optimizer and model after epoch three and repeated the unfinished fourth epoch before completing the fifth. The original checkpoint remains intact. To separate training from decoding, we passed the same final probability map through two different grouping rules.",
+  "recognized": " Our next experiment asks whether the network can learn which neighboring pixels belong to the same filament. The first three training runs added a centerline target and then a connectivity loss. The fourth also supervised neighboring pixel pairs. We restored the saved optimizer and model after epoch 3 and repeated the unfinished fourth epoch before completing the fifth. The original checkpoint remains intact. To separate training from decoding, we pass the same final probability map through two different grouping rules."
+}

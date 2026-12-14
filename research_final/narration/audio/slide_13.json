@@ -1,0 +1,124 @@
+{
+  "hash": "2998dea0b5bf00d909bd08923f5d2cea5cadfe78f680966d4cbd340d23a8fe8a",
+  "timing": {
+    "slide": 13,
+    "title": "暗い筋の候補をどのように絞るか",
+    "characters": 197,
+    "audio_seconds": 44.476,
+    "advance_seconds": 44.6,
+    "cpm": 265.8,
+    "peak": 26220,
+    "rms_dbfs": -25.6,
+    "sha256": "8e6ad3673c262af5bb641031e6962ebb2b7e0e8ce900a98192b3bfa9001a5ad4"
+  },
+  "gain": 1.104810682275471,
+  "records": [
+    {
+      "slide": 13,
+      "sentence": 1,
+      "text": "古典的な処理の参考にしたのは、ユアンさんの博士論文の第二章です。",
+      "reading": "コテンテキナショリの参考にしたのは、ユアンさんのハクシロンブンのダイニショウです。",
+      "rate": 0.807,
+      "start": 0.17,
+      "end": 5.64,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.43
+      ]
+    },
+    {
+      "slide": 13,
+      "sentence": 2,
+      "text": "左の枠を拡大しました。",
+      "reading": "左の枠を拡大しました。",
+      "rate": 0.8130000000000001,
+      "start": 6.52,
+      "end": 8.459999999999999,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 13,
+      "sentence": 3,
+      "text": "最初の図では、周囲より暗い画素ほど、ラプラシアンの応答が明るく表れます。",
+      "reading": "最初の図では、周囲より暗い画素ほど、ラプラシアンの応答が明るく表れます。",
+      "rate": 0.774,
+      "start": 9.38,
+      "end": 15.954,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 13,
+      "sentence": 4,
+      "text": "この応答を、明るさの範囲ごとに平均して、暗い部分を取り出すしきい値を決めます。",
+      "reading": "この応答を、明るさの範囲ごとに平均して、暗い部分を取り出すシキイチを決めます。",
+      "rate": 0.807,
+      "start": 18.204,
+      "end": 24.918,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 13,
+      "sentence": 5,
+      "text": "中央では、小さな白い点が数多く残っています。",
+      "reading": "中央では、小さな白い点が数多く残っています。",
+      "rate": 0.8130000000000001,
+      "start": 25.758,
+      "end": 29.835,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 13,
+      "sentence": 6,
+      "text": "右端は、面積や長さ、太陽の縁からの距離で候補を絞った結果です。",
+      "reading": "ミギハシは、面積や長さ、タイヨウノフチカラの距離で候補を絞った結果です。",
+      "rate": 0.801,
+      "start": 30.715,
+      "end": 36.809,
+      "rest": 0.97,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 13,
+      "sentence": 7,
+      "text": "こうした条件は、今回のデータに合わせて設定しました。",
+      "reading": "こうした条件は、今回のデータに合わせて設定しました。",
+      "rate": 0.807,
+      "start": 37.729,
+      "end": 42.025999999999996,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

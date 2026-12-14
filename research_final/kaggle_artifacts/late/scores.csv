@@ -1,0 +1,5 @@
+﻿ref,fileName,date,description,status,publicScore,privateScore
+59815689,W8R.csv,2026-12-13 15:21:48.987000,"Late verification | ThreeLevelUNet width 8, epoch 9, reference 0.55 and 350 px, frozen",SubmissionStatus.COMPLETE,0.24,0.24
+59815268,W8F.csv,2026-12-13 15:12:47.947000,"Late verification | ThreeLevelUNet width 8, epoch 9, component filter 0.24, frozen",SubmissionStatus.COMPLETE,0.29,0.27
+59815265,W4R.csv,2026-12-13 15:12:43.573000,"Late verification | ThreeLevelUNet width 4, epoch 96, reference 0.60 and 350 px, frozen",SubmissionStatus.COMPLETE,0.25,0.25
+59815212,W4F.csv,2026-12-13 15:11:35.393000,"Late verification | ThreeLevelUNet width 4, epoch 96, component filter 0.26, frozen",SubmissionStatus.COMPLETE,0.29,0.28

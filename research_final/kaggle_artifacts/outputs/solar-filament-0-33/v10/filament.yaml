@@ -1,0 +1,5 @@
+path: "/kaggle/working/preprocessing_solar_union_v3_3c70ef0d51/yolo_filament_dataset"
+train: images/train
+val: images/val
+names:
+  0: filament

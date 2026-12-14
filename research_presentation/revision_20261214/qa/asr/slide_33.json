@@ -1,0 +1,6 @@
+{
+  "hash": "f3fbac6e298867795a4d2e6015e3182fcbe8a3cddb2196fa702c7ed166c41d3a",
+  "similarity": 0.9962,
+  "reference": "We also tested the smaller networks and the individual fine-tuning trials. Blue shows validation performance. Green shows the private score. On the left, all four trials use a threshold of one half without an area filter. The altered loss gives the highest score in this group. On the right, the first two networks have the same width. The output layer, training time and decision threshold changed during the sequence. Those changes prevent a clean estimate of the effect of width alone.",
+  "recognized": " We also tested the smaller networks and the individual fine-tuning trials. Blue shows validation performance. Green shows the private score. On the left, all four trials use a threshold of one-half without an area filter. The altered loss gives the highest score in this group. On the right, the first two networks have the same width. The output layer, train time and decision threshold changed during the sequence. Those changes prevent a clean estimate of the effect of width alone."
+}

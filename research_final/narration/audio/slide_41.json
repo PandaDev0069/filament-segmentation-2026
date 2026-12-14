@@ -1,0 +1,98 @@
+{
+  "hash": "77b41f761eefa4e2d544b0eb460b4f8b481d288ea3a5c83286add222fd8808f8",
+  "timing": {
+    "slide": 41,
+    "title": "結論と次の検証",
+    "characters": 204,
+    "audio_seconds": 45.67162,
+    "advance_seconds": 45.8,
+    "cpm": 268.0,
+    "peak": 25066,
+    "rms_dbfs": -25.6,
+    "sha256": "12f27dc058ae62f548351adb599e8b1453ed5570e74d4fcaaad531b956b7f65a"
+  },
+  "gain": 1.24198058891265,
+  "records": [
+    {
+      "slide": 41,
+      "sentence": 1,
+      "text": "前景の重なりが良くなっても、一本ずつの対応が改善するとは限りません。",
+      "reading": "前景のかさなりが良くなっても、一本ずつの対応が改善するとは限りません。",
+      "rate": 0.838,
+      "start": 0.17,
+      "end": 6.017,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 41,
+      "sentence": 2,
+      "text": "隣り合う画素の結合を学習すると、二本の筋を分けられる場合がありました。",
+      "reading": "隣り合う画素の結合を学習すると、二本の筋を分けられる場合がありました。",
+      "rate": 0.826,
+      "start": 7.107,
+      "end": 12.767,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 41,
+      "sentence": 3,
+      "text": "また、同じ候補を使った比較で、選別による誤検出の減少と、正しい検出の減少を、別々に測ることができました。",
+      "reading": "また、同じ候補を使った比較で、選別によるゴケンシュツの減少と、正しい検出の減少を、別々に測ることができました。",
+      "rate": 0.832,
+      "start": 13.857,
+      "end": 24.247999999999998,
+      "rest": 1.95,
+      "kind": "paragraph",
+      "comma_count": 4,
+      "internal_pauses": [
+        0.45,
+        0.47,
+        0.46,
+        0.46
+      ]
+    },
+    {
+      "slide": 41,
+      "sentence": 4,
+      "text": "次は、調整に一度も使わない観測日を確保し、筋の大きさや太陽の縁からの距離に分けて、失われる個体を調べます。",
+      "reading": "次は、調整に一度も使わないかんそくびを確保し、筋の大きさやタイヨウノフチカラの距離に分けて、失われる個体を調べます。",
+      "rate": 0.838,
+      "start": 26.148,
+      "end": 36.312,
+      "rest": 1.14,
+      "kind": "sentence",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.46,
+        0.48,
+        0.46
+      ]
+    },
+    {
+      "slide": 41,
+      "sentence": 5,
+      "text": "学習の初期値を変えた場合にも、同じ傾向が続くかを確かめます。",
+      "reading": "学習の初期アタイを変えた場合にも、同じ傾向が続くかを確かめます。",
+      "rate": 0.826,
+      "start": 37.402,
+      "end": 42.889,
+      "rest": 2.833,
+      "kind": "transition",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    }
+  ],
+  "final": true
+}

@@ -1,0 +1,1289 @@
+{
+  "splits": {
+    "train": [
+      {
+        "name": "20110109104734Ch.jpeg",
+        "stem": "20110109104734Ch",
+        "date": "20110109",
+        "views": [
+          {
+            "id": "030101-20110109104734Ch",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "RajY25jo13N2N1O0O10001O0001O1O0O100001O000001O01O0001O1O010O00001O2IXPN2lo1Nd^Ud1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "TePm22mo12KNZPN4co17N8H01O0O04M3M1O002O11NO1O@oPN2Po1MSQN3kn1LUQN6in1JXQN8fn1G[QN:bn1G_QN9`n1GbQNLOK`n17o0JV[]Q1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "_^oe22lo12N2L5N2N1O0O2N1O2O1001O1O3N2M0100O2M2O00O100O00100O1O1000O10O100000`PNEZo1a0000O100O1O100O1FbPN2^o1McPN2^o1McPN2fo1005J101N010O01O0I^PNOeo1140100O010O1000O0100OnalU1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "TaW_24co1;L20000001O000O2O001O000O101N1O100O101N1O2NR_Z_1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "hddY22no1001O1O1O001O1O2N1O2O1N10O1O0001O0000000O10000O010000000000001N100001O01OO2N2LX[kc1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "S^Xj12lo16K2N2N2O1O001O0000O10O01O1O001O1O0100000O1000000O1000000000000000000000000001O00000000000O100O1O100O1O1O10O010O1O1O010O1O10O100O0010000O101O0O10000O2O000O10001N1000O010O1O1O010O1N2N200000O01000000O0100O0010O100O100O100O1000O1000000O1010O00101C^PN8eo10000000000000000010O000000010O000000010O0000001O2N001O0O10000000001O0000000O2N1O2N1O2O0O2O000000O1O1N1O2J6O1O1O1O1N1M4N2NnbWj1"
+              }
+            ],
+            "boxes": [
+              [
+                1181.0,
+                544.0,
+                32.0,
+                15.0
+              ],
+              [
+                1488.0,
+                670.0,
+                25.0,
+                40.0
+              ],
+              [
+                1375.0,
+                1469.0,
+                66.0,
+                26.0
+              ],
+              [
+                1267.0,
+                1561.0,
+                23.0,
+                17.0
+              ],
+              [
+                1178.0,
+                664.0,
+                40.0,
+                17.0
+              ],
+              [
+                932.0,
+                419.0,
+                184.0,
+                43.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/030101-20110109104734Ch_target.png",
+            "owner": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/030101-20110109104734Ch_owner.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110109104734Ch.jpeg",
+        "image_sha": "5bd765f094968d48feb2a8f4db6ec9708086ee2c8dfbc60acb86ba96e7e385e7",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110109104734Ch.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 132.3528594970703,
+          "std": 12.915843963623047
+        }
+      },
+      {
+        "name": "20110114105034Ch.jpeg",
+        "stem": "20110114105034Ch",
+        "date": "20110114",
+        "views": [
+          {
+            "id": "010101-20110114105034Ch",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "dZUP1143`o11^PN1`o19N0100O110O0000001O0001000O1O1O00O1O1O101O0001E`PN4go1O1N2O1MUenm2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "`abm03lo12N2O010O1O2N01O0000O1O1NF^PN9bo12100O2O1O1N10O0100O01000O10O1000O1000000000O10000000000000O1001O010O101N1001N1000000O010O1O010O0001O01O0001O000000000000000000O10O100O0010O01O01O01O0001O1O010O1000O101O2N1O2N1O0000000O0MCdPN>[o1DdPN<\\o13100O1O1O2N11JEePN;[o1500J@lPN?Uo1BjPN>Vo160KiPNAWo1>jPNAWo1>jPNBVo1=60000010OJdPNI\\o17ePNH[o1680001O01O01O001O010O010OL5M5M2N2N101NAiPN8Vo1HjPN9To1GmPN9So1GmPNNO4So1NQQNJ15nn11\\QNJen16b01O01O01O01O00100O1000O10O1000O1000O1000O1000O10KM\\PN4do132O0O100O10000O010O1000O10O1000O010O1HLdPN4Zo1OdPN1]o10bPN0_o17100O1O1O1O1O1O1O0010O0100O010O1000000000000000000000000000000002N3N0O10O1K[PNMeo14[PNJfo163O00000000O1000O10O1000O10O10O0100O0010O01O01O10O01O01000O1000000O100000O10000000000010O000000010OIMaPN3_o1N`PN2`o1O_PN1bo160O2O001N101ON2O1001O001O03NOgPNIfn1`0PQNFmn1g0001O1N3M2N1O1OO1010O103L4O1@aPN:co1O01O1O001O1O001O10O01O010O0010O01O100O1000O10000001O01N2N2O0OM3N2O1O2O0011AiPN2do10ZPNGbo1<0O1O1MO3O101O0010O5L2M01O01O01O01O01O01O01O010O010O010O010O010O010O100O01O2N2LV_oX2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "dYR]15jo1101N2O1[PNI_o1>N1O000002N0000O0100O10000O010O11O000100O2N00010O0000]PNFao1>N01O000O20O2O0O0001O1O1N100N2O2N4JQfi_2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "V\\bU22mo12O00010O00001O0010O0001O000XPNMdo1700000000001O0000O2N1O00100O010000O100001]PNKYo1?O00O1L4N2003M1O00O5K1FaPN3fo12N2N3MF`PN6^o1JcPN6\\o1JePN5\\o1JePN5[o1JgPN5bo1O2N100O100000O2O200O01OWPNKfo180O0000000O11OKYPN16O[o12bPN0_o1O`PN2`o1N_PN2co141O2OO010O1N2O1O100000O1N10100O01O001O1000G^PN4co1J]PN7fo10000000O2M2O1O10000012N8H0O1000O00104L3M4OM4L2N2OO3MO1002NO2O0O3M10O000001O00WPNOc1OXl13SRN2a1NZl1:YRNHo0Nhl1;XRNIm0Mll1;URNHo0Lol1=PRNFP1NSm1a0lRN_OXm1>`RN@\\O3Vn1:_RNCZO3Zn1:ZRNDZO3^n19VRNKPn11nQN0Wn1LhQN3]n1JbQN5`n1K^QN6cn1J\\QN5en1LZQN3hn1MWQN2kn1NTQN1mn1ORQN1Qo1NnPN1To1NlPN2To1NlPN2Uo1NjPN2Vo1NjPN2Vo1NjPN1Wo1OhPN2Yo1MgPN3Yo1NfPN2Zo1NfPN2Zo1NePN2]o1N`PN4`o1L_PN5ao15O1O00O10010O00100O010O00100000000000O1001O01OF`PN4bo1I`PN5go1O1O05L0010NbPNLTo10jPN2Vo1NiPN4Wo1LhPN4Xo1LhPN3Yo1McPNOO2`o1OaPNO11^o10`PN010_o10`PN020]o10aPN020^o1O`PN120^o10`PN001`o192O1N101N2O1N21O11N1O01O00000000000001N10N01000001000O100000O1O0001O0O001O0N2O2O01O103L11O1O1O1[PNK]o15cPNL\\o1OaPN22O]o1ObPN8do100O1O4MO000YPNKco15\\PNNbo13]PNMco1710O0100H\\PN3fo1L[PN3io100OVPN1eo16O01Nn^cX1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "T^S^15jo12O0O1O00O1O1O11O010O010O0cPNLPo14PQNMon12QQNOon12PQNNPo15mPNKRo16mPNKSo15mPNKRo16jPNMWo1MhPNO05Xo1KiPN0N5Zo1KhPN0N4Zo1MiPN6Xo1JhPN5Yo1KhPN3Yo1MhPN26Lcn11XQN3KJ73en10XQN5KI63fn10YQN4KI62gn10YQN1J15Nin10WQN2K05Njn1OVQN2L14Nkn1MVQN4K13NVo1OhPN41MWo1OhPN41M]o14aPNL`o1O_PN20Ofo151N10001N100O10ban^2"
+              }
+            ],
+            "boxes": [
+              [
+                514.0,
+                1359.0,
+                30.0,
+                18.0
+              ],
+              [
+                473.0,
+                473.0,
+                407.0,
+                101.0
+              ],
+              [
+                721.0,
+                306.0,
+                50.0,
+                25.0
+              ],
+              [
+                1113.0,
+                388.0,
+                285.0,
+                169.0
+              ],
+              [
+                737.0,
+                1462.0,
+                47.0,
+                35.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010101-20110114105034Ch_target.png",
+            "owner": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010101-20110114105034Ch_owner.png"
+          },
+          {
+            "id": "010103-20110114105034Ch",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "`aXm02mo12O10O010O010O0000O2O00001IL_PN7^o1KaPN7^o18N1OEfPN0Yo1OjPNOUo11mPNOQo11QQNMon13SQNKmn15UQNIkn16`000O100O1O10000O10001N10a^]P3"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "aanR11mo14N001O00001N10O10O10000O10000O1000001O000O100O1000O010000O1O1O001JBhPN`0Vo150010O10KiPNBVo1?jPN@Uo18kPNL0LUo17mPNKONTo17mPNJ0ORo17PQNHO1Qo17PQNH0NRo19?00O10OK[PN1eo1O[PN1do1O]PN1bo10_PNO`o12`PNN_o13aPNM_o13aPNM_o13aPNL\\o18ePNF\\o1:51O0010O010O010O1O1L[PNJho12^_ch2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "W_V]12jo10WPN1io12001001O1O001O1OO1N2N11O1000O0100001O00000000001O00000000O1O1000001O0000001O0000000LK]PN4co151O000O2O001O001OLJ^PN6ao1M]PN4bo15001O1O1O0100O1L4N2O4L20O2M0O2L04N11O015J2N2N1O1O2N01O000M3O1100O3M01O10O0110]PNJYo1?O000OO3006MMJ41O1N212N2M2OM20000004L20O02C_PN7fo1O1O0000O0001O002Md_mZ2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "aZ[P11no12N3N3L5L1O100O1000O100O0001O000O100O100001O5K100N2N2OUelm2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "QZV]15_o1<N200000O1O1O2N2O000000000000000000000O101N2JZPN0ko100000000000001O01O0001NSfa`2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "W\\^U23lo12M201O0000010O0001O0001O001O001O02OO00001O00000000000O1O1N200O10O100000000001O1O0001O0O1O101N2N101L4NicYg1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "X]`Z23lo13M2N2O0O1O1O10O1O1O1N2O100000000000000000000000000000000000001N2N2NlbYc1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "Y`V^23lo12N2N010O0010O00010O010O00010O0001O0001O100O010O1000O10O10O1O1N1O1O1O3M2N2N2N10001O01O1O101O0010O000001O001O1O2N2N1O1O1O1N2O3K]`i]1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "deZ^21no17I2O1N1O0000000O10O2O0O1L5O00010O000010O010O01O01O010O001O01O01O0001O0001O00O101O100O10[[k^1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "V^S^12mo13N0O1O0001O00O1O11O10O01O10O01O10O10O10O10O10O01000O010O010000O10Zbh_2"
+              }
+            ],
+            "boxes": [
+              [
+                468.0,
+                554.0,
+                37.0,
+                28.0
+              ],
+              [
+                559.0,
+                527.0,
+                71.0,
+                39.0
+              ],
+              [
+                723.0,
+                473.0,
+                126.0,
+                55.0
+              ],
+              [
+                517.0,
+                1358.0,
+                28.0,
+                22.0
+              ],
+              [
+                723.0,
+                307.0,
+                36.0,
+                19.0
+              ],
+              [
+                1111.0,
+                387.0,
+                52.0,
+                16.0
+              ],
+              [
+                1192.0,
+                418.0,
+                35.0,
+                13.0
+              ],
+              [
+                1251.0,
+                484.0,
+                64.0,
+                42.0
+              ],
+              [
+                1253.0,
+                661.0,
+                45.0,
+                40.0
+              ],
+              [
+                737.0,
+                1462.0,
+                34.0,
+                20.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010103-20110114105034Ch_target.png",
+            "owner": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010103-20110114105034Ch_owner.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110114105034Ch.jpeg",
+        "image_sha": "a0b3172e4aace9bf552a52f65d730d84c188016514d7aff84447620632e4fcd3",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110114105034Ch.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 132.0917510986328,
+          "std": 12.398693084716797
+        }
+      },
+      {
+        "name": "20110119082634Lh.jpeg",
+        "stem": "20110119082634Lh",
+        "date": "20110119",
+        "views": [
+          {
+            "id": "040401-20110119082634Lh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "e^PX23lo11O1O1LK]PN5bo1N\\PN3co15011O0I]PNOdo10]PNNdo12500000000001O01O000000000010O0L5N1010O1O1O1O1O01O001O0O1001O100IXPN5jo10O000N2O10100001O00O001O00010O1O1O000100O100001N3N000001O0002N00OO01N2M6L11O001O101O0000000001N20O1O1O1OO1O000100O100OG]PN6go1O101O00\\PN2Uo1NgPN6Yo181O1O1M3L4L4N200OO2O2N100O00010O1O13M000O100O01O001O101O1N2N1OO3L3O1O1OO100N201O02GYPN5jo1O2N16J003MO1O1N2N200O100O1O1O`^c]1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "djn`14lo12N3K4M3bPNESo1d02N3LO002O1J600OL7M1ONDQQNLnn16SQNHmn17=2N2OM30O3N1OO2OL50O2N1OL4N2001O00000O10N2O10000001O_OBbQN>^n1E^QN:dn1KVQN4kn1`00HVQN\\Okn1c0WQN\\Ohn1d0A[OWRNc0jm1_OURNa0km1@dQNN9`0Un1BaQN15>[n1A`QN32;an1B^QNj0bn1WO\\QNi0en1820O2N2MZO`QNOTn1;nQNEPn1<QRNCom17mQNZO4=Rn16lQN[O47Wn1`0nQN@Rn1b0lQN_ORn1b0nQN_OPn11jQNO60Pn1OURNHK7Rn10bRN0`m1N`RN3am1K_RN5cm1J\\RN6fm1G[RN8gn110O0O[WoY2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "m^Zo24ko10O2O100O010O1000000M3000010000O1M2010O3M1O2NO101O000004L2N2O1N1F_OTQN?ln1GPQN9on1=0O1N3L300O2M4J5B^PN:eo1O0010N2O1000OM9J0O20N9C6OM3O105LO5LL4N10031OM1O2N11N2N2NO1O1101N4M3E<K2OO00N200002O1O1N00001O3N2M1O001O01000O1O1O1O00001O001OO1I7O0100^OoPN5So1FQQN9[o102N2N2N1O100O1O3L^_Qi0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "^bXY14ko12N100JM^PN3bo16O001N1O101N11O000O100O101O0O100O10O00100O0100O1000M2002N2O1N2O5Im^[d2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "VYQ^23mo12M3N7H2O000O100000000O100000000000O10001O0001O01O0001nPN_Odn1`0ZQNDdn1=YQNGen19WQNLhn1f010O1O005L3L1O1O01O1O1O1O002N1O1O2N2N2M4L3L5J6ITf`^1"
+              }
+            ],
+            "boxes": [
+              [
+                1152.0,
+                461.0,
+                166.0,
+                101.0
+              ],
+              [
+                783.0,
+                748.0,
+                81.0,
+                126.0
+              ],
+              [
+                1525.0,
+                465.0,
+                122.0,
+                69.0
+              ],
+              [
+                660.0,
+                546.0,
+                38.0,
+                49.0
+              ],
+              [
+                1248.0,
+                1314.0,
+                55.0,
+                52.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/040401-20110119082634Lh_target.png",
+            "owner": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/040401-20110119082634Lh_owner.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110119082634Lh.jpeg",
+        "image_sha": "c904b28b0441435239652305e58c41c5124f2f4672581b97bfc187a0b64371df",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110119082634Lh.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 131.87261962890625,
+          "std": 10.802098274230957
+        }
+      }
+    ],
+    "calibration": [
+      {
+        "name": "20110123174914Mh.jpeg",
+        "stem": "20110123174914Mh",
+        "date": "20110123",
+        "views": [
+          {
+            "id": "060403-20110123174914Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "TijX35fo1;G7K2M4I6N:F4USNdNjj1T2_TNRN[k1R2bTNVNUk1n1hTNZNoj1l1[TN]M8j0Xk1W2eTNjMUk1_2eTNdMXk1d3@\\K`UNg4[j1^K[UNl4aj1<L3N200010O000010N1000000O1000QMgVN`MSO\\1Vj1Q1VWNnNjh1R1VWNbNVi1]1lVNQNei1n1^VN`MQj1`2h1N2O001M3L4N101WOZRNVOhm1h0^RNPOfm1m0bRNjNbm1T1f0_OZQNFhn18]QNAgn1?YQN^Ojn1b0:0000G:JoXcc0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "Vafb23lo12O1N200O010O010O1000O010000O100O11O1O0000O100O01000O100000O0101O1N1000000O10O02O1N100O1000000O1000O0L5O1N10001N1O2O001O0000001O000O2O1Nd]oX1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "adlh25jo12O1O0O100000001O0000000000001O00001O0010O0010O0010O010O01O100O01O01O101N10O10O01O1O1O1O2N2N3KoZST1"
+              }
+            ],
+            "boxes": [
+              [
+                1677.0,
+                741.0,
+                57.0,
+                185.0
+              ],
+              [
+                1323.0,
+                548.0,
+                69.0,
+                52.0
+              ],
+              [
+                1422.0,
+                655.0,
+                48.0,
+                25.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/060403-20110123174914Mh_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110123174914Mh.jpeg",
+        "image_sha": "d1501da8d5d9ea0489299d1c82e1380c73d01ba4aedde6b8c61a174f91978c3d",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110123174914Mh.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 129.75299072265625,
+          "std": 10.104232788085938
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/20110123174914Mh.npz",
+        "prior_oof": [
+          0.3480263650417328,
+          0.4293850064277649,
+          0.5113940834999084,
+          0.06720924377441406
+        ],
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/candidates_2215bf199e/20110123174914Mh.json"
+      },
+      {
+        "name": "20110128174814Mh.jpeg",
+        "stem": "20110128174814Mh",
+        "date": "20110128",
+        "views": [
+          {
+            "id": "010402-20110128174814Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "e]RP24lo12M2O1L4N2O1O0100O2OO10O10O2O2N3L3N3M4K5L5K4L2eQNeNlm16lQNO0b05[Oom13nQNN3a0LASn1OPRNI:c0BFTn1MeRNe0Ym1[OkRNb0Um1]OkRNc0Vm1[OlRNe0Wn11O]OlPN;So1EoPN:Qo1ERQN;kn1EWQN?cn1B_QN`0S1\\Ohk13VSNe0m0ZOmk10VSNi0j0WOQl1NWSNm0e0VOdl1n0oRNQO^O1cm15\\RN`0>[OA1em14cRNa0N\\OIOgm14dRNa0IDcm1KgRNa0CDfm1KkRNo0Vm1POmRNm0Tm1ROPSNj0Qm1VOVSNc0kl1[OYSNb0fl1^O^SN`0al1^OcSN?^l1_OdSNa0nm1O10O010O010000O2O000O1O100O1O1O1O0010O01O001O01O01O010O001O10O01O0O2Ob]]j1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "\\[ob01mo14M2O0O100O100O10O0100O100O010O100O100O100O10000O0100000O10000O0100000O0100O100O1000O010OO20O001000000O01000N2O10O010000O1ECSQN7KHSo11QQN8To1IkPN7Uo1IkPN7Uo1JiPN7Wo1IiPN6Xo1KgPN5Yo19001O000O10001O000O10001O001O0O101O001O1N1001O000001O00O100000O0100000O0100000O1000O0GFnPN:on1LnPN4Qo1NnPN2Ro10lPNOUo12jPNNVo1>0O10001N2O0O2O001O0O2O001O001O00O1N1010O00100OO2HClPN>So1EjPN;Vo18000000000O100000001O00001N101O000O2O00001O001O0000000000000000001O0000000N3N1O101O0O100O2N3LTfRQ3"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "d\\gS19eo13M3O0O2N1O1O1O1O1O1O1O1O1O1O10O010O010O1O2O0O1O1O1O2N2N2N2M4LicXj2"
+              }
+            ],
+            "boxes": [
+              [
+                1025.0,
+                432.0,
+                88.0,
+                164.0
+              ],
+              [
+                303.0,
+                1330.0,
+                191.0,
+                62.0
+              ],
+              [
+                571.0,
+                1410.0,
+                32.0,
+                30.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010402-20110128174814Mh_target.png"
+          },
+          {
+            "id": "010401-20110128174814Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "a]XP25io16L2N1O1O2N31OO0O00000000O010O11N2N10CiPN8nn1GTQN;in1EWQN=hn1BYQNc0an1]O_QNS1Rn1mNRRNP1lm1POURNQ1im1oNXRNT1em1lN[RNU1]1iNWj13]TNS1[1jNYj13]TNR1X1lN[j10oSNL?0Eo0b1VO[j1NjTN5YO8`1E^j1LQUN0ROf0X1]OVl1h0dSNYO]l1k0]SNUOdl1S1TSNmNll1U1QSNkNQm1W1kRNjNUm15YRNe0`0UOWm17`RNe00TOam14iRNd0CXOcm13RSN`0YO]Ofm12USN>TO@hm12VSN=QO@km12WSNb0il1_O[SN;gl1E[SN7gl1GXSN;jl1BVSN>ll1_OUSNa0Vn1O101O1O1N2O00O10O2N1O1000000O10O10O001O00000010O00O2O1Nd]kj1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "o[Qb06ho13N3M2N2N1O1O1O1O1O1O000000O1O100M3O1O00101O1O001O0010000O0100000O000100O1O01O100O010O1O10O010000000O001O001O100O1O1O010O100O100O10000O01000OO2000O10O10O100N1001O001O001O0010O010O01000O100O100O1O100O1O2O0O100O010O100O10000O01O1O0100000O001O1O10O1000000O0100O10001O2N2N1N2O1N2O0O010O100O0100001O00000001O1O0O1N1O2M3N2O1O1O1O1O00001O100O010O10O1000O@oPN2Ro1MoPN3Qo1LQQN3on1MQQN3Po1IRQN7Qo1FPQN:[o1O010O10O1001O0O100000O0100000000O2MYfbQ3"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "d\\YT18do15N2O1N2O1N2O000000001O00000^O@cQN`0^n1C_QN=an1F\\QN:dn1a0002N3M3M3M1OO1O1O1O1010OO1J6O1O0001O0N2O2M3F:L5L3N2N2N100010O010000O2O4L002ORdTh2"
+              }
+            ],
+            "boxes": [
+              [
+                1028.0,
+                431.0,
+                78.0,
+                163.0
+              ],
+              [
+                288.0,
+                1324.0,
+                198.0,
+                94.0
+              ],
+              [
+                580.0,
+                1398.0,
+                57.0,
+                45.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010401-20110128174814Mh_target.png"
+          },
+          {
+            "id": "010403-20110128174814Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "Y[ob05jo12N2N1O2OO010000000O0100000O010O100000O1000000O0100O100O0100000000O01O1000O10O10O10O10O10O10O10O10O1O1O001O100@D[QN=cn1G[QN8en1KYQN5gn1MVQN4in1NVQN2jn1OUQN1kn10SQN0on1OQQN1on1?2O2M2N2O1N1000001N1O010O100O10O00100O10O1OI@PQN`0mn1EPQN<on1FoPN;Qo1;O1O1O1O010O01N100O2IoPN[OSo1d05O10001O001N3N2N000001O001O01O1O0000O003M2O10O01O0000001O1O3N1O2M1O]OnPN9Po1HPQN9nn1HSQN8ln1GVQN9in1GYQN7gn1I\\QN5cn1K`QN2_n1OcQNO]n10eQNO[n11fQNNZn12fQNM[n13fQNKZn16hQNFRn10`QN:To1JiPN6Wo1LhPN3Yo1:O10O101O001N2O0O101O000O1000000O1000001O001O00000O101O0O100O1O1O2NUf`Q3"
+              }
+            ],
+            "boxes": [
+              [
+                303.0,
+                1332.0,
+                184.0,
+                61.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010403-20110128174814Mh_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110128174814Mh.jpeg",
+        "image_sha": "02f5d0385d1e19b95f49de90ec4c543ee0e09cb1d719e8825ab4be7ffd7fa8c0",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110128174814Mh.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 129.93650817871094,
+          "std": 9.789463996887207
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/20110128174814Mh.npz",
+        "prior_oof": [
+          0.31302106380462646,
+          0.44300779700279236,
+          0.6332253217697144,
+          0.40949490666389465
+        ],
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/candidates_2215bf199e/20110128174814Mh.json"
+      },
+      {
+        "name": "20110215083814Th.jpeg",
+        "stem": "20110215083814Th",
+        "date": "20110215",
+        "views": [
+          {
+            "id": "010401-20110215083814Th",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "T[ml25io13M3M3L3M3N2O1O1N1O1O101O0O1M30FSQN@nn1`081N1O100O0YO_OSRNa0mm1BoQN?Rn1CgQNa0[n1`02N2N2M4L3N2M3M3M3N2N2O2N1O1O1O0010000O02O001O0000O1O10000O1O100010O1O01O10O0000010O000001N1000O1O100O10000O100O1N2O00FdPN1\\o1NgPN0Zo1NhPN1Zo1LhPN3co100000000000001O00Pgnl0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "V^Vi24jo14M24L1O00O1O1O2N2OO01O1O0O101O00010O001O1O0O01O2O01OMO3103M1O0001O1O1O1O2OO0101O2NO1HdPNK[o14hPNMVo12lPNMSo14mPNKTo15mPNISo19lPNFTo1<kPNDTo1<9N100002N1O25I01M2100O1O1O1O001OO2O0O11O0000010000000001O00O2N00EImPN7So1JlPN6To1LkPN3Wo1LhPN4Yo1MfPN2\\o1NcPN2]o192O4K0O1O100O1O1O0001O010O0010O01OO1000010O03M00O13M1O001O10O00001M200000001O001O01O01N100O10000O10000O101NW`km0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "\\aTQ1b0]o1`0@2O4L3NYO\\QNAO:gn1DVRN5mn1O0N100000000O01001O0000O010O1001O010N1Oj\\Um2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "^^R_22no11TPN2co1O\\PN2do150N3O000000M3O1O1NL`PNL_o14cPNK\\o15ePNLYo14hPNLWo10fPNN32Vo10QQNOmn12TQNNkn12WQNLin14a00000O10000000QONQRN2Pn1NPRN2om10oQN0Sn1OlQN1Un1OjQN2Vn1O]QNMO3en10[QN0M0in10ZQN0L0in1LSQN470MOjn1NQQN381KNmn1NPQN381JOnn1MPQN92KOOon1d0PQN[OPo1j0N3O001N2ON300CTQNGkn18XQNGgn16bQND]n1<dQND\\n13VQNLc00Vn10]QNN>2im1OkQN1e00`m10jQN0f00`m11iQNOg00`m12hQNNh00`m12hQNNi0O_m14gQNM[o13ePNM[o13ePNL\\o14cPNM]o1;1O11O1OO00000D`PN9eo1O0O10002N1O0O2N^co[1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "m]bm03mo100001O1bPNNln15QQNLPo13oPNMOOgn14YQNMO0in14VQNMOOnn13RQNNNORo14oPNMNOPo1MQQN60ONNSo1NnPN415Ro1HlPN412Uo14jPNKWo16hPNIYo1>1O2N22M1O3M2O0O00O2010OO2NkPN\\Oon1n0MO1O1O1O3M10O010O1O1O\\OmPN<Qo1EQQN8Po1HQQN7on1KQQN2Po10PQNNPo14PQNJPo18PQNImn18SQNHmn19TQNEln1<;20O2N:E3Jl`mn2"
+              }
+            ],
+            "boxes": [
+              [
+                1486.0,
+                1300.0,
+                98.0,
+                88.0
+              ],
+              [
+                1427.0,
+                451.0,
+                143.0,
+                63.0
+              ],
+              [
+                530.0,
+                554.0,
+                27.0,
+                62.0
+              ],
+              [
+                1265.0,
+                381.0,
+                79.0,
+                91.0
+              ],
+              [
+                473.0,
+                445.0,
+                56.0,
+                53.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010401-20110215083814Th_target.png"
+          },
+          {
+            "id": "010402-20110215083814Th",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "X[al26jo10O2N2O0L4O001N2O00000O2N1N2M2N3M30ON2N21O001O00UOUOdRNj0]m1XO`RNh0bm1[OYRNe0im1APRN>Sn1f01N3N2K5L4M2N2N1O2N2GnPNBSo1>oPN@Qo1?9O01O0010O01O1O101O001N2O00000001O0O1O2N1O1N3N10001O00001O0001O1O1O0000O101O001O00O0O2N2M3O1O1O010000EgPNN[o1MiPN3bo101O00000O10O100000O101N2MRghl0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "a^nl02io18K3N2N2N2O1N2O1J\\OmPNf0Qo16N2O1N10001O00O100O010O100O1N2O1M3N101OkPN@kn1m0N1O1O1O1O010O001000O010O100O10O11N1O2N3N1N1O001O01O01O0101O001O8H2NRO]QN?o0AUl1JQSNg0<YO]O<dm1;cRN:9lN^l1\\2ZSNlMkl1b21O1ZNlRN<Um1\\ORSNd0Qm1QOVSNo0\\n1C2ZOSQN3nn1GZQN5Yo10001O000O2O0O1O1O100000000000000O1O010O0010O01O01O010O00100O010O0001O1N3Lf\\ok2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "\\]jf21lo17L3\\PNHYo1;dPNG[o1`00O01O01O10000O10000O100O001001N0100O1O1O1OM4N1000010O01O1O010O010O0100O11O013MO2NO0100O0010O01O00001O0000001O01O0FgPNLZo14900101N2N1O100O1O1O101N1O2N2O000000000O10DjPNLWo14jPNJWo15jPNJWo15kPNHWo18jPNEXo1:8O10O00010O01O01FGkPN9Ro1MkPN5Ro1OlPN2Ro1OmPN2Ro1?O00000010O0000001O01O01O1O6K1N01000O10O10O1O10O04L2N2N1O2O0O100O00010O01O00010O0010O0001O0O200O1O1O00101N2N2N1O1O100O1O00GhPNJXo17iPNEZo1:61O01O001O0101O00O01O1O100O1O1OEePN1[o1NhPNOZo1OiPNN^_im0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "]^d^26ho15K3N3M2O4L1O1N1000O001N1O2O10O2O1N2N2O1N2N2N1O2N1O1OXO`QN2_n1KiQN1nl1JcSN4C0il1OaSN0JMfl16]SNLcm17ZRNIfm19XRNGhm1<TRNEgm1KgQNb0`0Cgm1f0WRNZOhm1R1mQNnNTn1^100001O0010O2O1O1O1N2O1O1O000O10001O0O10fNTRN`0lm1^O[RN<fm1C_RN9`m1HeRN1]m1NeRN0\\m1OfRNO[m10gRNNYm14gRNI[m18eRNF\\m1;dRNC\\m1?fRN[O]m1f0n01O001O00100O00100O1O@PQN1on1IYQN6fn1I]QN6bn1J_QN5bn1I`QN6`n1JaQN6_n1HcQN7To1N4L]ci[1"
+              }
+            ],
+            "boxes": [
+              [
+                1480.0,
+                1298.0,
+                107.0,
+                94.0
+              ],
+              [
+                463.0,
+                443.0,
+                113.0,
+                181.0
+              ],
+              [
+                1389.0,
+                424.0,
+                183.0,
+                100.0
+              ],
+              [
+                1258.0,
+                374.0,
+                89.0,
+                107.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010402-20110215083814Th_target.png"
+          },
+          {
+            "id": "010403-20110215083814Th",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "[]be22lo13N2N2N1O2O1N101O0010O3N0O100001N100O1O1O00000010000000O001O0100O000000100O0000010O001O01O1O000001O1O1O0010O1O000010O01000O1O2N3N2N0M2M3O1000O1KPQNZOPo1e0601N2O1N4M2N3N2N01N2N2N2OO01O0010O1000O2O0O100O2O0O1000EhPNMWo12kPNNUo11lPNOSo11nPNNRo13oPNKRo14oPNKQo16PQNFSo19:10O0010O01000O10O10AGUQN:in1JTQN7kn1KSQN6ln1LRQN4nn1OPQN1Po1OoPN1So1NmPN2To1MkPN4Vo1:2O1N100O100O100O010O100O1O100O00100O01000O0001O0001O10O100O11N100O100O1O01O001O10000O1O1O1O1O1O10000O1O1O0001O0O2N1K6N2O00001O1O00001O0000001O100O1O2NP`gm0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "]]ah23lo12N2M3M3N2N2N2N1O1O10O1000O1O10O1O0001O001O00O1O002N101O0O100001O001OM1100001O10O1O1O1O0N3000004L2N2K4N3M3ME`QN[OYn1i0jQNVOUn1j0mQNUOSn1j0oQNTORn1k0b0N4M5K1O1O0000000000N20O100OL5N8C:D;N100000AnQNoNTn1o0`0L10O101N1010OWOmNgRNS1Ym1QOdRNm0_m1g03K5M3N3M3M4M2M3N2M4M0O100O002N101O001J5010O010O1000000000O1O1000000O2O0O2O001O00000O101O0000001O001O0000000000000OO2O1N2M300O100001G_PN1io10O0000000000O3NofRm0"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "jUeU24lo11O1O0000000000000O100O1001O0001O0001O0001O01O0002O0O10O10O1O100O1O100O0JIdPN7Yo1:O1O1O0016I2O1O1O4M0OO3N0001N2O00000O1O0100000O1O100N6JPiVf1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "]anP14ko12N2hPN2\\n1NbQN6]n1g001O1O13L0Od0]O6J2NYPNIeo1:OO100O1O1N2000O1000000O2N1O2O0O1O10001N1O000000JaPNJ`o16510O100O1O10O010O01O1O0O3Nd\\ik2"
+              }
+            ],
+            "boxes": [
+              [
+                1369.0,
+                420.0,
+                203.0,
+                102.0
+              ],
+              [
+                1416.0,
+                1302.0,
+                166.0,
+                161.0
+              ],
+              [
+                1114.0,
+                1208.0,
+                66.0,
+                44.0
+              ],
+              [
+                527.0,
+                555.0,
+                52.0,
+                71.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/010403-20110215083814Th_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110215083814Th.jpeg",
+        "image_sha": "bf957a2758ce68e1316e316447c6d614798f24e3b7b02312eeb471cfafb241c7",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110215083814Th.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 125.57456970214844,
+          "std": 13.677746772766113
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/20110215083814Th.npz",
+        "prior_oof": [
+          0.2842869758605957,
+          0.40407153964042664,
+          0.3803105056285858,
+          0.0,
+          0.19012998044490814,
+          0.0009415970416739583,
+          0.0,
+          0.0402645505964756,
+          0.527517557144165,
+          0.03116542287170887
+        ],
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/calibration/candidates_2215bf199e/20110215083814Th.json"
+      }
+    ],
+    "report": [
+      {
+        "name": "20110221173814Mh.jpeg",
+        "stem": "20110221173814Mh",
+        "date": "20110221",
+        "views": [
+          {
+            "id": "060403-20110221173814Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "o[ll24ko15L1O0O2N101N2L5L3L4N10100O2N2O0O10O0100O10000O2O0O100O100O100O100000000001O0001O01O0003L4L4M0O1O10001O00100O01N1O2N2O0O2O010O1O001N101N1000001N10O1O1001N1O2N2O1N1O2N1O1O1O1O1O1O1O100O1O3N3K2CaPN7fo1JYPNNUaQm0"
+              }
+            ],
+            "boxes": [
+              [
+                1486.0,
+                370.0,
+                98.0,
+                106.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/060403-20110221173814Mh_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110221173814Mh.jpeg",
+        "image_sha": "19f3b13d3bb552c034d41228a438843223402b1b4947014c22840849d6ebcb17",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110221173814Mh.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 129.8815155029297,
+          "std": 9.807781219482422
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/20110221173814Mh.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/candidates_2215bf199e/20110221173814Mh.json"
+      },
+      {
+        "name": "20110326170914Mh.jpeg",
+        "stem": "20110326170914Mh",
+        "date": "20110326",
+        "views": [
+          {
+            "id": "060102-20110326170914Mh",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "RR_P15jo12N1O0F1dPN0\\o192N2N2N2O02M01M3O010O001000O1000O10O10000000O100000000000000001O00001O01O010O0010O01O01O100O1O001O100O001O10O010O010O0100O010O010O010O01O0100O1000O100000010O00000001O000001O0O100O1O1O1O1O2N1O1O1O100000O1000000000001N1ZPNJao16]PNLco18100O1O01O010O000N3M20001O01O100O1O2O0O1O100O1O1O1O1O010O1O1NVl\\f2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "WZYP13lo12N1N1O204K10K32LFaPN;_o130000M30@dPN<\\o1DfPN;Zo1EePN;\\o1DePN:\\o1FePN9ao1O100O13EHgPN<Vo1EiPN<Vo1EiPN<Wo152I6M3O1O10BHUQN6ln1KSQN6ln1JSQN8ln1IRQN9nn1GPQN9mn1EoPN316So1HkPN305Wo1HiPN2O5[o1IfPN9]o1GcPN8_o1HaPN6ao1J^PN4eo121O00IKdPN5\\o1MbPN3^o1NaPN1ao1600001O000O2O010O0010ON2010O0100O1000O10O1000O1001O0000000001O001O0O2O2N3N000O10O0103M0000O10O010O01_OcPN>ao1N1O100O2N1ON3N2M3N3O000M20O4MOLdPNCWo11nPN<To1EjPN5^o1KaPN4ao1L^PN3co18NN1O0O101N1O1OO1N2KKcPN4]o1254LM31OLaPNI^o167N3Lggnf2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "i\\gh0240do11[PNO]o11dPN1OO\\o12cPN00N_o11aPN00O`o11_PN001>Lcn12PQN7;Ien1OPQN<7Ein10oPN=7Bkn10oPN?4Amn10nPNa04_Onn11nPNa02_OPo1e0oPN[ORo1e0mPN[OXo1d01O01O[OjPN`0]o1N10O01AaPN<bo1O1O010O0001O010O0001F\\PN6go10001O000005K1O00O2O0O1O1NN4O1O1000O102N1OO10O01O001O001O00010O001O0JFfPN<Xo16O2O01O1O00001O10ZO^OoQN`0Qn1BmQN>Sn1ClQN;Wn1EhQN:Tm1D]SN4]O7Wm1F[SN4]O6Ym1GYSN3[O8^m1DUSN7YO8cm1ElRNk0[OROem17mRNg0APObm1;hRNi0^m1h0XRNRNim1l1;G4L401N2O0012M4L0000cNSRNg0nm1WOTRNg0mm1YOTRNe0mm1[OTRNc0mm1]OTRNa0nm1^OSRN`0gn1N3N4K6HQd\\P3"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "XWi`16jo11N2O0O2O0010O1O100O00010O01O01O00000001O000000001O000000000000000O10O100000000O0100000O10O10O01O010O10O10O001O0ePNGPo1:nPNHQo18mPNJSo1b000O001O1O000000O1O2F90001N101O001O01GIhPN9Uo1;N1N1000ZORQN;on1DQQN=on1ARQN?Xo1JbPNI^o17500000000O10N2O0O10OO2ZOFgQN<Zn1I]QN9dn1JWQN6kn1>010O1OL30O21O2N2NK4K51O2DROeQNm0\\n1[O\\QNd0hn183N2M4L2L3O1ON2O2N112N1OMPQNXOon13TQN:0Bln12UQN=Yo11O010O100O1O1OAgPN9Xo1FjPN9Xo1ClPN6MJdo11dlXV2"
+              }
+            ],
+            "boxes": [
+              [
+                519.0,
+                1075.0,
+                146.0,
+                76.0
+              ],
+              [
+                516.0,
+                1291.0,
+                140.0,
+                68.0
+              ],
+              [
+                395.0,
+                1367.0,
+                110.0,
+                106.0
+              ],
+              [
+                780.0,
+                1123.0,
+                143.0,
+                151.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/060102-20110326170914Mh_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110326170914Mh.jpeg",
+        "image_sha": "1623d80fdd2486a3c051675f2f7f0b918812861da5366e1e0a182808803a6df6",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110326170914Mh.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 130.03570556640625,
+          "std": 9.64338207244873
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/20110326170914Mh.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/candidates_2215bf199e/20110326170914Mh.json"
+      },
+      {
+        "name": "20110509121334Ch.jpeg",
+        "stem": "20110509121334Ch",
+        "date": "20110509",
+        "views": [
+          {
+            "id": "040401-20110509121334Ch",
+            "rles": [
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "YbdW15ko11N010O01000000000001N10^O4PQNLon16PQNJPo17nPNJSo17kPNHWo18gPNI[o17cPNH`o1:4N1N1O001O01O00100O1O000100O0010O7J0O10FcPN1[o1OfPN1Zo1MiPN1Wo1NlPN0To11=100000000001000O3M2O1aPN9bn1b02L5K4WOYQN4\\o1O2M00O1100O00N2gPNK_n1NVQN<4I1LXn1b0dQND0N\\n1`0`QNC30\\n1g0dQNYO^n1c0dQN\\O^n1e0_QN\\Ocn1o02O2N2:GO<ENoNWQNj0on11O1M2N2OM4O2O1O11O1O03L5L0O1O4M0000002NdPNBVo1=gPNGYo1?1N2N2N2000000001O1O0004L1O1O21M1O3K2M5NAfPN7Yo1HiPN8`o10000F^PN5go10001N2O1N1O1NjXQ`2"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "^_bf25jo12N2O002N1O100O001O100O0010O0012N2NOfPN_OVo1a0gPNCXo1b01NjPN]ORo1a0nPN@5Ocn1a0VQNB40gn1b0YQN_Oin1>VQNCjn1i01WORQN?Po1^OTQN>5Bcn1b0VQNC5JXn11bQN=NI8IWn12dQNe05ZOXn1OeQNc05_OWn1LeQNd0MHen1:ZQNEgn1I]QN8JNkn1G^QNa0To11M2N1010[OiPN`0\\o1O1N2O1O1O1OD<01009G3M0O1O1Ng^mU1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "c^WU26ho13aPNJQo18mPNJQo18mPNIRo1c0000O100O101M3N0IfPNF^o1:400O100000000O100000O10000000000000000000000000000010O000O10000000000000000000000O10O1000O100000O100000O10O100O1000O1000O010O010O0O2O0000O0101O01000001O1N101N1000000000001O00O1000000O1000000O01000O010O100O010O010O001N200O10000O100O0100O0100M3O1000000000000000000000000000O1O1O1O100O1N2N10O2O0101N2O1O2N00000O10O0100O2O_bn_1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "acPm13mo13HKaPN7[o1JePN4\\o1LfPN2Zo10ePN0\\o10cPNO1NJ0Yo14jPNO327LYn13]QNO236MZn1:_QNK5L\\n19^QNL5L\\n1f0dQN[O\\n1e0cQN_OZn1a0eQN@[n1?fQNAZn1c0_QN@an1P11N2O0fN]QN=09en1G[QN<dn1ZO[QNM033d0bn1\\O]QN03d0_n1[O_QN02f0^n1[O`QNN41J?bn1AaQNM51J`0`n1BmQNMCc0^n1@oQNMCd0^n1^OPRNNAe0^n1\\OVRNd0cn101O1@ePN9\\o1FePN9\\o1FePN9ao12N1O0000C`PN;bo11O1O1O1O13FaPNK^o16dPNH\\o186001O0000I[PN45KXo10cPN=ao1O001O1O1O001O001N102N0O011O00010N2O1NTZ]n1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "kb\\U2:eo16LO2O2O4L_PNIWo19ePNH0O00on1m0OVOoPNe0Po1ZOQQNg0nn1XOSQNh0So103N2M1\\OjPN;do1J2N0O1O10O100O1O10O011OO01O001OX[eh1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "kedi23ko12[PNO5Ogn13oPN48Jhn1k0O0HTOZQNo0`n1ROaQNS1Yl1nNlSNN]12]NS1Zl1oNiSNM^1g0mNYOnk15cSNN_1>eN\\O>1lk1>RUN5ik1IVTN8mk1F`SNG@f0Rm1A]SNKZOj0\\m1\\OVSN?[O\\O1Mbm1<iRN9H[Oim1a1ZRN]Nfm1[1TRNiNXn1NjQNi03YO`n1?eQN@\\n17mQNHUn16mQNHXn12T]mT1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "_aPc23lo1100O100O100O01000000000000O01000000000000000000001O00000010O00001O00010O01O1O01O000010O1O0001O01O01O00010O0001O01O10O01O1O101O0000N5LS^gX1"
+              },
+              {
+                "size": [
+                  2048,
+                  2048
+                ],
+                "counts": "m]bo24ko12O0000001O0\\PNOYo1>OO0O1O101N1N3N1N3N20O3FJePN6Yo190O2M5N3L04L2M0010M402M3M10O010cPNNjn12RQN;fn1DXQNa0en1@YQNa0gn1_OWQNc0jn1L=MO22M22200N1O000000000O0015K1OO001N1N3M2105J2O0O0hPNCnn1i0OO001N2O0M4M3L32O4K3J4O0003M2M3JM^OQQN?Po1EmPN:To1HkPN8To1;O100010O00I7N10000002FVQNXORo1c09LO100000N3Ml`ki0"
+              }
+            ],
+            "boxes": [
+              [
+                634.0,
+                565.0,
+                133.0,
+                180.0
+              ],
+              [
+                1385.0,
+                492.0,
+                56.0,
+                72.0
+              ],
+              [
+                1107.0,
+                1452.0,
+                173.0,
+                59.0
+              ],
+              [
+                976.0,
+                620.0,
+                73.0,
+                85.0
+              ],
+              [
+                1110.0,
+                602.0,
+                31.0,
+                65.0
+              ],
+              [
+                1434.0,
+                608.0,
+                23.0,
+                118.0
+              ],
+              [
+                1328.0,
+                554.0,
+                68.0,
+                23.0
+              ],
+              [
+                1529.0,
+                441.0,
+                105.0,
+                70.0
+              ]
+            ],
+            "target": "/kaggle/working/filament_instance_balanced_v3_90b4b0b58b/cache/040401-20110509121334Ch_target.png"
+          }
+        ],
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/train/train_images/20110509121334Ch.jpeg",
+        "image_sha": "0f7cc732de85ff6e7a0d107cb5ad464b1cecb90f5f08b7bf0eef9d55fa7cf766",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110509121334Ch.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 135.70391845703125,
+          "std": 10.400097846984863
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/20110509121334Ch.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/report/candidates_2215bf199e/20110509121334Ch.json"
+      }
+    ],
+    "test": [
+      {
+        "name": "20110120105534Ch.jpeg",
+        "stem": "20110120105534Ch",
+        "date": "20110120",
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/test/test_images/20110120105534Ch.jpeg",
+        "views": [],
+        "image_sha": "7190e95661c142b194c3d2afddfedfee3382c2b3ded2f2f1b023d13e3bd58baf",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110120105534Ch.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 136.76869201660156,
+          "std": 13.896234512329102
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/20110120105534Ch.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/candidates_2215bf199e/20110120105534Ch.json"
+      },
+      {
+        "name": "20110130110334Ch.jpeg",
+        "stem": "20110130110334Ch",
+        "date": "20110130",
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/test/test_images/20110130110334Ch.jpeg",
+        "views": [],
+        "image_sha": "e4771f4bf1efddaeb474a8e7772e3cbe1973894dac12179966cd4452fed4d60e",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110130110334Ch.png",
+        "photometry": {
+          "geometry_ok": true,
+          "mean": 136.97239685058594,
+          "std": 10.700397491455078
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/20110130110334Ch.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/candidates_2215bf199e/20110130110334Ch.json"
+      },
+      {
+        "name": "20110214175414Mh.jpeg",
+        "stem": "20110214175414Mh",
+        "date": "20110214",
+        "image": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026/test/test_images/20110214175414Mh.jpeg",
+        "views": [],
+        "image_sha": "5e9fb3883b52aa388d22a0990e0fb819d054417e18dda08f8046a783667cd956",
+        "cache": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/cache/20110214175414Mh.png",
+        "photometry": {
+          "geometry_ok": false,
+          "mean": 125.62730407714844,
+          "std": 12.604570388793945
+        },
+        "prior_map": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/20110214175414Mh.npz",
+        "prior_candidates": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b/predictions/b6f1d5755d143268/test/candidates_2215bf199e/20110214175414Mh.json"
+      }
+    ]
+  },
+  "config": {
+    "mode": "smoke",
+    "input_root": "/kaggle/input",
+    "output_root": "/kaggle/working",
+    "gpu_ids": [
+      0,
+      1
+    ],
+    "cpu_workers": 4,
+    "seed": 20261109,
+    "session_started": 1794191363.2006733,
+    "total_hours": 3.4,
+    "cache_hours": 0.85,
+    "train_hours": 0.85,
+    "epochs": 1,
+    "steps": 2,
+    "batch_per_gpu": 2,
+    "encode_batch": 2,
+    "lr": 8e-05,
+    "weight_decay": 0.01,
+    "ema_decay": 0.99,
+    "validation_every": 1,
+    "validation_records": 4,
+    "max_proposals": 2,
+    "proposal_thresholds": [
+      0.2,
+      0.4
+    ],
+    "mask_thresholds": [
+      0.5
+    ],
+    "minimum_seed_area": 40,
+    "roi_context": 1.7,
+    "minimum_roi": 192,
+    "maximum_roi": 1536,
+    "quality_folds": 5,
+    "minimum_calibration_gain": 0.01,
+    "smoke_sources": 3,
+    "prior_fingerprint": "90b4b0b58b0caf5353dc319ca37d87d92998e19010a8cf5a2325cbbc38f31668",
+    "sam_checkpoint": "/kaggle/working/sam_vit_b_01ec64.pt",
+    "sam_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "prior_root": "/kaggle/input/notebooks/pandadev0069/filament-v3-warm-start-pilot/filament_instance_balanced_v3_90b4b0b58b",
+    "annotation_sha": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+    "fingerprint": "c95989ff39f16290a388dd24571f79848cf056df9f6ba664aae01a90f2a7eca4",
+    "run": "/kaggle/working/filament_sam_refiner_v4_c95989ff39"
+  },
+  "prior_calibration": {
+    "recipe": {
+      "set": "avg_close_0.35",
+      "quality": true,
+      "cutoff": 0.25,
+      "min_area": 40
+    },
+    "calibration": {
+      "set": "avg_close_0.35",
+      "quality": true,
+      "cutoff": 0.25,
+      "min_area": 40,
+      "PQ": 0.4427086838960571,
+      "SQ": 0.680952074661549,
+      "RQ": 0.650131926121372,
+      "TP": 616,
+      "FP": 280,
+      "FN": 383,
+      "sum_IoU": 419.4664779915141,
+      "physical_predictions": 556
+    },
+    "score_type": "selection score; crossfitted quality; checkpoint/recipe selection is not independent CV",
+    "final_quality_fit": "calibration dates only; report untouched"
+  },
+  "prior_report": {
+    "PQ": 0.4442978885561558,
+    "SQ": 0.6808010723106633,
+    "RQ": 0.6526104417670683,
+    "TP": 650,
+    "FP": 263,
+    "FN": 429,
+    "sum_IoU": 442.5206970019312,
+    "physical_images": 93,
+    "fingerprint": "90b4b0b58b0caf5353dc319ca37d87d92998e19010a8cf5a2325cbbc38f31668",
+    "recipe": {
+      "set": "avg_close_0.35",
+      "quality": true,
+      "cutoff": 0.25,
+      "min_area": 40
+    },
+    "selected_dense_members": [
+      0,
+      1
+    ],
+    "cohorts": {
+      "disk_fit": {
+        "PQ": 0.4416034072661527,
+        "SQ": 0.6802404666046472,
+        "RQ": 0.649187205034085,
+        "TP": 619,
+        "FP": 261,
+        "FN": 408,
+        "sum_IoU": 421.0688488282766
+      },
+      "fallback_normalized": {
+        "PQ": 0.5047493687918727,
+        "SQ": 0.6919951023759545,
+        "RQ": 0.7294117647058823,
+        "TP": 31,
+        "FP": 2,
+        "FN": 21,
+        "sum_IoU": 21.45184817365459
+      }
+    },
+    "note": "Independent report; frozen recipe and calibration-fitted quality model. Before all-data refit.",
+    "date_bootstrap_95ci": [
+      0.42070812289254805,
+      0.46707286705365525
+    ],
+    "recall_by_area": {
+      "under_500": {
+        "matched": 67,
+        "total": 206,
+        "recall": 0.32524271844660196
+      },
+      "500_to_1999": {
+        "matched": 364,
+        "total": 567,
+        "recall": 0.6419753086419753
+      },
+      "2000_plus": {
+        "matched": 219,
+        "total": 306,
+        "recall": 0.7156862745098039
+      }
+    },
+    "total_session_seconds": 13627.435114383698,
+    "target_public_pq": 0.5,
+    "target_achieved_on_leaderboard": "unverified"
+  }
+}

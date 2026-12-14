@@ -1,0 +1,110 @@
+{
+  "hash": "3c38791b29997cc31c62246b9ba7224c4341109477b892c5118b38e364734d20",
+  "timing": {
+    "slide": 12,
+    "title": "半径方向の輝度差を補正し、局所の濃淡を強める",
+    "characters": 181,
+    "audio_seconds": 42.055,
+    "advance_seconds": 42.2,
+    "cpm": 258.2,
+    "peak": 22662,
+    "rms_dbfs": -25.6,
+    "sha256": "8ec8e76976f67fb73721b4a3c3ee74a20bdfc5d79ddf6c8cb5ea4de9b75b14d8"
+  },
+  "gain": 1.1792729118669218,
+  "records": [
+    {
+      "slide": 12,
+      "sentence": 1,
+      "text": "左の黄色い枠を、右の三枚で同じ大きさに拡大しています。",
+      "reading": "左の黄色い枠を、右のサンマイで同じ大きさに拡大しています。",
+      "rate": 0.801,
+      "start": 0.17,
+      "end": 5.39,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 12,
+      "sentence": 2,
+      "text": "一枚目は、雑音を抑えた直後です。",
+      "reading": "イチマイ目は、雑音を抑えた直後です。",
+      "rate": 0.807,
+      "start": 6.23,
+      "end": 9.46,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.47
+      ]
+    },
+    {
+      "slide": 12,
+      "sentence": 3,
+      "text": "次に、円盤の中心からの距離に応じて明るさを補正し、さらに、なだらかな偏りを三次の曲面で近似して取り除きました。",
+      "reading": "次に、円盤の中心からの距離に応じて明るさを補正し、さらに、なだらかな偏りをサンジノキョクメンで近似して取り除きました。",
+      "rate": 0.786,
+      "start": 10.34,
+      "end": 20.731,
+      "rest": 2.3,
+      "kind": "finding",
+      "comma_count": 3,
+      "internal_pauses": [
+        0.46,
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 12,
+      "sentence": 4,
+      "text": "右端は、場所ごとに濃淡を強調してから、値の範囲をそろえた画像です。",
+      "reading": "ミギハシは、場所ごとに濃淡を強調してから、アタイの範囲をそろえた画像です。",
+      "rate": 0.801,
+      "start": 22.981,
+      "end": 29.341,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.5,
+        0.43
+      ]
+    },
+    {
+      "slide": 12,
+      "sentence": 5,
+      "text": "暗い筋と周囲の違いにご注目ください。",
+      "reading": "暗い筋と周囲の違いにご注目ください。",
+      "rate": 0.807,
+      "start": 30.301,
+      "end": 33.421,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 12,
+      "sentence": 6,
+      "text": "こうして得た画像を、位置を変えずに、全面のままモデルに渡します。",
+      "reading": "こうして得た画像を、位置を変えずに、全面のままモデルに渡します。",
+      "rate": 0.8130000000000001,
+      "start": 34.261,
+      "end": 39.605000000000004,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    }
+  ],
+  "final": true
+}

@@ -1,0 +1,66 @@
+{
+  "PQ": 0.42492225967069225,
+  "SQ": 0.6792064465602404,
+  "RQ": 0.625615763546798,
+  "TP": 635,
+  "FP": 316,
+  "FN": 444,
+  "sum_IoU": 431.29609356575264,
+  "physical_images": 93,
+  "fingerprint": "682926209fdf9eb3b6fbf3e2e50c100a2d00cd50234751d48968b34d650b0490",
+  "recipe": {
+    "set": "avg_dense_0.55",
+    "quality": true,
+    "cutoff": 0.25,
+    "min_area": 40
+  },
+  "selected_dense_members": [
+    0,
+    1
+  ],
+  "cohorts": {
+    "disk_fit": {
+      "PQ": 0.42251310301732226,
+      "SQ": 0.6788144398889872,
+      "RQ": 0.6224279835390947,
+      "TP": 605,
+      "FP": 312,
+      "FN": 422,
+      "sum_IoU": 410.68273613283725
+    },
+    "fallback_normalized": {
+      "PQ": 0.4793804054166387,
+      "SQ": 0.6871119144305154,
+      "RQ": 0.6976744186046512,
+      "TP": 30,
+      "FP": 4,
+      "FN": 22,
+      "sum_IoU": 20.613357432915464
+    }
+  },
+  "note": "Independent report; frozen recipe and calibration-fitted quality model. Before all-data refit.",
+  "date_bootstrap_95ci": [
+    0.4014161514268763,
+    0.44749248212097864
+  ],
+  "recall_by_area": {
+    "under_500": {
+      "matched": 70,
+      "total": 206,
+      "recall": 0.33980582524271846
+    },
+    "500_to_1999": {
+      "matched": 363,
+      "total": 567,
+      "recall": 0.6402116402116402
+    },
+    "2000_plus": {
+      "matched": 202,
+      "total": 306,
+      "recall": 0.6601307189542484
+    }
+  },
+  "total_session_seconds": 2433.6565730571747,
+  "target_public_pq": 0.5,
+  "target_achieved_on_leaderboard": "unverified"
+}

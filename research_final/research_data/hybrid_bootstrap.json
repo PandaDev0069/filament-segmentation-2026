@@ -1,0 +1,11 @@
+{
+  "seed": 20261213,
+  "samples": 10000,
+  "days": 79,
+  "images": 93,
+  "records": 153,
+  "comparison": "H3 - H2, pooled PQ",
+  "delta": 0.011997512651564235,
+  "lower": 0.002532200499284102,
+  "upper": 0.0213085736145107
+}

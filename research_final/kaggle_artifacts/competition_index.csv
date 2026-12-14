@@ -1,0 +1,207 @@
+﻿ref,title,lastRunTime
+andreifnmg/segmenta-o-yolo11,Segmentação YOLO11,2026-11-28T17:00:57.740Z
+ngarai/solar-filament-detector,Solar Filament Detector,2026-10-12T17:46:28.100Z
+indraagustian/solar-fsc-base,Solar_FSC_base,2026-10-25T13:59:02.193Z
+nguyenminhquanhcmus/u-net-convnext-tiny,U-Net + ConvNeXt-Tiny,2026-11-24T19:10:57.453Z
+fanzzum/solarcrow10,solarcrow10,2026-11-14T17:04:37.827Z
+ektarr/new-metric-solar-filament,New Metric | Solar Filament,2026-08-08T17:49:57.707Z
+prvsiyan/notebook24a4dce69e,notebook24a4dce69e,2026-11-13T15:14:08.973Z
+dattadhebe/solar-filament-grouped-cv-and-strategy-writeup,Solar Filament Grouped CV and Strategy Writeup,2026-08-06T09:29:21.953Z
+goutamsharma12/heliores-aspp,HelioRes-ASPP,2026-10-31T14:17:06.083Z
+gregkoja/solar-vision,Solar Vision,2026-11-18T02:51:42.103Z
+pandadev0069/solar-filament-yolo26-full-res-0-36,Solar Filament YOLO26 Full Res(0.36),2026-11-02T11:25:51.193Z
+pandadev0069/solar-filament-0-33,Solar filament 0.33,2026-11-11T07:12:46.207Z
+izukia/solar-filament-gpu-dariush,Solar Filament GPU Dariush,2026-11-15T22:55:38.587Z
+gregkoja/solar-vision-cpu,Solar Vision CPU,2026-11-19T22:44:55.913Z
+hamzabinbutt/solar-filament-segmentation-challenge-2026-eda,Solar Filament Segmentation Challenge 2026(EDA),2026-07-28T00:00:26.010Z
+laelazorana/filament-segmentation-results-computelab,Filament Segmentation Results Computelab,2026-11-05T19:46:45.553Z
+hryhoriinazarenko/filamants-resnet34,Filamants ResNet34,2026-10-14T22:28:36.013Z
+muhammadshoaibaltaf/solar-filament-segmentation-solution-1,Solar Filament Segmentation Solution#1,2026-07-31T07:08:05.757Z
+jamesmills1975/cage-filament-r5-weights-example,CAGE filament r5 weights example,2026-11-15T07:28:55.553Z
+izukia/solar-filament-gpu-topology-safe,Solar Filament GPU Topology Safe,2026-11-15T22:47:10.520Z
+prvsiyan/the-shape-of-an-honest-signal,The Shape of an Honest Signal,2026-11-07T21:02:39.877Z
+tatopenn/solar-filament-segmentation-resnet-u-net-pipeline,Solar Filament Segmentation: ResNet U-Net Pipeline,2026-09-15T06:49:05.723Z
+timgluhkikh/best-score-magfilo-yolo11s-detect-crop-u-net,Best Score | MAGFiLO | YOLO11s Detect → Crop U-Net,2026-08-16T12:50:09.523Z
+noob786/solar-filament-segmentation-challenge-2026,Solar Filament Segmentation Challenge 2026,2026-07-13T14:06:50.643Z
+zohairbaloch/thin-filaments-hard-boundaries-a-u-net-study,"Thin Filaments, Hard Boundaries: A U-Net Study",2026-11-22T16:50:57.457Z
+sorcererbi/solarfilament,SolarFilament,2026-08-16T10:15:42.377Z
+hamzabinbutt/torchvision-s-mask-r-cnn-resnet-50-fpn-backbone,"TorchVision's Mask R-CNN (ResNet-50 FPN backbone),",2026-07-28T23:49:49.220Z
+izukia/solar-filament-gpu,Solar Filament GPU,2026-11-15T19:38:38.973Z
+hamzabinbutt/solar-filament-segmentation-challenge-2026-intro,Solar Filament Segmentation Challenge 2026(Intro),2026-07-27T23:37:06.150Z
+neeldipeshshah/lb-0-27-a-complete-deep-dive-eda-u-net,LB 0.27 | A Complete Deep-Dive (EDA → U-Net,2026-08-18T19:27:13.823Z
+prvsiyan/solar-filaments-pq-metric-and-pipeline-explained,Solar Filaments: PQ Metric and Pipeline Explained,2026-10-26T19:09:07.147Z
+bipinneupane1/solar-filament-segmentation-eda,Solar Filament Segmentation EDA,2026-09-06T09:15:27.520Z
+srivatsavkannan/solar-filaments-batch-dice-2026,Solar Filaments: Batch Dice 2026,2026-09-06T12:27:04.050Z
+josngelmarrero/filament-segmentation-lb-0-34,filament_segmentation | LB = 0.34,2026-11-03T15:29:50.787Z
+alessandrolsilveira/solar-e04-postproc,Solar e04 postproc,2026-10-22T00:58:10.210Z
+nomannic19/cv-solar-filament-mask-r-cnn-u-net-refiner,[CV] Solar Filament | Mask R-CNN + U-Net Refiner,2026-07-11T16:39:00.437Z
+perseus7/competition-metric-flaw-proof,Competition_Metric_Flaw_Proof,2026-11-04T05:20:45.230Z
+kanaluvu/sun-segment,sun_segment,2026-10-20T21:20:21.897Z
+srivatsavkannan/solar-filaments-batch-dice-cv-02,Solar Filaments Batch Dice CV 02,2026-09-06T11:53:18.997Z
+jamesmills1975/cage-filament-u-net-example,CAGE Filament U-Net Example,2026-11-15T07:29:18.020Z
+deepmalyakoley/solar-filament-segmentation-characterization,Solar_filament_segmentation&characterization,2026-11-25T13:38:16.207Z
+adelouadfeul/plot-functions-for-segmentaion-and-bbox-each-img,PLOT Functions for SEGMENTAION and BBOX each img  ,2026-10-25T18:39:29.513Z
+spongeboimebob/run10-effv2s-fold4,run10_effv2s_fold4,2026-11-03T16:40:39.640Z
+spongeboimebob/run10-effv2s-fold3,run10_effv2s_fold3,2026-11-03T16:39:33.080Z
+spongeboimebob/run10-effv2s-fold2,run10_effv2s_fold2,2026-11-03T15:22:53.143Z
+spongeboimebob/run10-effv2s-fold1,run10_effv2s_fold1,2026-11-03T15:21:31.563Z
+spongeboimebob/run3-resnet18,run3_resnet18,2026-10-30T23:47:56.443Z
+alessandrolsilveira/solar-e08-detector-thr,Solar e08 detector thr,2026-10-22T03:45:21.297Z
+izukia/solar-filament-full-resolution-inference,Solar Filament Full Resolution Inference,2026-11-16T01:58:40.553Z
+dariushafshar/filament-pq-two-experts-agree-at-0-34,Filament PQ: Two Experts Agree at 0.34,2026-10-13T06:24:09.493Z
+mengxinlab/solar-filament-2026-reproducible-release,Solar Filament 2026 Reproducible Release,2026-10-30T06:57:22.623Z
+dharun235/solar-fil-yolo-instance,solar-fil-yolo-instance,2026-09-20T12:28:53.210Z
+dimitriostsiakoulias/code-to-visualize-filaments,code to visualize filaments,2026-09-14T17:44:33.150Z
+junthewise/image-only-contrast-boosting-frozen-reproduction,Image-only Contrast Boosting | Frozen Reproduction,2026-11-16T15:38:21.453Z
+pandadev0069/solar-filament-learn,Solar filament Learn,2026-11-02T03:06:19.650Z
+jianansun/filament-yolo11-seg-single-stage,Filament YOLO11-seg Single Stage,2026-10-29T06:32:32.313Z
+juanmirod/solar-filament-2026-final-report,Solar Filament 2026 - Final Report,2026-10-09T09:14:23.197Z
+spongeboimebob/run8-full-unetpp-s7,run8_full_unetpp_s7,2026-11-01T13:26:10.937Z
+spongeboimebob/run8-full-unetpp-s42,run8_full_unetpp_s42,2026-11-01T13:20:22.030Z
+spongeboimebob/kfolds-run,kfolds_run,2026-10-31T02:56:56.677Z
+spongeboimebob/run4-regularisation,run4_regularisation,2026-10-30T23:48:02.983Z
+spongeboimebob/run2-1536,run2_1536,2026-10-31T01:40:42.437Z
+izukia/solar-filament-solfire-fast,Solar Filament SOLFIRE Fast,2026-11-16T00:44:28.987Z
+alessandrolsilveira/solar-e03-tta-only,Solar e03 tta only,2026-10-22T00:31:32.157Z
+aliahmed12131313/solar-filament-segmentation-challenge,Solar Filament Segmentation Challenge ,2026-10-01T16:55:10.617Z
+kaditya12345/yolo-cgnet-lightweight-network-approach-0-31,YOLO + CGNet | Lightweight Network approach | 0.31,2026-08-26T17:57:55.547Z
+izukia/solar-filament-solfire-final,Solar Filament SOLFIRE Final,2026-11-16T00:40:40.473Z
+sivapnlr80/filament-v41-sweep-val,filament v41 sweep val,2026-08-30T02:08:24.087Z
+serignemodoudiop/entrainement-filaments,entrainement_filaments,2026-09-28T23:50:47.937Z
+ameypawar123456789/filament-seg-reproduce,filament-seg-reproduce,2026-10-07T08:41:40.160Z
+goutamsharma12/solar-filament-segmentation-grandmaster,solar_filament_segmentation_grandmaster,2026-10-26T17:04:51.777Z
+alessandrolsilveira/solar-e10-detector-thr3,Solar e10 detector thr3,2026-10-22T05:06:28.600Z
+xiaoleilian/hardcore-eda-filament-segmentation-2026,Hardcore EDA Filament Segmentation 2026,2026-08-19T13:42:55.180Z
+lamhuy8904/solar-filament-unet-segmentation-0-55,Solar Filament Unet Segmentation | 0.55+,2026-09-03T15:07:33.950Z
+jirkaborovec/filamentsegm-eda-rf-detr-seg-ptl,☀️FilamentSegm: EDA + RF-DETR-Seg ⚡PTL ,2026-07-27T15:35:01.747Z
+foysalemonshanto/solar-filament-segmentation,Solar Filament Segmentation,2026-07-25T16:01:09.627Z
+jannatsamadov/filament-filnet-b,filament filnet b,2026-11-15T23:51:20.690Z
+jannatsamadov/filament-filnet,filament filnet,2026-11-15T23:30:01.783Z
+rushikeshpundkar/notebookebfe5fd167,notebookebfe5fd167,2026-10-13T02:27:30.983Z
+hodohabalotchikp/notebookc66249a467,notebookc66249a467,2026-10-10T11:50:43.410Z
+pavloivanin/solar-filament-segmentation-2026-eda,☀️ Solar Filament Segmentation 2026: EDA,2026-07-20T22:26:31.937Z
+pandadev0069/solar-filament-yolo26-baseline,Solar Filament YOLO26 Baseline,2026-10-01T09:31:09.750Z
+pavloivanin/0-9-solar-filament-baseline-pipeline-u-net,"(0,9) Solar Filament: Baseline Pipeline (U-Net)",2026-07-21T12:43:39.820Z
+jamienojek/solar-filament-segmentation-2026,Solar Filament Segmentation 2026,2026-11-15T00:17:00.037Z
+xiaoleilian/eda-for-starter-filament-segmentation-2026,EDA for Starter Filament Segmentation 2026,2026-08-23T10:40:43.323Z
+jannatsamadov/filament-filnet-c,filament filnet c,2026-11-16T03:35:54.747Z
+phuongncn/lb-0-70-topology-safe-solar-filaments-handoff,LB 0.70 | Topology-Safe Solar Filaments Handoff,2026-08-05T08:27:07.817Z
+muhammadshoaibaltaf/magfilo-v1-evaluation-aligned-solar-filament-s,☀️MAGFiLO V1 — Evaluation-Aligned Solar Filament S,2026-11-10T15:28:46.097Z
+tushhaaarrrr/solar-filament-segmentation-2026-0-37,Solar Filament Segmentation 2026 (0.37),2026-09-22T03:02:19.910Z
+andreipaulavets/solar-filament-exploration,Solar Filament Exploration 🌞,2026-07-18T23:00:00.277Z
+artkomissar/please-fix-the-leaderboard,🩹 Please fix the Leaderboard,2026-07-28T01:00:55.440Z
+giangmamanimamani/notebookb3033d5338,notebookb3033d5338,2026-08-24T23:32:02.973Z
+prvsiyan/solar-filament-pipelines-what-public-scores-show,Solar Filament Pipelines: What Public Scores Show,2026-10-26T17:46:45.700Z
+portiantsele/notebook1130fa61f6,notebook1130fa61f6,2026-10-29T18:23:45.327Z
+jianansun/filament-yolo-seed-refiner,Filament YOLO Seed Refiner,2026-10-29T06:26:21.347Z
+jamesmills1975/cage-filament-unet-public,CAGE Filament UNet Public,2026-11-15T07:29:27.517Z
+jannatsamadov/filament-yolo,filament yolo,2026-11-11T09:10:01.660Z
+jannatsamadov/filament-unet-r8,filament unet r8,2026-11-09T08:15:11.367Z
+jannatsamadov/filament-unet-r7,filament unet r7,2026-11-09T07:59:53.807Z
+jannatsamadov/filament-unet-r5,filament unet r5,2026-10-31T22:24:44.810Z
+srivatsavkannan/solar-filaments-full-data-refit-2026,Solar Filaments: Full Data Refit 2026,2026-09-06T10:50:55.407Z
+jannatsamadov/filament-yolo-b,filament yolo b,2026-11-11T14:21:00.337Z
+jannatsamadov/filament-unet-r6,filament unet r6,2026-10-31T22:24:49.947Z
+jannatsamadov/filament-unet-r2,filament unet r2,2026-10-26T00:25:31.770Z
+robinamirbahar/solar-filament-panoptic-morphology-segmentation,Solar Filament Panoptic Morphology Segmentation,2026-11-08T19:11:36.553Z
+bang1850/solar-filament-sovereign-sota,Solar Filament Sovereign SOTA,2026-10-04T04:48:53.870Z
+muhammadshoaibaltaf/obb-with-rotated-crop-segmentation,OBB with Rotated-Crop Segmentation,2026-08-23T21:09:54.827Z
+robinamirbahar/solar-filament-native-1888-unet-sota,Solar Filament Native 1888 Unet SOTA,2026-11-09T10:32:05.907Z
+sivapnlr80/solar-filament-segmentation-improved-pipeline,solar filament segmentation improved pipeline,2026-10-03T13:33:38.097Z
+ektarr/yolo-u-net-solar-filament-segmentation,YOLO + U-Net | Solar Filament Segmentation,2026-07-21T09:36:31.557Z
+sivapnlr80/filament-maskrcnn-kfold-v2,filament maskrcnn kfold v2,2026-08-29T15:23:09.403Z
+dariushafshar/solar-filament-u-net-oof-0-45-vs-public-0-39,Solar Filament U-Net: OOF 0.45 vs Public 0.39,2026-11-18T01:17:56.743Z
+avikdas567/solar-filament-segmentation-resnet-u-net-pipeline,Solar Filament Segmentation: ResNet U-Net Pipeline,2026-07-13T09:08:59.797Z
+huendao/solar-filament-segmentation-challenge-2026,Solar Filament Segmentation Challenge 2026,2026-11-13T03:41:01.057Z
+ladyfaye/solar-filament-reproduction-58067341,Solar Filament Reproduction 58067341,2026-11-11T21:04:25.843Z
+brunammsaraiva/self-evaluation-notebook,Self_Evaluation_Notebook,2026-11-08T18:17:25.157Z
+mohammadzaidkhan2006/solar-filament-segmentation-challenge-2026,solar_filament_segmentation_challenge_2026,2026-09-28T17:05:10.257Z
+alessandrolsilveira/solar-e02-lower-thresh,Solar e02 lower thresh,2026-10-21T23:32:59.270Z
+topabaem/filament-v02-submission-final-001,filament v02 submission final 001,2026-10-09T02:24:11.617Z
+masayakawamata/solar-filament-2026-reproduce-final-submission,Solar Filament 2026: Reproduce Final Submission,2026-11-16T12:19:34.170Z
+andressacristina/solar-filament-segmentation-2026,solar-filament-segmentation-2026,2026-11-13T23:23:41.093Z
+sijanregmi/solar-filament-cpu-baseline-reproducible,Solar Filament CPU Baseline - Reproducible,2026-09-23T16:15:50.853Z
+izukia/solar-filament-gpu-suite,Solar Filament GPU Suite,2026-11-15T20:45:20.887Z
+mridulpandey967/solar-filament-segmentation-mag-agent-u-net,Solar Filament Segmentation (Mag-Agent U²-Net),2026-10-19T13:12:04.953Z
+berkutayasan/train-test-solar-filament-segmentation-sam-yolo,Train/Test | Solar Filament Segmentation(SAM+YOLO),2026-09-20T11:45:38.637Z
+srivatsavkannan/solar-filaments-warm-start-screens-02,Solar Filaments Warm Start Screens 02,2026-09-06T10:35:29.873Z
+sivapnlr80/filament-maskrcnn-kfold,filament maskrcnn kfold,2026-08-09T16:10:51.097Z
+robinamirbahar/magfilo-panoptic-solar-filament-segmentation,MAGFiLO Panoptic Solar Filament Segmentation,2026-11-14T17:23:46.430Z
+avikdas567/deep-h-alpha-solar-filament-instance-segmentation,Deep H-Alpha Solar Filament Instance Segmentation,2026-11-14T06:44:54.650Z
+alessandrolsilveira/solar-e07-edgeattnet,Solar e07 edgeattnet,2026-10-22T03:00:33.903Z
+alessandrolsilveira/solar-e01-floor070,Solar e01 floor070,2026-10-21T17:06:56.733Z
+fernandoreateguih/fernando-reategui-herrera,Fernando Reategui Herrera,2026-08-23T15:54:36.713Z
+sivapnlr80/solar-filament-train-refiner,solar filament train refiner,2026-10-03T07:38:08.463Z
+alessandrolsilveira/solar-e11a-native,Solar e11a native,2026-10-24T08:52:01.750Z
+jianansun/filament-baseline-unet,Filament Baseline UNet,2026-10-23T05:15:40.680Z
+yug201/solar-filament-segmentation-basic-u-net,Solar Filament Segmentation-basic-U-Net,2026-08-24T15:50:50.680Z
+raghavbaheti/solar-filament-segmentation,solar filament segmentation,2026-08-16T20:16:33.667Z
+topabaem/filament-v02-submission-dev-002,filament v02 submission dev 002,2026-10-09T01:43:42.190Z
+izukia/solar-filament-gpu-fast,Solar Filament GPU Fast,2026-11-15T20:12:23.400Z
+waquarahmed1/solar-filament-1,Solar filament 1,2026-07-31T11:48:18.913Z
+stmugiwara/filament-dummy,Filament Dummy,2026-08-28T15:49:54.560Z
+stpeteishii/magfilo-annotation-viewer,MAGFiLO Annotation Viewer,2026-08-11T11:02:59.050Z
+izukia/solar-filament-gpu-treesel,Solar Filament GPU TreeSel,2026-11-15T23:12:51.737Z
+ankurparmar/solarfragments-reproduce,SolarFragments reproduce,2026-11-12T16:22:20.140Z
+sivapnlr80/filament-maskrcnn-train,filament maskrcnn train,2026-08-09T12:25:22.287Z
+waquarahmed1/hands-on-visualization,Hands-on Visualization,2026-07-31T11:04:31.207Z
+zaouiyassine/solar-filament-seg-challenge-2026-unet-ensembling,Solar filament seg challenge 2026: Unet ensembling,2026-07-24T13:20:16.923Z
+vhrabar/solfire-final-pipeline,SOLFIRE Final Pipeline,2026-11-14T20:20:24.767Z
+vmerckle/simple-dark-filament-segmentation-0-46,Simple Dark Filament Segmentation (0.46),2026-07-09T13:48:22.483Z
+hdjojo/solar-filament-segmentation,Solar-Filament-Segmentation,2026-11-16T03:57:25.900Z
+zero1412/full-resolution-u-net,Full-Resolution U-Net ,2026-11-15T01:27:40.573Z
+grigorii220/solar-filament-segmentation-mask-r-cnn-u-net-c,Solar Filament Segmentation | Mask R-CNN + U-Net C,2026-08-14T08:43:52.397Z
+djkadda/notebookb25b16153c,notebookb25b16153c,2026-07-19T05:04:49.077Z
+realtalhacelik/solar-filaments-u-net-baseline,Solar Filaments: U-Net++ Baseline ☀️,2026-07-18T15:58:19.290Z
+ruhul20/solar-segmentation-u-net-efficientnet-b4,Solar Segmentation U-Net++ / EfficientNet-B4,2026-09-01T09:25:58.013Z
+jakuzya/solar-filament-segmentation-unet,Solar Filament Segmentation | Unet,2026-10-16T18:22:50.363Z
+watchaponwongapinya/solar-filament-segmentation-challenge-2026-unet,solar-filament-segmentation-challenge-2026-unet,2026-09-12T15:00:33.783Z
+koushikkumardinda/asth-net-anisotropic-spine-tangent-hysteresis,☀️ ASTH-Net: Anisotropic Spine-Tangent Hysteresis ,2026-11-12T01:46:55.317Z
+anthonytherrien/magfilo-blended-tile-u-net-for-solar-filaments,MAGFiLO: Blended-Tile U-Net for Solar Filaments,2026-08-25T11:30:54.857Z
+deepmalyakoley/sf-is-cc,SF(IS&CC),2026-11-25T20:07:02.433Z
+zohairbaloch/thin-filaments-hard-boundaries-a-u-net-study-v2,"Thin Filaments, Hard Boundaries: A U-Net Study V2",2026-11-23T20:20:25.707Z
+hibiki8739/filament-solfil-inference,filament-solfil-inference,2026-11-14T19:15:50.350Z
+mdmuqtadirfuad/sam-filament-segmentation,SAM Filament Segmentation,2026-11-14T20:32:48.117Z
+manurupanm/solar-filament-demo-v2,Solar Filament Demo v2,2026-11-12T13:43:13.260Z
+juandavidvanegas/cs2-swin-unet-finetune-fixed,cs2_swin_unet_finetune_fixed,2026-11-12T14:27:06.660Z
+jannatsamadov/filament-qwen-seg,filament qwen seg,2026-11-11T09:42:30.233Z
+robinamirbahar/solar-filament-dual-net-hull-instance-sota,Solar Filament Dual-Net Hull Instance SOTA,2026-11-09T07:11:39.447Z
+shivsatyam/notebook31727ce567,notebook31727ce567,2026-11-09T11:59:17.513Z
+prvsiyan/a-thousand-quiet-threads,A Thousand Quiet Threads,2026-11-08T19:14:34.763Z
+juanpablomondego/self-evaluation-notebook,Self_Evaluation_Notebook,2026-12-07T16:27:06.103Z
+spongeboimebob/notebook381486e152,notebook381486e152,2026-11-02T20:41:31.003Z
+spongeboimebob/notebook8982669fcd,notebook8982669fcd,2026-11-01T00:23:39.643Z
+spongeboimebob/swweapa,swweapA,2026-11-01T00:19:35.813Z
+blueclowd/kaggle-train,kaggle_train,2026-11-08T13:31:29.067Z
+jannatsamadov/filament-unet-r3,filament unet r3,2026-10-26T07:42:42.063Z
+jannatsamadov/filament-aug-dump,filament aug dump,2026-10-26T02:42:51.730Z
+muhammadshoaibaltaf/magfilo-v14-low-confidence-candidate-recovery-sw,MAGFiLO V14 — Low-Confidence Candidate Recovery Sw,2026-10-25T14:56:37.553Z
+muhammadshoaibaltaf/magfilo-v12-detector-aware-crop-fine-tuning,MAGFiLO V12 — Detector-Aware Crop Fine-Tuning,2026-10-23T14:24:05.067Z
+muhammadshoaibaltaf/magfilo-v11-pq-optimized-inference-sub,☀️ MAGFiLO V11 — PQ-Optimized Inference & Sub,2026-10-25T06:30:04.330Z
+mridulpandey967/heavy-ver-3-improved-accuracy-with-proxy-agent,heavy-ver-3-improved-accuracy-with-proxy-agent,2026-10-22T19:32:47.770Z
+alessandrolsilveira/solar-e09-detector-thr2,Solar e09 detector thr2,2026-10-22T04:44:24.053Z
+alessandrolsilveira/solar-e05-cldice,Solar e05 cldice,2026-10-22T01:15:15.283Z
+muhammadshoaibaltaf/magfilo-v11-inference-only-pq-experiments,MAGFiLO V11 — Inference-only PQ experiments,2026-10-22T19:11:08.247Z
+cartoonistbeard/solar-filament-unet-refiner-edge-attn,Solar Filament unet refiner edge attn,2026-10-24T04:30:37.520Z
+zohairbaloch/solar-filament-segmentation-submission,Solar Filament Segmentation Submission,2026-10-17T07:09:19.517Z
+tasadanluca/solar-filament-notebook,Solar Filament Notebook,2026-11-02T17:24:05.047Z
+topabaem/filament-v02-disjoint-export-001,filament v02 disjoint export 001,2026-10-09T03:20:47.110Z
+pandadev0069/solar-filament-yolo-refine,Solar Filament Yolo+Refine,2026-10-04T06:14:07.623Z
+pandadev0069/solar-filament-yolo26-full-res,Solar Filament YOLO26 Full Res,2026-10-03T05:35:55.280Z
+tushhaaarrrr/solar-filament-segmentation-2026-0-40,Solar Filament Segmentation 2026 (0.40),2026-09-30T09:31:28.487Z
+pandadev0069/solar-filament-2026-baseline-model-u-net,Solar Filament 2026 Baseline Model(U-Net),2026-10-01T01:30:25.597Z
+pandadev0069/sloar-filament-segmentation-eda,Sloar-Filament-Segmentation-EDA,2026-09-30T06:47:45.680Z
+nicolasasmann/not-a-big-fan-of-solar-fishies,not a big fan of solar fishies,2026-09-26T11:46:22.397Z
+tatopenn/fork-of-solar-filament-segmentation-resnet-u-net,Fork of Solar Filament Segmentation: ResNet U-Net ,2026-09-16T05:51:42.213Z
+srivatsavkannan/solar-filaments-canonical-baseline-2026,Solar Filaments: Canonical Baseline 2026,2026-09-06T08:52:59.417Z
+iamprateek/rf-detr-baseline-submission,rf-detr-baseline-submission,2026-08-28T13:36:49.223Z
+payamhoveidi2/filament-recall-n1024-v2,filament recall n1024-v2,2026-08-19T12:03:09.277Z
+sivapnlr80/filament-v36-sweep-val,filament v36 sweep val,2026-08-15T11:02:05.393Z
+sivapnlr80/filament-ensemble-sweep-val,filament ensemble sweep val,2026-08-10T13:14:10.690Z
+sivapnlr80/filament-agreement-ensemble-val,filament agreement ensemble val,2026-08-10T13:00:49.580Z
+sivapnlr80/filament-val-pq-eval,filament val pq eval,2026-08-10T12:51:06.653Z
+azimahmadzadeh/self-evaluation-notebook,Self_Evaluation_Notebook,2026-08-09T15:59:42.377Z
+prakash888kp/solar-filament-segmentation-eda-baseline-unet,Solar Filament Segmentation EDA Baseline UNet,2026-08-05T13:58:49.120Z
+chaitanyajamble/solar-filament-segmentation-challenge,Solar Filament Segmentation Challenge,2026-07-29T03:39:20.800Z
+chirags1725/notebook9a79dab7d5,notebook9a79dab7d5,2026-07-26T18:15:46.797Z
+rogerblue/solar-filament-segmentation-data-preprocessing,Solar Filament Segmentation -data preprocessing,2026-08-13T10:27:59.617Z

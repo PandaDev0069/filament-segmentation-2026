@@ -1,0 +1,21 @@
+{
+  "method": "yolo_sam",
+  "smoke": false,
+  "seed": 42,
+  "image_size": 512,
+  "batch": 4,
+  "workers": 2,
+  "epochs": 50,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "patience": 7,
+  "pq_every": 2,
+  "val_fraction": 0.2,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.198",
+    "segmentation-models-pytorch": "0.6.0",
+    "pycocotools": "2.0.11"
+  },
+  "device": "cuda:0"
+}

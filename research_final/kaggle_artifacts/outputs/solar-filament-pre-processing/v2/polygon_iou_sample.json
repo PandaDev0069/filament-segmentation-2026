@@ -1,0 +1,322 @@
+[
+  {
+    "crop_id": "cdfc441f2def13ae",
+    "annotation_id": "533a8899-8d85-4918-b6a3-a0106325a6a8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "cdfc441f2def13ae",
+    "annotation_id": "c3bbd220-faad-43c1-abec-2925d0678ae8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "cdfc441f2def13ae",
+    "annotation_id": "f604e289-f0f7-4bb9-9455-a054565e0be1",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1b1eebddb212e0f6",
+    "annotation_id": "533a8899-8d85-4918-b6a3-a0106325a6a8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1b1eebddb212e0f6",
+    "annotation_id": "b081ece0-dd38-4cb9-89d4-063f0191c055",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1b1eebddb212e0f6",
+    "annotation_id": "c3bbd220-faad-43c1-abec-2925d0678ae8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1b1eebddb212e0f6",
+    "annotation_id": "f604e289-f0f7-4bb9-9455-a054565e0be1",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "5997669554fccbeb",
+    "annotation_id": "533a8899-8d85-4918-b6a3-a0106325a6a8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "5997669554fccbeb",
+    "annotation_id": "b081ece0-dd38-4cb9-89d4-063f0191c055",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "5997669554fccbeb",
+    "annotation_id": "c3bbd220-faad-43c1-abec-2925d0678ae8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "5997669554fccbeb",
+    "annotation_id": "f604e289-f0f7-4bb9-9455-a054565e0be1",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "95aef23e4194af99",
+    "annotation_id": "533a8899-8d85-4918-b6a3-a0106325a6a8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "95aef23e4194af99",
+    "annotation_id": "b081ece0-dd38-4cb9-89d4-063f0191c055",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "95aef23e4194af99",
+    "annotation_id": "c3bbd220-faad-43c1-abec-2925d0678ae8",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "29b481949f6290b7",
+    "annotation_id": "e070da04-ceab-4a1d-b830-4197791f88eb",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "29b481949f6290b7",
+    "annotation_id": "cf924bac-599d-452f-9ee5-69404b2783ec",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c8d75a175eb13f2",
+    "annotation_id": "e070da04-ceab-4a1d-b830-4197791f88eb",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c8d75a175eb13f2",
+    "annotation_id": "cf924bac-599d-452f-9ee5-69404b2783ec",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "a31466bfa609f145",
+    "annotation_id": "a3bb4cca-11e6-4dbd-996a-182531852022",
+    "mask_reconstruction_iou": 0.9997576345128454
+  },
+  {
+    "crop_id": "a31466bfa609f145",
+    "annotation_id": "4d9a5520-84b9-455a-9a7f-b8639af1c694",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "83ee5583bfdb9220",
+    "annotation_id": "f4a52fc2-37cc-44d7-b0a5-ab758bd5a647",
+    "mask_reconstruction_iou": 0.9989694263139814
+  },
+  {
+    "crop_id": "abed9142c8977564",
+    "annotation_id": "a3bb4cca-11e6-4dbd-996a-182531852022",
+    "mask_reconstruction_iou": 0.9997576345128454
+  },
+  {
+    "crop_id": "abed9142c8977564",
+    "annotation_id": "4d9a5520-84b9-455a-9a7f-b8639af1c694",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "8923775a4f255444",
+    "annotation_id": "9832be9d-08be-4553-9e4e-9a1d4237068a",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "8923775a4f255444",
+    "annotation_id": "8262e467-6101-4c9f-90ff-36093218d4b3",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "4bb5cd9eaa4e97ce",
+    "annotation_id": "9832be9d-08be-4553-9e4e-9a1d4237068a",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "4bb5cd9eaa4e97ce",
+    "annotation_id": "8262e467-6101-4c9f-90ff-36093218d4b3",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "642e4d2dac6b3d21",
+    "annotation_id": "5b242b34-07c3-4f3c-b0d6-8598e2edfc01",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "642e4d2dac6b3d21",
+    "annotation_id": "27f77724-8d50-4696-82b6-b1d98e4c6894",
+    "mask_reconstruction_iou": 0.9988276670574443
+  },
+  {
+    "crop_id": "642e4d2dac6b3d21",
+    "annotation_id": "2d3d4bfb-60c4-441c-943c-b5f3a02b5747",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "642e4d2dac6b3d21",
+    "annotation_id": "d3e0675e-ecb7-43e2-b09a-486ac53acb22",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "ec3ef50b37d5dc2e",
+    "annotation_id": "2d3d4bfb-60c4-441c-943c-b5f3a02b5747",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "ec3ef50b37d5dc2e",
+    "annotation_id": "dcde822c-c499-4c91-89c6-1119aa526221",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "ec3ef50b37d5dc2e",
+    "annotation_id": "a445ee72-2ed4-4f10-82c9-1e9e5aefd086",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "ec3ef50b37d5dc2e",
+    "annotation_id": "93f1d584-1734-49f9-b958-8bcd037dee67",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "ec3ef50b37d5dc2e",
+    "annotation_id": "944851f8-d07f-45f6-b517-536688cf399f",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1f1c7c7091af2b40",
+    "annotation_id": "dcde822c-c499-4c91-89c6-1119aa526221",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1f1c7c7091af2b40",
+    "annotation_id": "a445ee72-2ed4-4f10-82c9-1e9e5aefd086",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1f1c7c7091af2b40",
+    "annotation_id": "93f1d584-1734-49f9-b958-8bcd037dee67",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "1f1c7c7091af2b40",
+    "annotation_id": "944851f8-d07f-45f6-b517-536688cf399f",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "a8d5ce72022cf435",
+    "annotation_id": "5b242b34-07c3-4f3c-b0d6-8598e2edfc01",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "a8d5ce72022cf435",
+    "annotation_id": "27f77724-8d50-4696-82b6-b1d98e4c6894",
+    "mask_reconstruction_iou": 0.9988276670574443
+  },
+  {
+    "crop_id": "a8d5ce72022cf435",
+    "annotation_id": "2d3d4bfb-60c4-441c-943c-b5f3a02b5747",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "a8d5ce72022cf435",
+    "annotation_id": "d3e0675e-ecb7-43e2-b09a-486ac53acb22",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "c31f319c3d8ca07a",
+    "annotation_id": "dcde822c-c499-4c91-89c6-1119aa526221",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "c31f319c3d8ca07a",
+    "annotation_id": "a445ee72-2ed4-4f10-82c9-1e9e5aefd086",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "c31f319c3d8ca07a",
+    "annotation_id": "93f1d584-1734-49f9-b958-8bcd037dee67",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "c31f319c3d8ca07a",
+    "annotation_id": "944851f8-d07f-45f6-b517-536688cf399f",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "20eba26963e97e02",
+    "annotation_id": "5b242b34-07c3-4f3c-b0d6-8598e2edfc01",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "20eba26963e97e02",
+    "annotation_id": "27f77724-8d50-4696-82b6-b1d98e4c6894",
+    "mask_reconstruction_iou": 0.9988276670574443
+  },
+  {
+    "crop_id": "20eba26963e97e02",
+    "annotation_id": "2d3d4bfb-60c4-441c-943c-b5f3a02b5747",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "20eba26963e97e02",
+    "annotation_id": "d3e0675e-ecb7-43e2-b09a-486ac53acb22",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "f9cb952191f4474e",
+    "annotation_id": "5b242b34-07c3-4f3c-b0d6-8598e2edfc01",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "f9cb952191f4474e",
+    "annotation_id": "27f77724-8d50-4696-82b6-b1d98e4c6894",
+    "mask_reconstruction_iou": 0.9988276670574443
+  },
+  {
+    "crop_id": "f9cb952191f4474e",
+    "annotation_id": "2d3d4bfb-60c4-441c-943c-b5f3a02b5747",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "f9cb952191f4474e",
+    "annotation_id": "d3e0675e-ecb7-43e2-b09a-486ac53acb22",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c1f9f7ca28778e3",
+    "annotation_id": "dcde822c-c499-4c91-89c6-1119aa526221",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c1f9f7ca28778e3",
+    "annotation_id": "a445ee72-2ed4-4f10-82c9-1e9e5aefd086",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c1f9f7ca28778e3",
+    "annotation_id": "93f1d584-1734-49f9-b958-8bcd037dee67",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "6c1f9f7ca28778e3",
+    "annotation_id": "944851f8-d07f-45f6-b517-536688cf399f",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "9dbbd1f427a7398e",
+    "annotation_id": "99efac54-d9fb-46fd-821c-65e9b15f731c",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "9dbbd1f427a7398e",
+    "annotation_id": "3d2bb9ea-7e81-4dce-bd9f-78a4425d0661",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "24b33610aa043c59",
+    "annotation_id": "99efac54-d9fb-46fd-821c-65e9b15f731c",
+    "mask_reconstruction_iou": 1.0
+  },
+  {
+    "crop_id": "24b33610aa043c59",
+    "annotation_id": "3d2bb9ea-7e81-4dce-bd9f-78a4425d0661",
+    "mask_reconstruction_iou": 1.0
+  }
+]

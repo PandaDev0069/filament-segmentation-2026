@@ -1,0 +1,6 @@
+{
+  "hash": "986faf4009e20c17378fae6cb4a35904173600d2fe31bdfb788ea95b958aa55a",
+  "similarity": 0.9775,
+  "reference": "Here are all three objects for that observer. The first two overlaps exceed one half. The last example falls below the strict threshold, so we have two matches, one extra prediction and one missed reference. Precision and recall each equal two thirds in this particular example. Segmentation quality averages the two matched overlaps. Recognition quality compares the number of matches with the average of the two object counts. Their product is panoptic quality, or PQ. It is about zero point four seven. A failed match affects recognition even if many foreground pixels agree.",
+  "recognized": " Here are all three objects for that observer. The first two overlaps exceed one-half. The last example falls below the strict threshold, so we have two matches, one extra prediction and one missed reference. Precision and recall each equal two-thirds in this particular example. Segmentation quality averages the two matched overlaps. Recognition quality compares the number of matches with the average of the two object counts. Their product is Panoptic Quality, or PQ. It is about 0.47. A failed match affects recognition even if many foreground pixels agree."
+}

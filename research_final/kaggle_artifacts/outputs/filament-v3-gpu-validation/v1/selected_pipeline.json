@@ -1,0 +1,24 @@
+{
+  "recipe": {
+    "set": "v0_dense_0.5",
+    "quality": false,
+    "cutoff": 0.55,
+    "min_area": 40
+  },
+  "calibration": {
+    "set": "v0_dense_0.5",
+    "quality": false,
+    "cutoff": 0.55,
+    "min_area": 40,
+    "PQ": 0.0,
+    "SQ": 0.0,
+    "RQ": 0.0,
+    "TP": 0,
+    "FP": 109,
+    "FN": 23,
+    "sum_IoU": 0.0,
+    "physical_predictions": 45
+  },
+  "score_type": "selection score; crossfitted quality; checkpoint/recipe selection is not independent CV",
+  "final_quality_fit": "calibration dates only; report untouched"
+}

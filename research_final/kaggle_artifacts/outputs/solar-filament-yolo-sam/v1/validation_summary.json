@@ -1,0 +1,12 @@
+{
+  "tp": 745,
+  "fp": 471,
+  "fn": 405,
+  "iou_sum": 492.88346989467016,
+  "pq": 0.41663860515187673,
+  "foreground_iou": 0.48669906485515835,
+  "foreground_dice": 0.6547378368097312,
+  "sources": 141,
+  "annotator_records": 141,
+  "mode": "full"
+}

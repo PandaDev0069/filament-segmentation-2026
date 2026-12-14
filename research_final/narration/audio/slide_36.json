@@ -1,0 +1,125 @@
+{
+  "hash": "954d2337683e6e385accd81a26c683869916f248e9335ed183abcc4047501dcb",
+  "timing": {
+    "slide": 36,
+    "title": "画素間の結合と候補選別の効果",
+    "characters": 223,
+    "audio_seconds": 50.619,
+    "advance_seconds": 50.7,
+    "cpm": 264.3,
+    "peak": 22369,
+    "rms_dbfs": -25.6,
+    "sha256": "4f2928989b461da583d6dcff1ceb550dc3ec9b2cb7c6d68fbf3c6dfb12e450de"
+  },
+  "gain": 1.2270437185112952,
+  "records": [
+    {
+      "slide": 36,
+      "sentence": 1,
+      "text": "左の棒グラフは、上から順に、構造の情報を加えた結果です。",
+      "reading": "左の棒グラフは、上から順に、構造の情報を加えた結果です。",
+      "rate": 0.826,
+      "start": 0.17,
+      "end": 5.687,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "slide": 36,
+      "sentence": 2,
+      "text": "中央の二本は同じ重みを使っています。",
+      "reading": "中央の二本は同じ重みを使っています。",
+      "rate": 0.832,
+      "start": 6.527,
+      "end": 9.427,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 0,
+      "internal_pauses": []
+    },
+    {
+      "slide": 36,
+      "sentence": 3,
+      "text": "通常の連結判定から、学習した結合を使う方法に変えると、検証の PQ が約零点零三上がりました。",
+      "reading": "通常の連結判定から、学習した結合を使う方法に変えると、検証のピーキューが約零点零三上がりました。",
+      "rate": 0.838,
+      "start": 10.307,
+      "end": 19.281,
+      "rest": 1.66,
+      "kind": "paragraph",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.46
+      ]
+    },
+    {
+      "slide": 36,
+      "sentence": 4,
+      "text": "その下の、端点をつなぐ処理での変化はわずかです。",
+      "reading": "その下の、端点をつなぐ処理での変化はわずかです。",
+      "rate": 0.826,
+      "start": 20.891,
+      "end": 24.828,
+      "rest": 1.01,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.46
+      ]
+    },
+    {
+      "slide": 36,
+      "sentence": 5,
+      "text": "一番下は、候補を選別した結果です。",
+      "reading": "一番下は、候補を選別した結果です。",
+      "rate": 0.832,
+      "start": 25.788,
+      "end": 28.945,
+      "rest": 0.89,
+      "kind": "sentence",
+      "comma_count": 1,
+      "internal_pauses": [
+        0.45
+      ]
+    },
+    {
+      "slide": 36,
+      "sentence": 6,
+      "text": "注釈記録を合計すると、誤検出は千九百三十二件減りましたが、正しく対応した個体も百六件減りました。",
+      "reading": "注釈記録を合計すると、ゴケンシュツは千九百三十二件減りましたが、正しく対応した個体も百六件減りました。",
+      "rate": 0.838,
+      "start": 29.785,
+      "end": 38.849000000000004,
+      "rest": 0.93,
+      "kind": "sentence",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.46,
+        0.45
+      ]
+    },
+    {
+      "slide": 36,
+      "sentence": 7,
+      "text": "右の表では、選別後の非公開スコアは零点二二で、判定条件を調整した基準モデルと同じです。",
+      "reading": "右の表では、選別後の非公開スコアは零点二二で、判定条件を調整した基準モデルと同じです。",
+      "rate": 0.826,
+      "start": 39.729,
+      "end": 48.169,
+      "rest": 2.5,
+      "kind": "transition",
+      "comma_count": 2,
+      "internal_pauses": [
+        0.45,
+        0.49
+      ]
+    }
+  ],
+  "final": true
+}

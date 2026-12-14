@@ -1,0 +1,6 @@
+{
+  "hash": "71aff66e4f35ac6a2925cb0d45b49dc84165ef47b3a30a9e5bf660b2023d4b04",
+  "similarity": 1.0,
+  "reference": "This is the image at the opposite end of that same ranking. Both magnified observations use the same display intensity range. The classical method covers part of the reference. The network produces three detections elsewhere and misses every pixel of this reference. The solid blue region marks the omission. These two examples explain why we use the entire validation set to estimate performance and inspect specific images to understand how errors happen.",
+  "recognized": " This is the image at the opposite end of that same ranking. Both magnified observations use the same display intensity range. The classical method covers part of the reference. The network produces three detections elsewhere and misses every pixel of this reference. The solid blue region marks the omission. These two examples explain why we use the entire validation set to estimate performance and inspect specific images to understand how errors happen."
+}

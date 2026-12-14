@@ -1,0 +1,162 @@
+[
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/best.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.15,
+      "nms_iou": 0.7,
+      "box_pad": 0.0,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 505.8500555263668,
+      "tp": 804,
+      "fp": 1224,
+      "fn": 832,
+      "split_gt": 436,
+      "merged_pred": 111,
+      "pq": 0.27611902594233995
+    },
+    "seconds": 93.93684726200013
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/best.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.15,
+      "nms_iou": 0.7,
+      "box_pad": 0.05,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 475.1362617392485,
+      "tp": 753,
+      "fp": 1275,
+      "fn": 867,
+      "split_gt": 443,
+      "merged_pred": 119,
+      "pq": 0.26049137156757046
+    },
+    "seconds": 92.05406044899996
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/best.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.3,
+      "nms_iou": 0.7,
+      "box_pad": 0.0,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 389.8603166790996,
+      "tp": 613,
+      "fp": 508,
+      "fn": 964,
+      "split_gt": 108,
+      "merged_pred": 57,
+      "pq": 0.2889994934611561
+    },
+    "seconds": 64.3896086090001
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/best.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.3,
+      "nms_iou": 0.7,
+      "box_pad": 0.05,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 368.91059437819393,
+      "tp": 579,
+      "fp": 542,
+      "fn": 995,
+      "split_gt": 111,
+      "merged_pred": 60,
+      "pq": 0.273774096013502
+    },
+    "seconds": 64.38487365300011
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/last.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.15,
+      "nms_iou": 0.7,
+      "box_pad": 0.0,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 516.0728602619928,
+      "tp": 818,
+      "fp": 1186,
+      "fn": 826,
+      "split_gt": 436,
+      "merged_pred": 109,
+      "pq": 0.28293468216118023
+    },
+    "seconds": 96.8896402549999
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/last.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.15,
+      "nms_iou": 0.7,
+      "box_pad": 0.05,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 486.62254969083267,
+      "tp": 775,
+      "fp": 1229,
+      "fn": 856,
+      "split_gt": 437,
+      "merged_pred": 114,
+      "pq": 0.26774280588216376
+    },
+    "seconds": 95.96440822
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/last.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.3,
+      "nms_iou": 0.7,
+      "box_pad": 0.0,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 401.08147033938604,
+      "tp": 629,
+      "fp": 487,
+      "fn": 952,
+      "split_gt": 118,
+      "merged_pred": 57,
+      "pq": 0.2974278608375128
+    },
+    "seconds": 65.05265789200007
+  },
+  {
+    "checkpoint": "/kaggle/working/yolo_sam_full_1793588802/train/weights/last.pt",
+    "settings": {
+      "mask_thr": 0.5,
+      "conf": 0.3,
+      "nms_iou": 0.7,
+      "box_pad": 0.05,
+      "min_area": 20
+    },
+    "metrics": {
+      "iou_sum": 378.8317486339247,
+      "tp": 597,
+      "fp": 519,
+      "fn": 979,
+      "split_gt": 121,
+      "merged_pred": 60,
+      "pq": 0.2814500361321877
+    },
+    "seconds": 65.21156318599992
+  }
+]

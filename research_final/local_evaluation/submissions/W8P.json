@@ -1,0 +1,28 @@
+{
+  "id": "W8P",
+  "test_images": 180,
+  "instances": 1192,
+  "predicted_images": 178,
+  "sha256": "e80c392359aa45eb587bc34ed783d4335b740bc04a0556faba59b62e78e16f17",
+  "overlap_pixels": 0,
+  "preprocessing": "normalized_unet_multiview_full",
+  "checkpoint": "Final\\processed_images\\normalized_unet_multiview_full\\checkpoints\\best.pt",
+  "checkpoint_sha256": "5a5cc3a6b926d9991505019784d9964fe57f39ab9acd7cc070b4927a1cd5e179",
+  "width": 8,
+  "signed_head": false,
+  "epoch": 9,
+  "parameters": 122321,
+  "settings": {
+    "threshold": 0.3,
+    "merge": 20,
+    "min_area": 600
+  },
+  "pq": 0.30635194467481874,
+  "dice": 0.5795939265552167,
+  "total_tp": 903,
+  "total_fp": 907,
+  "total_fn": 949,
+  "validation": "archived probability grid",
+  "fresh_pq": 0.30635706505715204,
+  "fresh_dice": 0.5795998915326962
+}

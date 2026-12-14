@@ -1,0 +1,10 @@
+{
+  "slide": 24,
+  "title": "A false detection removed by the pipeline",
+  "words": 77,
+  "audio_seconds": 30.2795,
+  "advance_seconds": 30.4,
+  "wpm": 152.6,
+  "sha256": "0254ffacbe2ff3871e50e16cca3b096f842415a44bdf394e8bb8aa1b5e7f87d1",
+  "script": "d621270be4e734b5e07557e607dbaceeaf69dcc64c9d1d447a6c2ebf1794b8ea"
+}

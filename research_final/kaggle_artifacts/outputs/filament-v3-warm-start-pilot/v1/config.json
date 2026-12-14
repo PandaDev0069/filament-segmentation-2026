@@ -1,0 +1,83 @@
+{
+  "mode": "full",
+  "data_root": "/kaggle/input/competitions/filament-segmentation-2026/MAGFiLO_1.0_Kaggle_2026",
+  "output_root": "/kaggle/working",
+  "run_name": "filament_instance_balanced_v3",
+  "gpu_ids": [
+    0,
+    1
+  ],
+  "cpu_workers": 4,
+  "seed": 20261103,
+  "refit_full": false,
+  "calibration_fraction": 0.12,
+  "report_fraction": 0.12,
+  "minimum_free_gib": 2.0,
+  "pretrained": true,
+  "dense_models": [
+    {
+      "encoder": "resnet34",
+      "crop": 768,
+      "refine": true
+    },
+    {
+      "encoder": "tu-tf_efficientnetv2_s",
+      "crop": 768,
+      "refine": true
+    }
+  ],
+  "dense_epochs": 8,
+  "dense_steps": 80,
+  "dense_batch_per_gpu": 2,
+  "auto_batch": true,
+  "maximum_batch_per_gpu": 4,
+  "dense_lr": 0.00015,
+  "encoder_lr_scale": 0.1,
+  "weight_decay": 0.0001,
+  "accumulation": 1,
+  "ema_decay": 0.99,
+  "dense_precision": "float32",
+  "minimum_report_pq": 0.1,
+  "training_plots": true,
+  "pq_every": 4,
+  "tile_size": 1024,
+  "tile_overlap": 256,
+  "inference_batch": 2,
+  "tta": 4,
+  "max_dense_candidates": 192,
+  "quality_folds": 5,
+  "pixel_thresholds": [
+    0.25,
+    0.35,
+    0.45,
+    0.55,
+    0.65
+  ],
+  "smoke_sources": 3,
+  "total_hours": 0.9,
+  "training_hours": 0.45,
+  "owner_radius": 16,
+  "use_previous_weights": true,
+  "previous_fingerprint": "d7e1902f4a7c9cd244f438b8fe6f238fc669daec919224191e1843a945c0cabe",
+  "warm_start_checkpoints": [
+    "/kaggle/input/notebooks/pandadev0069/solar-filament-notebook/kaggle_native_hybrid_v2_fp32_d7e1902f4a/selection_models/dense_0/best.pt",
+    "/kaggle/input/notebooks/pandadev0069/solar-filament-notebook/kaggle_native_hybrid_v2_fp32_d7e1902f4a/selection_models/dense_1/best.pt"
+  ],
+  "previous_manifest": "/kaggle/input/notebooks/pandadev0069/solar-filament-notebook/kaggle_native_hybrid_v2_fp32_d7e1902f4a/manifest.json",
+  "detector_conf": 0.0,
+  "detector_weights": "",
+  "detector_size": 2048,
+  "detector_epochs": 0,
+  "detector_batch_per_gpu": 1,
+  "detector_lr": 0.001,
+  "max_det": 100,
+  "session_started": 1794131807.3657393,
+  "warm_start_sha256": [
+    "0b247330f2e28cd25dbd146a872e77cb0c191e01ff8ecbcd5f5b5991e930e3d0",
+    "c98896df53e6053805884a5895fc8c6a72dd6d0666de2a3a7d5429f677a7c737"
+  ],
+  "run": "/kaggle/working/filament_instance_balanced_v3_d2e25804eb",
+  "fingerprint": "d2e25804eb6ad033a10bab0fdd885af47eca407f481e47d0a9ba07023bc3add4",
+  "annotation_sha": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+  "runtime_sha": "fa2af3456d7f3d48c5778bccb42af81cca69ba362e05e2be5c9124f3a045d87d"
+}

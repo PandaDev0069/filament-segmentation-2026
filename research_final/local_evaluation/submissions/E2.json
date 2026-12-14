@@ -1,0 +1,24 @@
+{
+  "id": "E2",
+  "test_images": 180,
+  "instances": 3353,
+  "predicted_images": 180,
+  "sha256": "ae76f01cc7db735c9808cd3a5c30baa20f1984b45d555a9f66571e86751055ea",
+  "overlap_pixels": 0,
+  "checkpoint": "Final\\processed_images\\structure_controlled_full\\models\\E2_spine\\last.pt",
+  "checkpoint_sha256": "c5d17408034a9d3c69b83516dec40f6c70dc6a0894d2444f3433d479b1200a80",
+  "settings": {
+    "threshold": 0.47,
+    "min_area": 350,
+    "arm": "E2_spine",
+    "decode": "E2_spine"
+  },
+  "parameters": 122366,
+  "epoch": 5,
+  "preprocessing": "normalized_unet_multiview_full",
+  "pq": 0.13651390292830856,
+  "dice": 0.4738913452434717,
+  "total_tp": 818,
+  "total_fp": 4217,
+  "total_fn": 1034
+}

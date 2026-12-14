@@ -1,0 +1,11 @@
+{
+  "train": 707,
+  "test": 180,
+  "overlap_days": 31,
+  "views": 1154,
+  "instances": 8199,
+  "median_area": 1228.0,
+  "annotation_sha256": "5da9e92b5a1a1947fd5d57adb6688269625c48ec1ef884daf2a01618c9ed54a1",
+  "val_days": 131,
+  "train_days": 525
+}

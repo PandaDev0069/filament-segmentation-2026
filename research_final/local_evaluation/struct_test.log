@@ -1,0 +1,24 @@
+begin E1 Mon Dec 14 01:14:35 2026
+['E1'] 30
+['E1'] 60
+['E1'] 90
+['E1'] 120
+['E1'] 150
+['E1'] 180
+{'id': 'E1', 'test_images': 180, 'instances': 5382, 'predicted_images': 180, 'sha256': '06cd2219faaa814ea957c8096b5dd744d1c0ff84674b7fe26450a8799d29d8cf', 'overlap_pixels': 0, 'checkpoint': 'Final\\processed_images\\structure_controlled_full\\models\\E1_mask\\last.pt', 'checkpoint_sha256': 'e83bbe7af2ca78c96dac7f658e39fe0499b0fcd3c31cdf34c9e200a990120b55', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E1_mask', 'decode': 'E1_mask'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.09986848143949018, 'dice': 0.40780817292013605, 'total_tp': 791, 'total_fp': 7434, 'total_fn': 1061}
+begin E2 Mon Dec 14 01:15:21 2026
+['E2'] 30
+['E2'] 60
+['E2'] 90
+['E2'] 120
+['E2'] 150
+['E2'] 180
+{'id': 'E2', 'test_images': 180, 'instances': 3353, 'predicted_images': 180, 'sha256': 'ae76f01cc7db735c9808cd3a5c30baa20f1984b45d555a9f66571e86751055ea', 'overlap_pixels': 0, 'checkpoint': 'Final\\processed_images\\structure_controlled_full\\models\\E2_spine\\last.pt', 'checkpoint_sha256': 'c5d17408034a9d3c69b83516dec40f6c70dc6a0894d2444f3433d479b1200a80', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E2_spine', 'decode': 'E2_spine'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.13651390292830856, 'dice': 0.4738913452434717, 'total_tp': 818, 'total_fp': 4217, 'total_fn': 1034}
+begin E3 Mon Dec 14 01:16:05 2026
+['E3'] 30
+['E3'] 60
+['E3'] 90
+['E3'] 120
+['E3'] 150
+['E3'] 180
+{'id': 'E3', 'test_images': 180, 'instances': 4858, 'predicted_images': 180, 'sha256': '8aa28941a0b814873d5a547dc1ad430f609339a3d436fcd3b2d8482d61c20308', 'overlap_pixels': 0, 'checkpoint': 'Final\\processed_images\\structure_controlled_full\\models\\E3_connectivity\\last.pt', 'checkpoint_sha256': '66205a320f30c3332459dc2a51f455b0d6a9d9086e34520b192f923f7fbec70b', 'settings': {'threshold': 0.47, 'min_area': 350, 'arm': 'E3_connectivity', 'decode': 'E3_connectivity'}, 'parameters': 122366, 'epoch': 5, 'preprocessing': 'normalized_unet_multiview_full', 'pq': 0.08916841084007582, 'dice': 0.41967290083658104, 'total_tp': 675, 'total_fp': 6453, 'total_fn': 1177}
