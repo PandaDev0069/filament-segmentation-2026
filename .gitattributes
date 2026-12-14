@@ -1,4 +1,14 @@
 # Keep the bytes covered by the publication SHA-256 manifests intact on checkout.
 research_final/** -text
 research_presentation/revision_20261214/** -text
+
+# Preserve the source digests in research_final/local_evaluation/programs.csv.
+Final/*unet*.py -text
+Final/*structure*.py -text
+Final/*unet*.ipynb -text
+Final/*structure*.ipynb -text
+tests/test_filament_structure_experiments.py -text
+tests/test_final_normalized_unet.py -text
+tests/test_final_unet_tuning.py -text
+tests/test_unet_postprocess_filter.py -text
 Final/solar-filament-pre-processing.ipynb filter=lfs diff=lfs merge=lfs -text

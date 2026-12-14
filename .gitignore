@@ -6,3 +6,4 @@ notebook_runs/
 .chart*/
 .codex*/
 .node_modules/
+/prof.out

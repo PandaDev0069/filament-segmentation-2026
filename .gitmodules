@@ -1,0 +1,9 @@
+[submodule "Filters"]
+	path = Filters
+	url = https://github.com/PandaDev0069/Filters.git
+[submodule "custom-Unet"]
+	path = custom-Unet
+	url = https://github.com/PandaDev0069/custom-Unet.git
+[submodule "UNet-PyTorch"]
+	path = UNet-PyTorch
+	url = https://github.com/PandaDev0069/UNet-PyTorch.git
